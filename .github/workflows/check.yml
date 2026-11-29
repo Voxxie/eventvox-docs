@@ -15,7 +15,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Front matter of the pages
         run: node tools/check-pages.mjs
       # The same build as GitHub Pages (github-pages gem, remote theme): an error here would also stop the live site
