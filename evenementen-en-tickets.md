@@ -56,6 +56,20 @@ Klik op de naam van een event om het te openen. Hier zie je de gegevens en, met 
 {: .let_op }
 Een event met tickets kun je niet verwijderen. Zet het dan op **Geannuleerd**.
 
+### De tickets van een event delen
+
+Met **Delen** op de eventpagina (met de modules Webshop en Tickets) krijg je alles om de tickets van dit event te
+verspreiden:
+
+- de **link** naar de webshop bij dit event, om te kopiëren of in een mail of bericht te zetten;
+- een **QR-code** van die link voor een poster of flyer, te downloaden als PNG of SVG;
+- de **insluitcode** om de webshop van dit event op je eigen site te zetten (met de
+  [WordPress-plugin]({{ '/wordpress/' | relative_url }}) kan het ook met een blok of shortcode).
+
+De link opent de webshop meteen bij dit event; de koper kan daar ook naar andere events. Wie niet is ingelogd, ziet
+eerst wat er voor dit event te koop is en logt pas in bij het kopen. Staat de webshop uit of is er voor dit event niets
+te koop, dan zegt **Delen** dat erbij.
+
 ## Tickettypes
 
 {: .rechten }

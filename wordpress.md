@@ -45,6 +45,13 @@ Maak voor elk een pagina en zet er een blok (zoek op **EventVOX**) of een shortc
 Kies die pagina's daarna bij **Instellingen → EventVOX**. De widgets hieronder linken dan naar je eigen pagina's in
 plaats van naar EventVOX zelf. Een event in de widget opent de webshop-pagina meteen bij dat event.
 
+**De webshop van één evenement**, bijvoorbeeld op de pagina over dat evenement: kies in het blok **EventVOX webshop**
+bij **Evenement** het evenement uit de lijst, of gebruik de shortcode `[eventvox_webshop event="..."]`. Die shortcode
+staat kant-en-klaar in EventVOX op de eventpagina bij **Delen**.
+
+In de lijst staan de evenementen die nu te koop zijn. Een evenement dat je eerder koos en dat niet meer te koop is
+(uitverkocht of voorbij), blijft gekozen als *Eerder gekozen evenement*.
+
 ## Widgets
 
 Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als widget (**Weergave → Widgets**):
@@ -71,7 +78,7 @@ Laat bezoekers op je eigen site zien welke tickets er nog zijn, zonder dat ze ho
 | Shortcode | Wat |
 |-----------|-----|
 | `[eventvox_aanbod]` | Alle events die te koop zijn (de eerste 5), met de producten |
-| `[eventvox_aanbod event="..."]` | Alleen dit event, bijvoorbeeld op de pagina over dat evenement. Het ID van het event staat in EventVOX in het adres van de eventpagina (`event?uuid=...`) |
+| `[eventvox_aanbod event="..."]` | Alleen dit event, bijvoorbeeld op de pagina over dat evenement. In het blok kies je het event uit een lijst; voor de shortcode staat het ID in EventVOX in het adres van de eventpagina (`event?uuid=...`) |
 | `[eventvox_aanbod producten="nee"]` | Zonder de producten |
 | `[eventvox_aanbod knop="Kaarten kopen"]` | Een eigen tekst op de knop |
 
@@ -80,7 +87,10 @@ Per event staan de tickets die iedereen mag kopen, met de prijs en *Nog 12* (als
 eronder *Leden zien na inloggen nog meer tickets*. **Kopen** gaat naar je pagina met de webshop (met dat event), of
 anders naar de webshop van EventVOX. Daar logt de bezoeker in of maakt een account aan, en bestelt.
 
-De widget **EventVOX: Aanbod** is dezelfde lijst voor een zijbalk, zonder de producten.
+Producten die in EventVOX bij een evenement horen, staan bij dat evenement; de algemene onderaan.
+
+De widget **EventVOX: Aanbod** is dezelfde lijst voor een zijbalk, zonder de producten. Ook daar kun je één evenement
+kiezen.
 
 ## Sponsoren
 
