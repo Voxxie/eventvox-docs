@@ -47,7 +47,8 @@ start)
     mkdir "$FE"
     cp -r "$ROOT/eventvox-frontend/public/." "$FE/"
     sed -i "s|apiBaseUrl: .https://api.eventvox.nl.|apiBaseUrl: 'http://localhost:8090'|" "$FE/config.js"
-    for f in "$FE/.htaccess" "$FE/shop/.htaccess"; do
+    # Every .htaccess with a CSP: the admin, the shop and the Pick-Up form (pickup-embed)
+    for f in $(grep -rl "connect-src 'self' https://api.eventvox.nl" "$FE" --include=.htaccess); do
         sed -i "s|connect-src 'self' https://api.eventvox.nl|connect-src 'self' http://localhost:8090|; s|img-src 'self' data: https:;|img-src 'self' data: https: http://127.0.0.1:8091;|" "$f"
     done
     AP=/tmp/evxdocs-apache-$STAMP
