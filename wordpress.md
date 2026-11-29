@@ -28,6 +28,8 @@ komende events, Pick-Up rondes en vrijwilligers, en een pagina met je sponsoren.
 4. Na het opslaan staat bovenaan met welke organisatie de plugin verbonden is, en welke onderdelen aan staan
    (webshop, vrijwilligers, Pick-Up).
 
+![Instellingen → EventVOX: verbonden, met de pagina's van je site gekozen]({{ '/assets/images/wordpress-instellingen.png' | relative_url }})
+
 ## De pagina's van EventVOX op je site
 
 De webshop, de aanmeldpagina voor vrijwilligers en het Pick-Up formulier blijven pagina's van EventVOX: inloggen,
@@ -45,12 +47,16 @@ Maak voor elk een pagina en zet er een blok (zoek op **EventVOX**) of een shortc
 Kies die pagina's daarna bij **Instellingen → EventVOX**. De widgets hieronder linken dan naar je eigen pagina's in
 plaats van naar EventVOX zelf. Een event in de widget opent de webshop-pagina meteen bij dat event.
 
+![De webshop op een pagina van je eigen site]({{ '/assets/images/wordpress-site-webshop.png' | relative_url }})
+
 **De webshop van één evenement**, bijvoorbeeld op de pagina over dat evenement: kies in het blok **EventVOX webshop**
 bij **Evenement** het evenement uit de lijst, of gebruik de shortcode `[eventvox_webshop event="..."]`. Die shortcode
 staat kant-en-klaar in EventVOX op de eventpagina bij **Delen**.
 
 In de lijst staan de evenementen die nu te koop zijn. Een evenement dat je eerder koos en dat niet meer te koop is
 (uitverkocht of voorbij), blijft gekozen als *Eerder gekozen evenement*.
+
+![Het blok EventVOX webshop in de editor: het evenement uit de lijst, en de bron]({{ '/assets/images/wordpress-blok-webshop.png' | relative_url }})
 
 **Bron** (herkomst): wil je in EventVOX bij [Rapportages → Herkomst]({{ '/rapportages/#herkomst' | relative_url }}) zien
 hoeveel er via je eigen site besteld is, vul dan bij het blok **Bron** de code van een bron in (die maak je in EventVOX
@@ -74,6 +80,8 @@ De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een
 Bezoekers zien niets als er niets te tonen is (bijvoorbeeld als aanmelden als vrijwilliger uit staat). Ben je als
 beheerder ingelogd, dan zie je een korte melding waarom.
 
+![Een pagina met Komende events, Vrijwilliger worden en de sponsoren]({{ '/assets/images/wordpress-site-widgets.png' | relative_url }})
+
 De gegevens worden een paar minuten bewaard; een nieuwe ronde of een nieuw event staat er dus binnen vijf minuten.
 Prijzen en beschikbaarheid (Aanbod, *vanaf € …* bij Komende events) worden elke minuut opnieuw opgehaald.
 
@@ -95,6 +103,13 @@ eronder *Leden zien na inloggen nog meer tickets*. **Kopen** gaat naar je pagina
 anders naar de webshop van EventVOX. Daar logt de bezoeker in of maakt een account aan, en bestelt.
 
 Producten die in EventVOX bij een evenement horen, staan bij dat evenement; de algemene onderaan.
+
+Op de pagina over een evenement kun je het aanbod en de webshop van dat evenement samen zetten: eerst wat er te koop
+is, daaronder de webshop om meteen te bestellen.
+
+![Het blok EventVOX aanbod in de editor]({{ '/assets/images/wordpress-blok-aanbod.png' | relative_url }})
+
+![De pagina van een evenement: het aanbod en daaronder de webshop van dat evenement]({{ '/assets/images/wordpress-site-evenement.png' | relative_url }})
 
 De widget **EventVOX: Aanbod** is dezelfde lijst voor een zijbalk, zonder de producten. Ook daar kun je één evenement
 kiezen.

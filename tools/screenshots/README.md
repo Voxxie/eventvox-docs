@@ -60,3 +60,14 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
 - Loopt `schema.sql` van de backend achter op de migraties (een seed-fout "Unknown column"), maak de lege database
   dan met `php src/migrate.php` in plaats van `env.sh reset-db`.
 
+
+## WordPress-plugin
+
+De afbeeldingen `wordpress-*.png` komen niet uit `capture.js`. Ze zijn gemaakt met een WordPress-testsite (WP-CLI,
+thema Twenty Twenty-Five, de plugin uit Voxxie/eventvox-wordpress) die naar deze demo wijst: bij Instellingen → EventVOX
+het organisatie-ID uit `demo.json`, en onder Geavanceerd `http://localhost:8099` en `http://localhost:8090`. Daarbij:
+- De webshop mag alleen in een https-site; voor een lokale site over http zet je `http://localhost:<poort>` achter
+  `frame-ancestors 'self' https:` in de `.htaccess` van `shop/` en `pickup-embed/` in de kopie van `env.sh`.
+- Pagina's: de webshop (blok met bron `website`), een evenement met het blok Aanbod en daaronder de webshop van dat
+  evenement, en een pagina met Komende events, Vrijwilliger worden en Sponsoren.
+- Een iframe laadt pas als hij in beeld komt: scroll ernaartoe en maak de opname met een venster zo hoog als de pagina.
