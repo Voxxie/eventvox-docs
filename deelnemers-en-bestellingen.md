@@ -113,7 +113,9 @@ kraam. De bestelling is meteen betaald, contant of met pin.
 2. **Tickets en producten**: links staan de tickettypes van de gepubliceerde events die nog niet voorbij zijn en de
    actieve producten, als tegels met hun foto (of een icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
    tegel om hem toe te voegen; dat werkt ook goed op een touchscreen. Kies per ticket voor wie het is: de
-   klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam.
+   klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
+   [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
+   kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
 3. **Betalen**: kies **Contant** of **Pin**. Bij contant vul je in wat je ontvangt; EventVOX rekent het wisselgeld uit.
 4. **Afrekenen**. Daarna kun je de tickets meteen **printen**.
 

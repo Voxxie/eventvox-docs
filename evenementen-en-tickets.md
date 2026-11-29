@@ -82,7 +82,7 @@ het hele scherm, met **Opslaan** altijd onderin.
 
 | Blok | Wat erin staat |
 |:-----|:---------------|
-| **Geldigheid en toegang** | **Geldig op**: wanneer het ticket toegang geeft, bijvoorbeeld elke avond van 17:30 tot 22:00 (geen periodes = het hele event). Zijn alle periodes voorbij, dan verdwijnt het type uit de webshop, ook als het event nog loopt (bijvoorbeeld een dagkaart voor een dag die al geweest is). Uitgeven kan nog wel. **Alleen geldig bij checkpoints**: vink checkpoints aan als het ticket alleen daar mag worden gescand, bijvoorbeeld een parkeerkaart alleen bij "Parkeren" (niets aangevinkt = overal geldig). **Niet tegelijk met andere activiteiten**: een deelnemer kan geen twee tickets met dit vinkje hebben waarvan de tijden overlappen, ook niet bij andere events; zie het voorbeeld hieronder. |
+| **Geldigheid en toegang** | **Geldig op**: wanneer het ticket toegang geeft, bijvoorbeeld elke avond van 17:30 tot 22:00 (geen periodes = het hele event). Zijn alle periodes voorbij, dan verdwijnt het type uit de webshop, ook als het event nog loopt (bijvoorbeeld een dagkaart voor een dag die al geweest is). Uitgeven kan nog wel. **Alleen geldig bij checkpoints**: vink checkpoints aan als het ticket alleen daar mag worden gescand, bijvoorbeeld een parkeerkaart alleen bij "Parkeren" (niets aangevinkt = overal geldig). **Niet tegelijk met andere activiteiten**: een deelnemer kan geen twee tickets met dit vinkje hebben waarvan de tijden overlappen, ook niet bij andere events; zie het voorbeeld hieronder. **Geen deelnemer kiezen (op naam van de koper)**: de koper bestelt een aantal kaarten zonder namen; zie [Kaarten op naam van de koper](#kaarten-op-naam-van-de-koper). |
 | **Wie mag kopen** | **Rollen**: alleen accounts met deze rol kunnen het type kopen, bijvoorbeeld "Leden" (geen rollen = iedereen). **Leeftijd**: minimale en/of maximale leeftijd van de deelnemer op de eerste geldige dag van het ticket (zonder geldigheid: de start van het event), met wat er gebeurt als die niet klopt: een **harde eis** (niet te bestellen; de deelnemer moet dan ook een geboortedatum hebben), **alleen een waarschuwing**, of **zoals ingesteld bij de webshop**. **Vereist een ticket van**: alleen voor deelnemers die ook een ticket van een ander type hebben. Met de module Abonnementen ook **Alleen voor leden van**. |
 | **Webshop** | **Groepsticket**: het type wordt per groep verkocht (bijv. een tafel voor 8); elk groepslid krijgt een eigen ticket (zie [Groepen]({{ '/webshop/#groepen' | relative_url }})). **Volgorde** in de webshop. **Foto** (JPEG, PNG of WebP): klein bij het tickettype in de webshop, met een klik groot. Een nieuwe foto vervangt de oude; **Foto verwijderen** haalt hem weg. Foto's uit EventVOX 1 zijn overgenomen. |
 | **Op het ticket** | Een eigen **kleur** voor het e-ticket, zodat de scanners het type snel herkennen. |
@@ -111,6 +111,29 @@ botsen niet. Zonder geldigheid gelden de tijden van het event.
 Geef je zelf tickets uit, of zet je een ticket op een andere deelnemer, dan mag het wel, maar krijg je een
 waarschuwing. Wil een deelnemer wisselen van smaak, dan doe jij dat als beheerder: annuleer het ene ticket en geef
 het andere uit.
+
+### Kaarten op naam van de koper
+
+Voor een gewone entreekaart hoeft niet iedereen een eigen deelnemer te hebben. Zet bij **Geldigheid en toegang**
+**Geen deelnemer kiezen (op naam van de koper)** aan. Dan:
+
+- kiest de koper in de webshop alleen een **aantal** (met min en plus), zonder deelnemers;
+- komen alle kaarten op de koper zelf: in de webshop bij **Deelnemers** staat die als **Ikzelf**;
+- toont het scanscherm bij elke kaart de naam van de koper, het type en welke kaart het is, bijvoorbeeld
+  *Entree · kaart 2 van 4*;
+- telt elke kaart in de rapportages als een eigen persoon.
+
+Elke kaart heeft een eigen QR-code. Hoe vaak een kaart naar binnen mag, stel je in bij het checkpoint (bijvoorbeeld
+één keer). Wil de koper een kaart toch op naam zetten, dan kan dat met **Ticket overzetten** in de webshop; daarna is
+het een gewoon ticket voor die deelnemer.
+
+{: .let_op }
+Een kaart op naam van de koper gaat alleen met zijn eigen QR-code naar binnen, nooit met een tag (polsbandje): de
+koper zou anders met één tag alle kaarten kunnen gebruiken. De EHBO-terminal toont bij zo'n kaart geen gegevens van de
+koper, want wie de kaart draagt, weet je niet.
+
+Een leeftijdsgrens, een groepsticket, een abonnement en **Niet tegelijk met andere activiteiten** gaan niet samen met
+deze optie: die gaan allemaal over een bepaalde deelnemer.
 
 ### Voorbeeld: van aanmelding naar donateur
 
@@ -142,7 +165,8 @@ de eventpagina op **Uitgeven**.
 1. Zoek de **gebruiker** voor wie de bestelling is.
 2. Voeg per ticket een regel toe: kies het **tickettype** en de **deelnemer**. Een nieuwe deelnemer voeg je één keer
    toe (voornaam, tussenvoegsel, achternaam, en eventueel e-mailadres, geboortedatum en geslacht); daarna kies je hem in
-   elke regel.
+   elke regel. Bij een tickettype [op naam van de koper](#kaarten-op-naam-van-de-koper) kies je geen deelnemer: er
+   staat *Op naam van de gebruiker*. Voeg zoveel regels toe als je kaarten wilt.
 3. Vink **Betaald** aan als er al betaald is.
 4. Bevestig. Er komt één bestelling met alle tickets.
 

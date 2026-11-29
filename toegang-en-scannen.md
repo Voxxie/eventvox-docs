@@ -81,6 +81,10 @@ met het kruisje rechtsboven ga je terug. Op een computer blijven de bovenbalk en
    - **oranje**: toegelaten, maar let op (bijvoorbeeld al vaker langs geweest);
    - **rood**: geweigerd, met de reden (al gescand, niet geldig op dit moment, niet betaald, …).
 
+   Bij een kaart [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }})
+   staat onder de naam van de koper welke kaart het is, bijvoorbeeld *kaart 2 van 4*. Zonder internet staat daar
+   alleen het type.
+
    Je hoort ook een toon: een hoge piep (goed), twee piepjes (let op) of een lage zoem (fout).
    De telefoon of terminal trilt ook, zodat je de uitslag voelt zonder te kijken: één korte tik (goed), twee korte
    tikken (let op) of drie lange trillingen (fout). Een iPhone trilt niet vanuit de browser; daar heb je alleen de
@@ -136,6 +140,10 @@ geldt ook voor een terminal (gevoelige antwoorden niet).
 Een **tag** is iets dat een deelnemer krijgt en dat je scant in plaats van het ticket: een polsbandje met een chip
 (NFC), een keykoord met een QR-code. Een deelnemer kan meer tags hebben, en een tag geldt voor alle events van je
 organisatie. De QR-code op het ticket zelf blijft ook werken.
+
+Een kaart [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) gaat
+nooit met een tag naar binnen, alleen met zijn eigen QR-code. Scan je de tag van de koper, dan telt alleen een gewoon
+ticket van de koper.
 
 {: .info }
 Sommige lezers geven maar een deel van het nummer van een chip (bijvoorbeeld de eerste 4 bytes). Dat werkt beide kanten
@@ -313,5 +321,9 @@ deelnemer verschijnt:
   [Vragenlijsten]({{ '/vragenlijsten/' | relative_url }}): *Tonen bij de EHBO-terminal*);
 - de gekoppelde accounts (bijvoorbeeld ouders) met hun telefoon- en noodnummer als grote belknoppen;
 - de tickets en waar de deelnemer het laatst is gescand.
+
+Bij een kaart [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }})
+staat alleen de naam van de koper en welke kaart het is, met *Kaart op naam van de koper; gegevens van de drager
+onbekend*. Wie de kaart draagt, weet EventVOX niet, dus er staan geen leeftijd, antwoorden of belknoppen.
 
 Elke geopende kaart wordt vastgelegd in het logboek.
