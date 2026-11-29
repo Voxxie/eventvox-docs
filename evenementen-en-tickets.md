@@ -72,6 +72,24 @@ te koop, dan zegt **Delen** dat erbij.
 
 ![Delen: link, QR-code en insluitcode]({{ '/assets/images/event-share.png' | relative_url }})
 
+### Bronnen: waar komen de bestellingen vandaan?
+
+Wil je weten of de poster in de supermarkt meer oplevert dan het bericht op Facebook? Maak dan voor elke plek een
+**bron**. Kies bij **Delen** de bron in de keuzelijst **Bron**: de link, de QR-code en de insluitcode krijgen dan een
+eigen code (bijvoorbeeld `?bron=poster-supermarkt`). Hang die QR-code op de poster en zet die link in het bericht.
+
+- **Bron toevoegen** (met `events:update`{: .recht }): geef een naam, bijvoorbeeld "Poster supermarkt". De code maakt
+  EventVOX van de naam, of je vult zelf een korte code in. Vink **Voor alle evenementen** aan voor een bron die je
+  steeds gebruikt, zoals de nieuwsbrief; anders hoort hij bij dit event.
+- Een bestelling onthoudt de bron waarmee de koper binnenkwam, ook als die eerst nog moet inloggen of een account
+  maakt. Bestellingen zonder bron tellen als **Direct**.
+- In [Rapportages → Herkomst]({{ '/rapportages/#herkomst' | relative_url }}) zie je per bron hoeveel er besteld is.
+- Een bron verwijderen kan met de prullenbak naast de keuzelijst. Bestellingen die via die bron kwamen, blijven
+  meetellen onder hun code, en een link of QR-code die al rondgaat, blijft werken.
+
+EventVOX telt geen klikken of scans van de QR-code en houdt niets bij over bezoekers: alleen de bestelling krijgt de
+code van de bron mee. Een code die iemand zelf achter de link zet, telt ook mee, onder die code.
+
 ## Tickettypes
 
 {: .rechten }
