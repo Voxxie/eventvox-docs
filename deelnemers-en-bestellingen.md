@@ -81,7 +81,8 @@ Open een bestelling voor de details:
 ![Bestelling]({{ '/assets/images/order.png' | relative_url }})
 
 - de **koper**, met zijn **adres en telefoonnummers** zoals ze waren bij het bestellen (ook bij de kassa en bij
-  uitgeven), het totaal en de bron (webshop, kassa of uitgegeven);
+  uitgeven), het totaal, het **kanaal** (webshop, kassa of beheer) en, als de koper via een link met een bron kwam, de
+  **herkomst** (zie [Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }}));
 - de **betalingen** (handmatig of online, met de status);
 - de **tickets** en producten, met de PDF van de hele bestelling; af te halen producten geef je hier ook af (zie
   [Productuitgifte]({{ '/webshop/#productuitgifte' | relative_url }}));

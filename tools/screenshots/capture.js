@@ -60,7 +60,11 @@ const SHOTS = [
     { name: 'tickets', url: () => `tickets?event_uuid=${D.events.walk}` },
     // Delen on the event page: link, QR code and embed code
     { name: 'event-share', url: () => `event?uuid=${D.events.xmas}`, element: '.modal.show .modal-content', before: async (p) => {
-        await click(p, '[data-share]'); await p.waitForSelector('.modal.show [data-qr] svg'); await wait(600);
+        await click(p, '[data-share]'); await p.waitForSelector('.modal.show [data-qr] svg');
+        // With a source chosen: its own link and QR code
+        await p.select('.modal.show [data-bron]', 'poster-supermarkt');
+        await p.waitForFunction(() => document.querySelector('#es-url')?.value.includes('bron=poster-supermarkt'));
+        await wait(600);
     } },
     // Deelnemers en bestellingen
     { name: 'participants', url: 'participants' },
@@ -164,6 +168,7 @@ const SHOTS = [
     { name: 'screens', url: 'screens' },
     // Rapportages
     { name: 'report-sales', url: 'reports-sales?event_uuid=all' },
+    { name: 'report-referrals', url: 'reports-referrals?event_uuid=all' },
     { name: 'report-activity', url: 'reports-activity' },
     { name: 'report-scans', url: () => `reports-scans?checkpoint_uuid=${D.checkpoints.start}` },
     { name: 'report-volunteers', url: 'reports-volunteers' },
