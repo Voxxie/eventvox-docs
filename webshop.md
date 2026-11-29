@@ -24,6 +24,11 @@ vinden ze ook hun tickets met QR-code, hun bestellingen en de vragenlijsten die 
 anders dan gepland, dan zetten ze het ticket zelf op een andere deelnemer: in **Mijn tickets** het ticket openen en op **Ticket overzetten** klikken (naast PDF), zolang het
 ticket niet gescand of verlopen is.
 
+Bij een tickettype [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }})
+staat in de webshop geen **Kiezen**, maar een aantal met min en plus: *op jouw naam, geen deelnemer kiezen*. In het
+mandje staat dan bijvoorbeeld *2 × Entree, Op jouw naam*. De kaarten komen op de koper zelf, die bij **Deelnemers** als
+**Ikzelf** staat.
+
 ![De webshop voor bezoekers]({{ '/assets/images/shop-buy.png' | relative_url }})
 
 Zo ziet de webshop eruit:
