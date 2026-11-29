@@ -128,6 +128,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Sponsoring → Sponsoren | `sponsors:read`{: .recht } | `sponsors:create`{: .recht } `sponsors:update`{: .recht } `sponsors:delete`{: .recht } |
 | Sponsoring → Schermen | `screen_messages:read`{: .recht } of `sponsors:read`{: .recht } | `screen_messages:create`{: .recht } `screen_messages:update`{: .recht } `screen_messages:delete`{: .recht } |
 | Rapportages → Verkoop | `orders:read`{: .recht } | – |
+| Rapportages → Herkomst | `orders:read`{: .recht } | – |
 | Rapportages → Activiteit | `logs:read`{: .recht } | – |
 | Rapportages → Scans | `scans:read`{: .recht } | – |
 | Rapportages → Verkoop vergelijken | `orders:read`{: .recht } | – |

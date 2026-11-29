@@ -70,6 +70,26 @@ De link opent de webshop meteen bij dit event; de koper kan daar ook naar andere
 eerst wat er voor dit event te koop is en logt pas in bij het kopen. Staat de webshop uit of is er voor dit event niets
 te koop, dan zegt **Delen** dat erbij.
 
+![Delen: link, QR-code en insluitcode]({{ '/assets/images/event-share.png' | relative_url }})
+
+### Bronnen: waar komen de bestellingen vandaan?
+
+Wil je weten of de poster in de supermarkt meer oplevert dan het bericht op Facebook? Maak dan voor elke plek een
+**bron**. Kies bij **Delen** de bron in de keuzelijst **Bron**: de link, de QR-code en de insluitcode krijgen dan een
+eigen code (bijvoorbeeld `?bron=poster-supermarkt`). Hang die QR-code op de poster en zet die link in het bericht.
+
+- **Bron toevoegen** (met `events:update`{: .recht }): geef een naam, bijvoorbeeld "Poster supermarkt". De code maakt
+  EventVOX van de naam, of je vult zelf een korte code in. Vink **Voor alle evenementen** aan voor een bron die je
+  steeds gebruikt, zoals de nieuwsbrief; anders hoort hij bij dit event.
+- Een bestelling onthoudt de bron waarmee de koper binnenkwam, ook als die eerst nog moet inloggen of een account
+  maakt. Bestellingen zonder bron tellen als **Direct**.
+- In [Rapportages → Herkomst]({{ '/rapportages/#herkomst' | relative_url }}) zie je per bron hoeveel er besteld is.
+- Een bron verwijderen kan met de prullenbak naast de keuzelijst. Bestellingen die via die bron kwamen, blijven
+  meetellen onder hun code, en een link of QR-code die al rondgaat, blijft werken.
+
+EventVOX telt geen klikken of scans van de QR-code en houdt niets bij over bezoekers: alleen de bestelling krijgt de
+code van de bron mee. Een code die iemand zelf achter de link zet, telt ook mee, onder die code.
+
 ## Tickettypes
 
 {: .rechten }
@@ -136,6 +156,8 @@ Voor een gewone entreekaart hoeft niet iedereen een eigen deelnemer te hebben. Z
 - toont het scanscherm bij elke kaart de naam van de koper, het type en welke kaart het is, bijvoorbeeld
   *Entree · kaart 2 van 4*;
 - telt elke kaart in de rapportages als een eigen persoon.
+
+![De webshop met een entreekaart zonder naam: een aantal in plaats van Kiezen]({{ '/assets/images/shop-buyer-tickets.png' | relative_url }})
 
 Elke kaart heeft een eigen QR-code. Hoe vaak een kaart naar binnen mag, stel je in bij het checkpoint (bijvoorbeeld
 één keer). Wil de koper een kaart toch op naam zetten, dan kan dat met **Ticket overzetten** in de webshop; daarna is

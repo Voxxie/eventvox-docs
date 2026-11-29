@@ -7,7 +7,7 @@ permalink: /rapportages/
 # Rapportages
 {: .no_toc }
 
-Cijfers over verkoop, activiteit, scans, leden en vrijwilligers, met een Excel-download bij elke tabel.
+Cijfers over verkoop, herkomst, activiteit, scans, leden en vrijwilligers, met een Excel-download bij elke tabel.
 {: .fs-6 .fw-300 }
 
 1. TOC
@@ -37,6 +37,19 @@ hij betaald is. De pagina opent op het **laatste event**: het event dat het laat
 ander event, **Alle events**, of een **periode**.
 
 ![Verkoop]({{ '/assets/images/report-sales.png' | relative_url }})
+
+## Herkomst
+
+{: .rechten }
+**Rechten:** `orders:read`{: .recht }. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Waar de webshopbestellingen vandaan kwamen: per [bron]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }})
+(de link of QR-code die je bij **Delen** op de eventpagina maakt) het aantal bestellingen, tickets en de omzet.
+Bronnen zonder bestellingen staan er met 0 bij, zodat je ziet wat niets opleverde. Onderaan staat **Direct**: de
+bestellingen zonder bron. Een code zonder bron (zelf getypt, of de bron is verwijderd) staat onder de code zelf.
+
+Alleen betaalde webshopbestellingen tellen, op de dag dat ze betaald zijn. Filter op **event** en **periode**, zoals
+bij Verkoop. Met een event tellen de bestellingen met een ticket van dat event, en alleen die tickets.
 
 ## Activiteit
 

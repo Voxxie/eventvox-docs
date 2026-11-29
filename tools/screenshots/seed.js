@@ -569,6 +569,8 @@ async function eventsAndTickets(t) {
         w10: await type(state.events.walk, { name: 'Wandelaar 10 km', description: 'Vier avonden de lange route.', price_cents: 600, capacity: 400, max_per_user: 6, validity: walkValidity, sort_order: 2 }),
         kid: await type(state.events.walk, { name: 'Kind t/m 11 jaar', description: 'Alleen onder begeleiding van een volwassene.', price_cents: 400, capacity: 400, max_per_user: 6, max_age: 11, validity: walkValidity, sort_order: 3 }),
         xmas: await type(state.events.xmas, { name: 'Entree incl. glühwein', price_cents: 350, capacity: 800, max_per_user: 8, sort_order: 1 }),
+        // Op naam van de koper: an entrance card without names, ordered as a number (Kaarten op naam van de koper)
+        xmasCard: await type(state.events.xmas, { name: 'Entreekaart zonder naam', description: 'Bestel er zoveel als je wilt; je kiest geen deelnemers.', price_cents: 350, capacity: 400, max_per_user: 10, buyer_tickets: true, sort_order: 3 }),
         xmasKid: await type(state.events.xmas, { name: 'Kinderen (gratis)', description: 'Met een zakje pepernoten.', price_cents: 0, capacity: 300, max_per_user: 8, max_age: 12, sort_order: 2 }),
         summer: await type(state.events.summer, { name: 'Weekendpolsbandje', price_cents: 1500, capacity: 1500, max_per_user: 6 }),
     };
@@ -581,9 +583,9 @@ async function eventsAndTickets(t) {
         return id;
     };
     state.products = {
-        medal: await product({ name: 'Herinneringsmedaille', description: 'Medaille bij het uitlopen van alle vier de avonden.', price_cents: 300, stock: 300, max_per_order: 6, in_shop: true, needs_pickup: true, sort_order: 1 }, 'product-medaille.jpg'),
-        shirt: await product({ name: 'Wandel-T-shirt', description: 'Oranje shirt met het logo van de vierdaagse.', price_cents: 1250, stock: 80, max_per_order: 4, in_shop: true, needs_pickup: true, sort_order: 2 }, 'product-shirt.jpg'),
-        parking: await product({ name: 'Parkeerkaart Kerstmarkt', description: 'Parkeren op het terrein van De Vliet.', price_cents: 500, stock: 120, max_per_order: 1, in_shop: true, needs_pickup: false, sort_order: 3 }),
+        medal: await product({ name: 'Herinneringsmedaille', description: 'Medaille bij het uitlopen van alle vier de avonden.', price_cents: 300, stock: 300, max_per_order: 6, in_shop: true, needs_pickup: true, sort_order: 1, event_uuid: state.events.walk }, 'product-medaille.jpg'),
+        shirt: await product({ name: 'Wandel-T-shirt', description: 'Oranje shirt met het logo van de vierdaagse.', price_cents: 1250, stock: 80, max_per_order: 4, in_shop: true, needs_pickup: true, sort_order: 2, event_uuid: state.events.walk }, 'product-shirt.jpg'),
+        parking: await product({ name: 'Parkeerkaart Kerstmarkt', description: 'Parkeren op het terrein van De Vliet.', price_cents: 500, stock: 120, max_per_order: 1, in_shop: true, needs_pickup: false, sort_order: 3, event_uuid: state.events.xmas }),
     };
     log('events, tickettypes, checkpoints en producten');
 }

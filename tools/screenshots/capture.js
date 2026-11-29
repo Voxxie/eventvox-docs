@@ -58,6 +58,10 @@ const SHOTS = [
     { name: 'event-new', url: 'event' },
     { name: 'event', url: () => `event?uuid=${D.events.walk}` },
     { name: 'tickets', url: () => `tickets?event_uuid=${D.events.walk}` },
+    // Delen on the event page: link, QR code and embed code
+    { name: 'event-share', url: () => `event?uuid=${D.events.xmas}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-share]'); await p.waitForSelector('.modal.show [data-qr] svg'); await wait(600);
+    } },
     // Deelnemers en bestellingen
     { name: 'participants', url: 'participants' },
     { name: 'participant', url: () => `participant?uuid=${D.buyerParticipants[0][0]}` },
@@ -190,6 +194,14 @@ const SHOTS = [
     // De webshop (Lucas, een koper)
     { name: 'shop-overview', who: 'lucas', url: '' },
     { name: 'shop-buy', who: 'lucas', url: 'buy' },
+    // The Kerstmarkt in the shop: the card op naam van de koper with a number, and the event's own product
+    { name: 'shop-buyer-tickets', who: 'lucas', url: () => `buy?event=${D.events.xmas}`, before: async (p) => {
+        await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await wait(500);
+    } },
+    // Aanbod: what a visitor without an account sees
+    { name: 'shop-offer', who: 'guest', url: 'offer' },
     { name: 'shop-volunteer', who: 'lucas', url: 'volunteer' },
 ];
 
@@ -214,6 +226,13 @@ async function loginAdmin(context, username) {
     return page;
 }
 
+async function guestPage(context) {
+    const page = await context.newPage();
+    await page.setViewport({ width: 1280, height: 800 });
+    await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+    return page;
+}
+
 async function loginShop(context, email) {
     const page = await context.newPage();
     await page.setViewport({ width: 1280, height: 800 });
@@ -234,7 +253,9 @@ async function loginShop(context, email) {
         if (!pages[who]) {
             // Each person in their own browser context (the session lives in localStorage)
             const context = await browser.createBrowserContext();
-            pages[who] = who === 'lucas' ? await loginShop(context, LUCAS) : await loginAdmin(context, who === 'julia' ? JULIA : SANNE);
+            // guest: the shop without logging in
+            pages[who] = who === 'guest' ? await guestPage(context)
+                : who === 'lucas' ? await loginShop(context, LUCAS) : await loginAdmin(context, who === 'julia' ? JULIA : SANNE);
             pages[who].on('console', (m) => { if (m.type() === 'error') console.log(`  console (${who}):`, m.text()); });
         }
         return pages[who];
@@ -244,10 +265,11 @@ async function loginShop(context, email) {
         const page = await pageFor(shot.who || 'sanne');
         const viewport = shot.viewport || { width: 1280, height: 800 };
         await page.setViewport({ ...viewport, deviceScaleFactor: shot.scale || 1 });
-        const base = shot.who === 'lucas' ? `${APP}/shop/` : `${APP}/`;
+        const shop = shot.who === 'lucas' || shot.who === 'guest';
+        const base = shop ? `${APP}/shop/` : `${APP}/`;
         const url = typeof shot.url === 'function' ? shot.url() : shot.url;
         // The shop needs its tenant in the address; Sanne and Julia are in one organisation (and favourites match the plain address)
-        const target = shot.who === 'lucas' ? `${base}${url}${url.includes('?') ? '&' : '?'}t=${T}` : `${base}${url}`;
+        const target = shop ? `${base}${url}${url.includes('?') ? '&' : '?'}t=${T}` : `${base}${url}`;
         await page.goto(target, { waitUntil: 'networkidle0' });
         await settle(page);
         if (shot.before) { await shot.before(page); await settle(page); }

@@ -53,6 +53,10 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
   bestandsknoppen in het Engels) en, als je als root draait, `--no-sandbox` voor Chromium.
 - Staat de database in een andere tijdzone dan PHP (`Europe/Amsterdam`), dan staan de terminals op "Offline". Zet
   dan tijdens het maken `SET GLOBAL time_zone = '+01:00'` (winter) en daarna weer `'SYSTEM'`.
+- `env.sh` start de backend met `MAILBOX_PRIVATE_HOSTS=1`: de backend controleert anders of de (fictieve) mailserver
+  `mail.vlietdorp.example` bestaat, en dan stopt `seed.js` bij de mailboxen.
+- Vraagt MariaDB om een wachtwoord voor root, geef het mee: `MYSQL_PWD=... sh env.sh reset-db` (ook bij `start`).
+- Een opname met `who: 'guest'` opent de webshop zonder in te loggen (bijvoorbeeld `shop-offer`, het Aanbod).
 - Loopt `schema.sql` van de backend achter op de migraties (een seed-fout "Unknown column"), maak de lege database
   dan met `php src/migrate.php` in plaats van `env.sh reset-db`.
 
