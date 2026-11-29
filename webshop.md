@@ -206,6 +206,10 @@ Producten**.
 Per product stel je de naam, omschrijving, prijs, **voorraad**, **max. per bestelling** en de verkoopperiode in, en of
 het **te koop in de webshop** is. Vink **Af te halen** aan als de koper het product ergens ophaalt.
 
+Hoort een product bij één evenement (bijvoorbeeld muntjes voor de markt), kies dan dat **Evenement**. In de webshop staat
+het dan bij dat evenement: kiest de koper een evenement, dan ziet die de producten van dat evenement en de algemene. Laat
+je het leeg (**Algemeen**), dan hoort het bij elk evenement, zoals een tas of een lidmaatschapspas.
+
 Met **Foto in de webshop** kies je een foto (JPEG, PNG of WebP). Die staat klein bij het product in de webshop en wordt
 met een klik groot. Een nieuwe foto vervangt de oude; **Foto verwijderen** haalt hem weg. Foto's uit EventVOX 1 zijn
 overgenomen. Gebruik je EventVOX 1 nog, dan delen beide dezelfde foto: wijzig je hem hier, dan verandert hij daar ook.
