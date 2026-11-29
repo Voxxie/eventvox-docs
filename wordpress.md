@@ -52,6 +52,13 @@ staat kant-en-klaar in EventVOX op de eventpagina bij **Delen**.
 In de lijst staan de evenementen die nu te koop zijn. Een evenement dat je eerder koos en dat niet meer te koop is
 (uitverkocht of voorbij), blijft gekozen als *Eerder gekozen evenement*.
 
+**Bron** (herkomst): wil je in EventVOX bij [Rapportages → Herkomst]({{ '/rapportages/#herkomst' | relative_url }}) zien
+hoeveel er via je eigen site besteld is, vul dan bij het blok **Bron** de code van een bron in (die maak je in EventVOX
+bij **Delen** op de eventpagina), of gebruik `bron="..."` in de shortcode: `[eventvox_webshop bron="website"]`. Dat
+kan ook bij `[eventvox_aanbod]` en `[eventvox_events]`: hun knoppen nemen de bron dan mee. Komt iemand op je pagina
+via een link met `?bron=...` (bijvoorbeeld een QR-code op een poster die naar je eigen site wijst), dan gaat die bron
+voor.
+
 ## Widgets
 
 Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als widget (**Weergave → Widgets**):
