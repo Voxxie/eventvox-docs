@@ -70,6 +70,8 @@ De link opent de webshop meteen bij dit event; de koper kan daar ook naar andere
 eerst wat er voor dit event te koop is en logt pas in bij het kopen. Staat de webshop uit of is er voor dit event niets
 te koop, dan zegt **Delen** dat erbij.
 
+![Delen: link, QR-code en insluitcode]({{ '/assets/images/event-share.png' | relative_url }})
+
 ## Tickettypes
 
 {: .rechten }
@@ -136,6 +138,8 @@ Voor een gewone entreekaart hoeft niet iedereen een eigen deelnemer te hebben. Z
 - toont het scanscherm bij elke kaart de naam van de koper, het type en welke kaart het is, bijvoorbeeld
   *Entree · kaart 2 van 4*;
 - telt elke kaart in de rapportages als een eigen persoon.
+
+![De webshop met een entreekaart zonder naam: een aantal in plaats van Kiezen]({{ '/assets/images/shop-buyer-tickets.png' | relative_url }})
 
 Elke kaart heeft een eigen QR-code. Hoe vaak een kaart naar binnen mag, stel je in bij het checkpoint (bijvoorbeeld
 één keer). Wil de koper een kaart toch op naam zetten, dan kan dat met **Ticket overzetten** in de webshop; daarna is

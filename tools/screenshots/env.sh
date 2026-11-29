@@ -84,7 +84,7 @@ CONF
     export DB_HOST=127.0.0.1 DB_NAME=$DB DB_USER=evx DB_PASS=evx JWT_SECRET=demo-secret-123 \
         CORS_ALLOWED_ORIGINS=http://localhost:8099 SHOP_URL=http://localhost:8099/shop/ APP_URL=http://localhost:8099 \
         FILES_URL=http://127.0.0.1:8091 FILES_API_KEY=filekey-test FILES_API_TOKEN="$FILES_API_TOKEN" \
-        VAPID_PRIVATE_KEY="$VAPID_PRIVATE_KEY" MAILBOX_KEY=$(printf 'evx-demo-mailbox-key-32-bytes!!!' | base64)
+        VAPID_PRIVATE_KEY="$VAPID_PRIVATE_KEY" MAILBOX_PRIVATE_HOSTS=1 MAILBOX_KEY=$(printf 'evx-demo-mailbox-key-32-bytes!!!' | base64)
     exec php -d date.timezone=Europe/Amsterdam -S 0.0.0.0:8090 index.php
     ;;
 *)

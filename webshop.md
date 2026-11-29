@@ -88,6 +88,8 @@ tickets van dat evenement. Een link naar **Tickets kopen** (bijvoorbeeld vanaf j
 ingelogd is ook het aanbod. Op je eigen WordPress-site kan hetzelfde met het blok
 [Aanbod]({{ '/wordpress/#aanbod' | relative_url }}).
 
+![Het aanbod voor bezoekers zonder account]({{ '/assets/images/shop-offer.png' | relative_url }})
+
 ### Groepen
 
 Wie een **groepsticket** koopt (zie het tickettype, onder **Webshop**), krijgt een groep met een **koppelcode**. Onder
@@ -139,6 +141,7 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 | Bestellen | **Leeftijd** | Wat er gebeurt als de leeftijd van een deelnemer niet past bij een tickettype met een leeftijdsgrens: een **harde eis** (niet te bestellen, ook niet zonder geboortedatum) of **alleen een waarschuwing**. Per tickettype kun je hiervan afwijken. |
 | Bestellen | **Gegevens van de koper** | Wat een koper ingevuld moet hebben om te bestellen: **niets**, een **telefoonnummer** (standaard) of **adres en telefoonnummer**. De koper controleert zijn gegevens altijd bij het bestellen. |
 | Bestellen | **Administratiekosten** | Een vast bedrag per bestelling (maximaal € 25), alleen als er een ticket in zit dat geld kost. Niet bij gratis bestellingen, bestellingen met alleen producten of verkoop aan de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}). 0: geen kosten. |
+| Bestellen | **Verkoop binnenkort** | Zet aan en kies hoeveel **dagen vooraf**: tickets waarvan de verkoop binnen die dagen begint, staan dan al in de webshop en bij **Aanbod** met *Te koop vanaf …* (datum en tijd). Bestellen kan pas als de verkoop begint. Uit: alleen wat nu te koop is. |
 | Extra | **Aanmelden als vrijwilliger via de webshop** | Bezoekers kunnen zich aanmelden als vrijwilliger, met een eigen tekst. Je keurt ze goed bij [Aanmeldingen]({{ '/vrijwilligers/#aanmeldingen' | relative_url }}). |
 | Extra | **Naam (enkelvoud / meervoud)** | Hoe abonnementen in de webshop heten, bijvoorbeeld "Donateurschap" / "Donateurschappen". |
 
