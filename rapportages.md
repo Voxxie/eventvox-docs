@@ -34,7 +34,8 @@ bij elke rapportage hieronder staat welke.
 
 Wat er betaald is: tickets, producten, administratiekosten (als je die rekent) en het totaal, per event en per tickettype. Een bestelling telt op de dag dat
 hij betaald is. De pagina opent op het **laatste event**: het event dat het laatst begonnen is of nu loopt. Kies een
-ander event, **Alle events**, of een **periode**.
+ander event, **Alle events**, of een **periode**. Onderaan staan de bestellingen per betaalwijze en per **kanaal**
+(webshop, beheer of kassa); waar de webshopbestellingen vandaan kwamen, zie je bij [Herkomst](#herkomst).
 
 ![Verkoop]({{ '/assets/images/report-sales.png' | relative_url }})
 
@@ -50,6 +51,8 @@ bestellingen zonder bron. Een code zonder bron (zelf getypt, of de bron is verwi
 
 Alleen betaalde webshopbestellingen tellen, op de dag dat ze betaald zijn. Filter op **event** en **periode**, zoals
 bij Verkoop. Met een event tellen de bestellingen met een ticket van dat event, en alleen die tickets.
+
+![Herkomst]({{ '/assets/images/report-referrals.png' | relative_url }})
 
 ## Activiteit
 

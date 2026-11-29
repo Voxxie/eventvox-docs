@@ -606,6 +606,17 @@ async function shopAndOrders(t) {
         },
     });
 
+    // Herkomst: sources at Delen (a poster and Facebook for the walk, the Kerstmarkt's poster, the newsletter for all);
+    // the shop orders below came through them in turn, some directly
+    const source = async (name, event) => (await api('POST', '/webshop/referrals', { token: t, body: { name, event_uuid: event } })).code;
+    const walkSources = [await source('Poster bibliotheek', state.events.walk), await source('Facebook', state.events.walk)];
+    const xmasSources = [await source('Poster supermarkt', state.events.xmas)];
+    const newsletter = await source('Nieuwsbrief', null);
+    const referralOf = (types, i) => {
+        const list = types[0].startsWith('xmas') ? [...xmasSources, newsletter, null] : [...walkSources, newsletter, walkSources[0], null];
+        return list[i % list.length];
+    };
+
     state.orders = [];
     const shopLogin = async (p) => (await api('POST', '/login', { body: { username: p.email, password: PASSWORD, audience: 'shop' }, tenant: null })).token;
     const T = state.types;
@@ -642,7 +653,7 @@ async function shopAndOrders(t) {
     ];
     const tokens = {};
     const participants = {};
-    for (const [b, who, types, products, how] of plan) {
+    for (const [i, [b, who, types, products, how]] of plan.entries()) {
         const p = BUYERS[b];
         if (!tokens[b]) {
             tokens[b] = await shopLogin(p);
@@ -658,7 +669,7 @@ async function shopAndOrders(t) {
         if (how === 'admin') {
             order = await api('POST', '/orders', { token: t, body: { user_uuid: state.users[p.email].uuid, paid: true, items } });
         } else {
-            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
+            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', referral: referralOf(types, i) ?? undefined, contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
             if (how === 'shop-paid' && order.status !== 'paid') await api('POST', `/orders/${order.order_uuid}/pay`, { token: t });
         }
         state.orders.push({ uuid: order.order_uuid, buyer: p.email, how });
