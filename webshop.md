@@ -78,6 +78,16 @@ de knoppen **Alle tickets**, **Mijn bestellingen** en **Groepen** (met het aanta
 kopen**. Heeft de koper niets voor komende evenementen, dan staat er een knop **Tickets kopen** en, als er eerdere
 tickets zijn, de link **Eerdere tickets bekijken**.
 
+### Aanbod zonder inloggen
+
+Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
+de geldigheid en wat er nog is (*Nog 12 beschikbaar* of *Uitverkocht*), en de producten. Tickets die alleen voor leden
+of een bepaalde rol zijn, staan er niet bij; zijn die er, dan staat bovenaan *Log in om ook de tickets voor leden te
+zien*. Met **Kopen** bij een evenement logt de bezoeker in (of maakt een account aan) en komt daarna meteen bij de
+tickets van dat evenement. Een link naar **Tickets kopen** (bijvoorbeeld vanaf je eigen site) opent voor wie niet
+ingelogd is ook het aanbod. Op je eigen WordPress-site kan hetzelfde met het blok
+[Aanbod]({{ '/wordpress/#aanbod' | relative_url }}).
+
 ### Groepen
 
 Wie een **groepsticket** koopt (zie het tickettype, onder **Webshop**), krijgt een groep met een **koppelcode**. Onder

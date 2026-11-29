@@ -51,7 +51,8 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 
 | Wat | Shortcode | Toont |
 |-----|-----------|-------|
-| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum en plaats, en een knop naar de webshop |
+| Aanbod | `[eventvox_aanbod]` | Wat er nog te koop is: per event de tickets met prijs en *Nog 12* of *Uitverkocht*, een knop **Kopen**, en de producten. Zie [Aanbod](#aanbod) |
+| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop |
 | Pick-Up rondes | `[eventvox_pickup_rondes aantal="5"]` | De ophaalrondes die nog plaats hebben, met een knop **Aanmelden** |
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger** |
 
@@ -60,6 +61,26 @@ Bezoekers zien niets als er niets te tonen is (bijvoorbeeld als aanmelden als vr
 beheerder ingelogd, dan zie je een korte melding waarom.
 
 De gegevens worden een paar minuten bewaard; een nieuwe ronde of een nieuw event staat er dus binnen vijf minuten.
+Prijzen en beschikbaarheid (Aanbod, *vanaf € …* bij Komende events) worden elke minuut opnieuw opgehaald.
+
+### Aanbod
+
+Laat bezoekers op je eigen site zien welke tickets er nog zijn, zonder dat ze hoeven in te loggen. Zet het blok
+**EventVOX aanbod** op een pagina, of de shortcode:
+
+| Shortcode | Wat |
+|-----------|-----|
+| `[eventvox_aanbod]` | Alle events die te koop zijn (de eerste 5), met de producten |
+| `[eventvox_aanbod event="..."]` | Alleen dit event, bijvoorbeeld op de pagina over dat evenement. Het ID van het event staat in EventVOX in het adres van de eventpagina (`event?uuid=...`) |
+| `[eventvox_aanbod producten="nee"]` | Zonder de producten |
+| `[eventvox_aanbod knop="Kaarten kopen"]` | Een eigen tekst op de knop |
+
+Per event staan de tickets die iedereen mag kopen, met de prijs en *Nog 12* (als er nog 20 of minder zijn) of
+*Uitverkocht*. Tickets die alleen voor leden of een bepaalde rol zijn, staan er niet; zijn die er wel, dan staat
+eronder *Leden zien na inloggen nog meer tickets*. **Kopen** gaat naar je pagina met de webshop (met dat event), of
+anders naar de webshop van EventVOX. Daar logt de bezoeker in of maakt een account aan, en bestelt.
+
+De widget **EventVOX: Aanbod** is dezelfde lijst voor een zijbalk, zonder de producten.
 
 ## Sponsoren
 
