@@ -52,6 +52,11 @@ bestellingen zonder bron. Een code zonder bron (zelf getypt, of de bron is verwi
 Alleen betaalde webshopbestellingen tellen, op de dag dat ze betaald zijn. Filter op **event** en **periode**, zoals
 bij Verkoop. Met een event tellen de bestellingen met een ticket van dat event, en alleen die tickets.
 
+**Over de tijd**: een grafiek laat per dag, week of maand zien hoeveel er via de drukste bronnen en direct besteld
+is. Zo zie je wanneer een poster of bericht effect had. Per dag bij een korte periode (tot twee maanden), per week tot
+twee jaar, daarboven per maand. De tabel **Per periode** eronder heeft de precieze aantallen (ook naar Excel). Klik op
+een bron in de tabel **Per bron** voor de bestellingen die via die bron kwamen.
+
 ![Herkomst]({{ '/assets/images/report-referrals.png' | relative_url }})
 
 ## Activiteit

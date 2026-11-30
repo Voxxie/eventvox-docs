@@ -65,6 +65,12 @@ kan ook bij `[eventvox_aanbod]` en `[eventvox_events]`: hun knoppen nemen de bro
 via een link met `?bron=...` (bijvoorbeeld een QR-code op een poster die naar je eigen site wijst), dan gaat die bron
 voor.
 
+**Inloggen met Google of Apple**: Google en Apple werken niet in een kader op een andere site. Kiest een bezoeker
+in de webshop op je site **Inloggen met Google**, dan opent de webshop los, in het hele venster, en gaat meteen door
+naar Google. Na het inloggen bestelt de bezoeker verder in die losse webshop. Bovenaan staat dan
+**Terug naar** *je site*, naar de pagina waar de webshop op stond. Inloggen met e-mailadres en wachtwoord, of met
+een link per e-mail, gebeurt gewoon in het kader.
+
 ## Widgets
 
 Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als widget (**Weergave → Widgets**):

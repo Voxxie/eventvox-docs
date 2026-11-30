@@ -71,8 +71,11 @@ tickets en scans tonen** zie je alles.
 
 **Verkoop → Bestellingen** toont alle bestellingen: uit de webshop, van de [kassa](#kassa) en uitgegeven door de
 organisatie. Filter op
-**status** (wacht op betaling, betaald, geannuleerd, verlopen), **betaalmethode** en **inhoud** (met tickets of met
-producten). De lijst toont per bestelling het aantal tickets en producten.
+**status** (wacht op betaling, betaald, geannuleerd, verlopen), **betaalmethode**, **inhoud** (met tickets of met
+producten) en **herkomst**: via een bepaalde bron, via een bron, of **direct** (webshopbestellingen zonder bron; zie
+[Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }})). De lijst toont
+per bestelling het aantal tickets en producten, het kanaal en de herkomst; die gaan ook mee in de Excel-download. Het
+filter staat in het adres, dus een gefilterde lijst kun je delen.
 
 ![Bestellingen]({{ '/assets/images/orders.png' | relative_url }})
 
@@ -82,7 +85,7 @@ Open een bestelling voor de details:
 
 - de **koper**, met zijn **adres en telefoonnummers** zoals ze waren bij het bestellen (ook bij de kassa en bij
   uitgeven), het totaal, het **kanaal** (webshop, kassa of beheer) en, als de koper via een link met een bron kwam, de
-  **herkomst** (zie [Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }}));
+  **herkomst** met de naam van de bron (zie [Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }})); klik erop voor alle bestellingen via die bron;
 - de **betalingen** (handmatig of online, met de status);
 - de **tickets** en producten, met de PDF van de hele bestelling; af te halen producten geef je hier ook af (zie
   [Productuitgifte]({{ '/webshop/#productuitgifte' | relative_url }}));
