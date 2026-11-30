@@ -7,7 +7,7 @@ permalink: /organisatie/
 # Organisatie
 {: .no_toc }
 
-Gebruikers, rollen en rechten, tijdelijke rechten, API-tokens, de AI-koppeling, het telefoonboek, het logo en de accentkleur, en het logboek.
+Gebruikers, rollen en rechten, tijdelijke rechten, API-tokens, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, en het logboek.
 {: .fs-6 .fw-300 }
 
 1. TOC
@@ -113,7 +113,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Verkoop → Bestellingen | `orders:read`{: .recht } | `orders:update`{: .recht } |
 | Verkoop → Producten | `products:read`{: .recht } | `products:create`{: .recht } `products:update`{: .recht } `products:delete`{: .recht } |
 | Verkoop → Productuitgifte | `products:read`{: .recht } | `products:update`{: .recht } uitgeven |
-| Verkoop → Webshop | `webshop:read`{: .recht } of `payment_settings:read`{: .recht } | `webshop:update`{: .recht }; betaalmethodes: `payment_settings:update`{: .recht } |
+| Verkoop → Webshop | `webshop:read`{: .recht } of `payment_settings:read`{: .recht } | `webshop:update`{: .recht } (ook logo en huisstijl); betaalmethodes: `payment_settings:update`{: .recht } |
 | Verkoop → Bezoekersgedeelte | – | Iedereen |
 | Vrijwilligers → Vrijwilligers | `employees:read`{: .recht } | `employees:create`{: .recht } `employees:update`{: .recht } `employees:delete`{: .recht }; VOG: `vogs:read`{: .recht } `vogs:create`{: .recht } `vogs:update`{: .recht } `vogs:delete`{: .recht }; `roles:assign`{: .recht } |
 | Vrijwilligers → Aanmeldingen | `employees:read`{: .recht } | `employees:create`{: .recht } `roles:assign`{: .recht } aannemen |
@@ -141,7 +141,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Organisatie → API-tokens | `api_tokens:create`{: .recht } of `api_tokens:manage`{: .recht } | `api_tokens:manage`{: .recht }: applicatie-accounts en alle tokens van de organisatie |
 | Organisatie → Telefoonboek | `users:read`{: .recht } | `users:update`{: .recht } |
 | Organisatie → Logboek | `logs:read`{: .recht } | – |
-| Platform → Tenants | – | Iedereen (je eigen organisaties); logo en accentkleur: `tenants:update`{: .recht } |
+| Platform → Tenants | – | Iedereen (je eigen organisaties); logo en huisstijl zonder webshop: `tenants:update`{: .recht } |
 
 ## Tijdelijke rechten
 
@@ -344,48 +344,13 @@ Zo stel je de telefoon in:
 Het token staat in het adres op de telefoon. Trek het in als een telefoon weg is of gestolen wordt, en maak een nieuw
 token voor de andere telefoons.
 
-## Logo
+## Logo en huisstijl
 
-{: .rechten }
-**Rechten:** `tenants:update`{: .recht }. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+Het logo, de accentkleur, het lettertype en de hoeken van je organisatie stel je in bij **Verkoop → Webshop**, tabblad
+**Huisstijl**: zie [Huisstijl]({{ '/webshop/#huisstijl' | relative_url }}). Daarvoor is `webshop:update`{: .recht } genoeg.
 
-Je organisatie kan een eigen logo hebben. Het staat in de webshop bovenin (in plaats van de naam), rechtsboven op de
-tickets (PDF), en in de beheeromgeving bij de tenantkeuze.
-
-Ga naar **Tenants**, klik bij je organisatie op **Bewerken** en kies bij **Logo** een bestand: PNG (het liefst met
-een transparante achtergrond), JPEG of WebP, maximaal 2 MB. Klik **Opslaan**. Een nieuw logo vervangt het oude; met
-**Logo verwijderen** haal je het weg.
-
-![Logo]({{ '/assets/images/tenant-logo.png' | relative_url }})
-
-### Accentkleur
-
-Met een accentkleur passen de webshop en het Pick-Up-formulier beter bij je huisstijl: knoppen, links, vinkjes en het
-gemarkeerde menu-item krijgen die kleur. Op de tickets (PDF) krijgt de kop die kleur als het tickettype geen eigen kleur
-heeft.
-
-Ga naar **Tenants**, klik bij je organisatie op **Bewerken**, zet **Eigen kleur in de huisstijl** aan en kies een kleur.
-Je ziet meteen een voorbeeldknop en -link. Klik **Opslaan**. Zet je het weer uit, dan krijgen de pagina's de
-standaardkleuren van EventVOX.
-
-{: .tip }
-Een lichte kleur, zoals geel of lichtoranje, kan ook: de knoppen krijgen dan vanzelf donkere tekst en links een
-donkerder tint, zodat alles leesbaar blijft. De beheeromgeving zelf houdt de kleur die je in je profiel kiest.
-
-### Huisstijl: lettertype en hoeken
-
-Onder de accentkleur kies je ook een **Lettertype** en de **Hoeken** van knoppen en vakken (**Recht**, **Licht
-afgerond** of **Rond**). De webshop en het Pick-Up-formulier nemen ze over; de voorbeeldknop laat meteen zien hoe het
-wordt. Leeg laten: de standaard van EventVOX.
-
-- **Lettertypen**: de gewone lettertypen van elke computer (Arial, Verdana, Trebuchet, Georgia, Times) en een vaste
-  lijst die EventVOX zelf meelevert (onder meer Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, Merriweather en
-  Playfair Display). Ze komen van EventVOX zelf, dus bezoekers worden niet naar Google gestuurd.
-- **Op je eigen site**: zet je de webshop met de [WordPress-plugin]({{ '/wordpress/#in-de-stijl-van-je-site' | relative_url }})
-  op je site, dan gaat de stijl van je site voor.
-- **Een knop naar de webshop** in deze huisstijl staat bij **Delen** (op de eventpagina en bij Webshop): kopieer de
-  knop-code en plak hem op een website of in een nieuwsbrief. De knop gebruikt je accentkleur en hoeken; als lettertype
-  een gewoon lettertype uit de lijst, anders dat van de site waar hij op staat.
+Heeft je organisatie de module Webshop niet, dan staan ze bij **Tenants**: klik bij je organisatie op **Bewerken**
+(`tenants:update`{: .recht }). Het Pick-Up-formulier en de tickets gebruiken ze ook zonder webshop.
 
 ## Logboek
 
