@@ -113,11 +113,21 @@ gebruik de shortcode:
 ```
 
 - **Tekst**: wat er op de knop staat (leeg: *Kaarten kopen*).
-- **Evenement**: de knop gaat naar dat evenement; leeg naar de hele webshop.
+- **Evenement**: de knop gaat naar dat evenement; leeg naar de hele webshop. In het blok kies je het uit een lijst; in de
+  shortcode zet je het [ID van het event](#het-id-van-een-event).
 - **Bron**: bestellingen via deze knop tellen bij die [bron]({{ '/rapportages/#herkomst' | relative_url }}).
 
 De knop gaat naar je eigen pagina met de webshop (Instellingen → EventVOX), of anders naar EventVOX zelf, in de stijl
 van je site. Zonder WordPress: de knop-code bij **Delen** in EventVOX.
+
+### Het ID van een event
+
+Bij `event="..."` (de knop, de webshop, Aanbod en Komende events) hoort het ID van het event: een lange code zoals
+`3f2a1b4c-5d6e-4f70-8a9b-0c1d2e3f4a5b`. Je vindt het in EventVOX op de eventpagina bij **Delen**, in de regel over de
+WordPress-plugin. Je mag ook de link naar de webshop van dat event plakken (die staat ook bij Delen).
+
+Iets anders, zoals de naam van het event of een voorbeeld als `event="…"`, werkt niet: dan toont de plugin alle events
+(of gaat de knop naar de hele webshop). Ben je ingelogd als beheerder, dan zie je op de pagina een melding.
 
 ## Widgets
 
@@ -126,9 +136,9 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 | Wat | Shortcode | Toont |
 |-----|-----------|-------|
 | Aanbod | `[eventvox_aanbod]` | Wat er nog te koop is: per event de tickets met prijs en *Nog 12* of *Uitverkocht*, een knop **Kopen**, en de producten. Zie [Aanbod](#aanbod) |
-| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop |
+| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's) |
 | Pick-Up rondes | `[eventvox_pickup_rondes aantal="5"]` | De ophaalrondes die nog plaats hebben, met een knop **Aanmelden** |
-| Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger** |
+| Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
 De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een eigen tekst (`tekst="..."`).
 Bezoekers zien niets als er niets te tonen is (bijvoorbeeld als aanmelden als vrijwilliger uit staat). Ben je als
@@ -188,6 +198,8 @@ andere gegevens van de sponsor komen niet op je site.
 | Per pakket, met een kopje | `groeperen="nee"` | Uit: alle logo's in één raster, wel de hoogste pakketten eerst |
 | Naam onder het logo | `namen="ja"` | |
 | Jaar | `jaar="2025"` | Een ander jaar dan dit jaar (leeg of 0: dit jaar) |
+| Hoogstens zoveel sponsoren | `aantal="12"` | Een korte selectie, bijvoorbeeld op de homepage: de hoogste pakketten eerst (leeg of 0: alle) |
+| Alleen sponsoren met een logo | `alleen_logos="ja"` | Een rij logo's zonder losse namen ertussen |
 
 Voor de zijbalk is er de widget **EventVOX: Sponsoren**: één raster met logo's, met dezelfde keuze voor pakketten.
 
