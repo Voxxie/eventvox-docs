@@ -71,6 +71,32 @@ naar Google. Na het inloggen bestelt de bezoeker verder in die losse webshop. Bo
 **Terug naar** *je site*, naar de pagina waar de webshop op stond. Inloggen met e-mailadres en wachtwoord, of met
 een link per e-mail, gebeurt gewoon in het kader.
 
+## In de stijl van je site
+
+De webshop, de vrijwilligerspagina en het Pick-Up formulier nemen de stijl van je site over: de kleur van de knoppen
+en links, de tekstkleur, het lettertype en de hoeken. In het kader schijnt de achtergrond van je site door, zodat de
+webshop geen grijs blok op je pagina is.
+
+![Links de webshop zonder, rechts met de stijl van de site]({{ '/assets/images/wordpress-stijl-voor-na.png' | relative_url }})
+
+Je kiest het bij **Instellingen → EventVOX → Uiterlijk**:
+
+| Stijl | Wat |
+|-------|-----|
+| **Automatisch uit het thema** (standaard) | De plugin leest de kleuren, het lettertype en de hoeken uit je thema. Wat je eronder zelf invult, gaat voor. Onder de keuze staat wat er in het thema gevonden is. |
+| **Alleen wat ik hieronder invul** | Alleen je eigen accentkleur, tekstkleur, lettertype en hoeken. |
+| **Uit** | De stijl van EventVOX, zoals voorheen. |
+
+- **Een klassiek thema** (zonder blokken) geeft geen stijl door; vul dan zelf de kleuren en het lettertype in.
+- **Het lettertype van je thema** levert de plugin zelf aan EventVOX. Een lettertype van een andere plek (een adres
+  dat je zelf invult) laadt alleen als die site dat toestaat.
+- **Een donkere site**: vul bij **Achtergrond van de site** de kleur in (of het thema geeft die door). Is die donker,
+  dan houdt de webshop zijn eigen lichte achtergrond, zodat de tekst leesbaar blijft.
+- **Per blok** kun je de stijl uitzetten: zet **Stijl van de site toepassen** uit, of gebruik `stijl="nee"` in de
+  shortcode, bijvoorbeeld `[eventvox_webshop stijl="nee"]`.
+
+Opent de webshop los (na inloggen met Google of Apple), dan houdt hij de stijl van je site.
+
 ## Widgets
 
 Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als widget (**Weergave → Widgets**):
