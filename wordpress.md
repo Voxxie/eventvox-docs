@@ -205,5 +205,5 @@ inschakelen**. WordPress kijkt een paar keer per dag; via **Dashboard → Update
 ## Zonder WordPress
 
 Op een andere site kan het ook: de insluitcode van de webshop en de vrijwilligerspagina en een knop-code in de
-[huisstijl]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) van je organisatie staan bij **Webshop → Delen**,
+[huisstijl]({{ '/webshop/#huisstijl' | relative_url }}) van je organisatie staan bij **Webshop → Delen**,
 het adres van het Pick-Up formulier om in te sluiten bij **Pick-Up → Aanmeldformulier**.

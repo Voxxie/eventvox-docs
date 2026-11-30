@@ -154,6 +154,8 @@ const SHOTS = [
     { name: 'report-pickups', url: 'reports-pickups', viewport: { width: 1280, height: 1100 } },
     // Verkoop en webshop
     { name: 'webshop', url: 'webshop' },
+    // Logo, accent colour, font and corners with the preview
+    { name: 'webshop-huisstijl', url: 'webshop?tab=huisstijl' },
     { name: 'products', url: 'products' },
     { name: 'product-pickups', url: 'product-pickups' },
     { name: 'subscription', url: () => `subscription?uuid=${D.subscription}` },
@@ -179,15 +181,6 @@ const SHOTS = [
     { name: 'roles', url: 'roles' },
     { name: 'phonebook', url: 'phonebook' },
     { name: 'mcp', url: 'api-tokens', element: '[data-shot]', before: cardWith('AI-koppeling') },
-    // The dialog over the page (on a wide screen), cut out at 500 x 744
-    { name: 'tenant-logo', url: 'tenants', viewport: { width: 1280, height: 744 }, clip: async (p) => {
-        const box = await (await p.$('.modal.show .modal-dialog')).boundingBox();
-        return { x: Math.round(box.x + box.width / 2 - 250), y: 0, width: 500, height: 744 };
-    }, before: async (p) => {
-        await clickText(p, 'button, a', 'Bewerken');
-        await p.waitForSelector('.modal.show');
-        await wait(600);
-    } },
     // Voor vrijwilligers (Julia)
     { name: 'vrijw-my-schedule', who: 'julia', url: 'my-schedule' },
     // Julia's Pick-Up round on her phone: the address cards

@@ -34,13 +34,12 @@ mandje staat dan bijvoorbeeld *2 × Entree, Op jouw naam*. De kaarten komen op d
 Zo ziet de webshop eruit:
 
 - Bovenin staat het **logo** van je organisatie, of de naam als je geen logo hebt (zie
-  [Logo]({{ '/organisatie/#logo' | relative_url }})). Daarnaast het menu: **Overzicht**, **Tickets kopen**, **Mijn tickets**
+  [logo]({{ '/webshop/#huisstijl' | relative_url }})). Daarnaast het menu: **Overzicht**, **Tickets kopen**, **Mijn tickets**
   en wat er verder aanstaat, met rechts **Mijn account** (gegevens, bestellingen, uitloggen). De pagina waar je bent, is gemarkeerd.
 - Op een telefoon zit het menu achter de knop **Menu**. Wie ingelogd is, heeft onderin ook een vaste balk met
   **Overzicht**, **Kopen**, **Tickets** en **Account**.
 - Onderaan staat klein *Mogelijk gemaakt door EventVOX*.
-- Knoppen en links krijgen de [accentkleur]({{ '/organisatie/#accentkleur' | relative_url }}) van je organisatie, als je die instelt,
-  en het [lettertype en de hoeken]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) die je kiest.
+- Knoppen, links en letters volgen de [huisstijl](#huisstijl) van je organisatie: accentkleur, lettertype en hoeken.
 - Staat de webshop op je eigen site (de [WordPress-plugin]({{ '/wordpress/' | relative_url }}) of de insluitcode), dan
   laat hij logo en naam weg: je site heeft die al. Er staat dan alleen een smalle balk met het menu, zonder de balk onderin.
 
@@ -122,6 +121,7 @@ Ga naar **Verkoop → Webshop**. De instellingen staan in tabbladen:
 - **Betalen**: de betaalmethodes en de koppelingen met online betaalproviders;
 - **Bestellen**: hoe lang bestellingen tickets vasthouden, administratiekosten, gegevens van de koper en leeftijd;
 - **Extra**: vrijwilligers en abonnementen (alleen met die modules);
+- **Huisstijl**: het logo, de accentkleur, het lettertype en de hoeken, met een voorbeeld (zie [Huisstijl](#huisstijl));
 - **Delen**: het adres van de webshop en de code om hem in te sluiten; met de module Vrijwilligers ook die van de aanmeldpagina voor vrijwilligers.
 
 Met **Opslaan** onderin bewaar je alle tabbladen in één keer; je kunt dus rustig tussen de tabbladen wisselen. Staat
@@ -147,7 +147,7 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 | Extra | **Naam (enkelvoud / meervoud)** | Hoe abonnementen in de webshop heten, bijvoorbeeld "Donateurschap" / "Donateurschappen". |
 
 Op het tabblad **Delen** staan het **adres van de webshop**, een **knop-code** (een knop **Naar de webshop** in de
-[huisstijl]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) van je organisatie, om op een site of in
+[huisstijl](#huisstijl) van je organisatie, om op een site of in
 een nieuwsbrief te plakken) en de code om hem **in te sluiten op je eigen site** (een iframe met een klein script). Plak de hele code op je site: dan wordt de webshop precies zo hoog als nodig, zonder eigen
 scrollbalk, en scrolt je pagina naar het begin van de webshop als een bezoeker naar een andere pagina gaat.
 
@@ -160,6 +160,30 @@ Met de module Vrijwilligers staan daar ook het adres en de insluitcode van de **
 {: .info }
 De koper ziet de administratiekosten in het winkelmandje ("incl. € … administratiekosten"), bij de bestelling en in de
 bevestigingsmail. Ze tellen mee in het bedrag dat online betaald wordt.
+
+### Huisstijl
+
+Op het tabblad **Huisstijl** geef je de webshop het uiterlijk van je organisatie. Rechts zie je een stukje webshop dat
+meteen meeverandert. Met **Opslaan** onderin bewaar je het, samen met de rest.
+
+![Het tabblad Huisstijl met het voorbeeld]({{ '/assets/images/webshop-huisstijl.png' | relative_url }})
+
+| Instelling | Wat |
+|:-----------|:----|
+| **Logo** | Bovenin de webshop (in plaats van de naam), rechtsboven op de tickets en in de beheeromgeving bij de keuze van de organisatie. PNG (het liefst met een doorzichtige achtergrond), JPEG of WebP, maximaal 2 MB. Een nieuw logo vervangt het oude; met **Logo verwijderen** haal je het weg. |
+| **Accentkleur** | Zet **Eigen kleur in de huisstijl** aan en kies een kleur: knoppen, links, vinkjes en het gemarkeerde menu-item krijgen die kleur. Op de tickets krijgt de kop die kleur als het tickettype geen eigen kleur heeft. Uit: de kleuren van EventVOX. |
+| **Lettertype** | De gewone lettertypen van elke computer (Arial, Verdana, Trebuchet, Georgia, Times) of een lettertype dat EventVOX zelf meelevert (onder meer Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, Merriweather en Playfair Display). Bezoekers worden daarvoor niet naar Google gestuurd. |
+| **Hoeken** | Van knoppen en vakken: **Recht**, **Licht afgerond** of **Rond**. |
+
+- Het **Pick-Up-formulier** gebruikt dezelfde huisstijl, en de **knop-code** bij Delen ook.
+- Zet je de webshop met de [WordPress-plugin]({{ '/wordpress/#in-de-stijl-van-je-site' | relative_url }}) op je site, dan
+  gaat de stijl van je site voor.
+- Een lichte kleur, zoals geel of lichtoranje, kan ook: knoppen krijgen dan vanzelf donkere tekst en links een donkerder
+  tint, zodat alles leesbaar blijft. De beheeromgeving zelf houdt de kleur die je in je profiel kiest.
+
+{: .info }
+De huisstijl hoort bij je organisatie. Heeft je organisatie de webshop niet aan (bijvoorbeeld alleen Pick-Up), dan stel
+je hem in bij **Tenants**: klik bij je organisatie op **Bewerken**.
 
 ### Betaalmethodes
 
