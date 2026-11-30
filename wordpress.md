@@ -97,6 +97,28 @@ Je kiest het bij **Instellingen → EventVOX → Uiterlijk**:
 
 Opent de webshop los (na inloggen met Google of Apple), dan houdt hij de stijl van je site.
 
+**Links naar EventVOX**: heb je geen eigen pagina met de webshop gekozen, dan gaan de knoppen van Aanbod, Komende events,
+Pick-Up rondes, Vrijwilliger worden en de [EventVOX knop](#eventvox-knop) rechtstreeks naar EventVOX. Die pagina's
+openen dan ook in de stijl van je site, en de webshop toont bovenaan **Terug naar** *je site*. Uitzetten kan per blok
+(**Stijl van de site meegeven**) of met `stijl="nee"`.
+
+## EventVOX knop
+
+Eén knop naar de webshop, in de knopstijl van je thema: het is een gewone WordPress-knop, dus hij krijgt dezelfde
+kleur, hoeken en hetzelfde lettertype als de andere knoppen op je site. Zoek in de editor het blok **EventVOX knop**, of
+gebruik de shortcode:
+
+```
+[eventvox_knop tekst="Kaarten kopen" event="<ID van het event>" bron="website"]
+```
+
+- **Tekst**: wat er op de knop staat (leeg: *Kaarten kopen*).
+- **Evenement**: de knop gaat naar dat evenement; leeg naar de hele webshop.
+- **Bron**: bestellingen via deze knop tellen bij die [bron]({{ '/rapportages/#herkomst' | relative_url }}).
+
+De knop gaat naar je eigen pagina met de webshop (Instellingen → EventVOX), of anders naar EventVOX zelf, in de stijl
+van je site. Zonder WordPress: de knop-code bij **Delen** in EventVOX.
+
 ## Widgets
 
 Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als widget (**Weergave → Widgets**):
@@ -182,5 +204,6 @@ inschakelen**. WordPress kijkt een paar keer per dag; via **Dashboard → Update
 
 ## Zonder WordPress
 
-Op een andere site kan het ook: de insluitcode van de webshop en de vrijwilligerspagina staat bij **Webshop → Delen**,
+Op een andere site kan het ook: de insluitcode van de webshop en de vrijwilligerspagina en een knop-code in de
+[huisstijl]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) van je organisatie staan bij **Webshop → Delen**,
 het adres van het Pick-Up formulier om in te sluiten bij **Pick-Up → Aanmeldformulier**.

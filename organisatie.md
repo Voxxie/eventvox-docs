@@ -372,6 +372,21 @@ standaardkleuren van EventVOX.
 Een lichte kleur, zoals geel of lichtoranje, kan ook: de knoppen krijgen dan vanzelf donkere tekst en links een
 donkerder tint, zodat alles leesbaar blijft. De beheeromgeving zelf houdt de kleur die je in je profiel kiest.
 
+### Huisstijl: lettertype en hoeken
+
+Onder de accentkleur kies je ook een **Lettertype** en de **Hoeken** van knoppen en vakken (**Recht**, **Licht
+afgerond** of **Rond**). De webshop en het Pick-Up-formulier nemen ze over; de voorbeeldknop laat meteen zien hoe het
+wordt. Leeg laten: de standaard van EventVOX.
+
+- **Lettertypen**: de gewone lettertypen van elke computer (Arial, Verdana, Trebuchet, Georgia, Times) en een vaste
+  lijst die EventVOX zelf meelevert (onder meer Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, Merriweather en
+  Playfair Display). Ze komen van EventVOX zelf, dus bezoekers worden niet naar Google gestuurd.
+- **Op je eigen site**: zet je de webshop met de [WordPress-plugin]({{ '/wordpress/#in-de-stijl-van-je-site' | relative_url }})
+  op je site, dan gaat de stijl van je site voor.
+- **Een knop naar de webshop** in deze huisstijl staat bij **Delen** (op de eventpagina en bij Webshop): kopieer de
+  knop-code en plak hem op een website of in een nieuwsbrief. De knop gebruikt je accentkleur en hoeken; als lettertype
+  een gewoon lettertype uit de lijst, anders dat van de site waar hij op staat.
+
 ## Logboek
 
 {: .rechten }

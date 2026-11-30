@@ -39,7 +39,8 @@ Zo ziet de webshop eruit:
 - Op een telefoon zit het menu achter de knop **Menu**. Wie ingelogd is, heeft onderin ook een vaste balk met
   **Overzicht**, **Kopen**, **Tickets** en **Account**.
 - Onderaan staat klein *Mogelijk gemaakt door EventVOX*.
-- Knoppen en links krijgen de [accentkleur]({{ '/organisatie/#accentkleur' | relative_url }}) van je organisatie, als je die instelt.
+- Knoppen en links krijgen de [accentkleur]({{ '/organisatie/#accentkleur' | relative_url }}) van je organisatie, als je die instelt,
+  en het [lettertype en de hoeken]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) die je kiest.
 - Staat de webshop op je eigen site (de [WordPress-plugin]({{ '/wordpress/' | relative_url }}) of de insluitcode), dan
   laat hij logo en naam weg: je site heeft die al. Er staat dan alleen een smalle balk met het menu, zonder de balk onderin.
 
@@ -145,8 +146,9 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 | Extra | **Aanmelden als vrijwilliger via de webshop** | Bezoekers kunnen zich aanmelden als vrijwilliger, met een eigen tekst. Je keurt ze goed bij [Aanmeldingen]({{ '/vrijwilligers/#aanmeldingen' | relative_url }}). |
 | Extra | **Naam (enkelvoud / meervoud)** | Hoe abonnementen in de webshop heten, bijvoorbeeld "Donateurschap" / "Donateurschappen". |
 
-Op het tabblad **Delen** staan het **adres van de webshop** en de code om hem **in te sluiten op je eigen site** (een iframe
-met een klein script). Plak de hele code op je site: dan wordt de webshop precies zo hoog als nodig, zonder eigen
+Op het tabblad **Delen** staan het **adres van de webshop**, een **knop-code** (een knop **Naar de webshop** in de
+[huisstijl]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }}) van je organisatie, om op een site of in
+een nieuwsbrief te plakken) en de code om hem **in te sluiten op je eigen site** (een iframe met een klein script). Plak de hele code op je site: dan wordt de webshop precies zo hoog als nodig, zonder eigen
 scrollbalk, en scrolt je pagina naar het begin van de webshop als een bezoeker naar een andere pagina gaat.
 
 {: .let_op }
