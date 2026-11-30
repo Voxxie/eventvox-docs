@@ -120,6 +120,26 @@ gebruik de shortcode:
 De knop gaat naar je eigen pagina met de webshop (Instellingen → EventVOX), of anders naar EventVOX zelf, in de stijl
 van je site. Zonder WordPress: de knop-code bij **Delen** in EventVOX.
 
+### Een event op naam kiezen
+
+Een ID moet je elk jaar opnieuw invullen, omdat een nieuw event een nieuw ID krijgt. Kies het event daarom liever op
+naam:
+
+```
+[eventvox_knop tekst="Tickets kopen" event_naam="Creatieve"]
+```
+
+- De knop gaat naar het **eerstvolgende** event waarvan de naam begint met "Creatieve". Hoofdletters maken niet uit.
+  Het event moet te koop zijn, of binnenkort in de verkoop komen (Verkoop binnenkort bij de webshop-instellingen).
+- Volgend jaar pakt de knop vanzelf het nieuwe event, zodra dat in de webshop staat.
+- Vindt hij niets, dan gaat de knop naar de hele webshop. Bezoekers zien geen melding; ben je ingelogd als beheerder,
+  dan wel.
+- Het werkt ook bij de webshop, Aanbod en Komende events. Bij Komende events toont
+  `[eventvox_events event_naam="Mini-Gestel"]` alle events die zo beginnen, handig voor een eigen lijstje op de pagina
+  van dat event.
+- In de blokken heet het **Of op naam**. Kies je ook een event uit de lijst (of vul je `event="..."` in), dan gaat dat
+  voor.
+
 ### Het ID van een event
 
 Bij `event="..."` (de knop, de webshop, Aanbod en Komende events) hoort het ID van het event: een lange code zoals
@@ -141,6 +161,11 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
 De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een eigen tekst (`tekst="..."`).
+
+**Niets te tonen?** Pick-Up rondes, Komende events, Aanbod en Sponsoren tonen dan een korte melding. Met `leeg="..."`
+zet je daar je eigen tekst neer, bijvoorbeeld `[eventvox_pickup_rondes leeg="De rondes voor 2027 komen in januari"]`.
+Met `leeg=""` toont het blok helemaal niets, zodat je het ook op de homepage of in een zijbalk kunt zetten zonder dat er
+een lege melding staat. In het blok heet dat **Niets tonen als het leeg is**.
 Bezoekers zien niets als er niets te tonen is (bijvoorbeeld als aanmelden als vrijwilliger uit staat). Ben je als
 beheerder ingelogd, dan zie je een korte melding waarom.
 
