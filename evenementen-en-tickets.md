@@ -63,6 +63,9 @@ verspreiden:
 
 - de **link** naar de webshop bij dit event, om te kopiëren of in een mail of bericht te zetten;
 - een **QR-code** van die link voor een poster of flyer, te downloaden als PNG of SVG;
+- een **knop-code**: een knop **Kaarten kopen** in de [huisstijl]({{ '/organisatie/#huisstijl-lettertype-en-hoeken' | relative_url }})
+  van je organisatie (accentkleur, hoeken, lettertype), om op een website of in een nieuwsbrief te plakken. Je ziet de
+  knop er meteen boven; met een gekozen bron neemt de knop die mee;
 - de **insluitcode** om de webshop van dit event op je eigen site te zetten (met de
   [WordPress-plugin]({{ '/wordpress/' | relative_url }}) kan het ook met een blok of shortcode).
 
