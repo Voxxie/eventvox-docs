@@ -74,7 +74,7 @@ een link per e-mail, gebeurt gewoon in het kader.
 ## In de stijl van je site
 
 De webshop, de vrijwilligerspagina en het Pick-Up formulier nemen de stijl van je site over: de kleur van de knoppen
-en links, de tekstkleur, het lettertype en de hoeken. In het kader schijnt de achtergrond van je site door, zodat de
+en links, de tekstkleur, het lettertype, de tekstgrootte en de hoeken. In het kader schijnt de achtergrond van je site door, zodat de
 webshop geen grijs blok op je pagina is.
 
 ![Links de webshop zonder, rechts met de stijl van de site]({{ '/assets/images/wordpress-stijl-voor-na.png' | relative_url }})
@@ -87,6 +87,9 @@ Je kiest het bij **Instellingen → EventVOX → Uiterlijk**:
 | **Alleen wat ik hieronder invul** | Alleen je eigen accentkleur, tekstkleur, lettertype en hoeken. |
 | **Uit** | De stijl van EventVOX, zoals voorheen. |
 
+- **De tekstgrootte**: de webshop krijgt dezelfde tekstgrootte als je site; knoppen, velden en kopjes groeien mee. Groeit
+  de tekst van je thema mee met het scherm, dan neemt de plugin het midden. Wil je het anders, vul dan bij
+  **Tekstgrootte** zelf een aantal pixels in (bijvoorbeeld 16 of 18).
 - **Een klassiek thema** (zonder blokken) geeft geen stijl door; vul dan zelf de kleuren en het lettertype in.
 - **Het lettertype van je thema** levert de plugin zelf aan EventVOX. Een lettertype van een andere plek (een adres
   dat je zelf invult) laadt alleen als die site dat toestaat.
