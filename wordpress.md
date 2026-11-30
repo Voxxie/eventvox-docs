@@ -141,6 +141,11 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
 De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een eigen tekst (`tekst="..."`).
+
+**Niets te tonen?** Pick-Up rondes, Komende events, Aanbod en Sponsoren tonen dan een korte melding. Met `leeg="..."`
+zet je daar je eigen tekst neer, bijvoorbeeld `[eventvox_pickup_rondes leeg="De rondes voor 2027 komen in januari"]`.
+Met `leeg=""` toont het blok helemaal niets, zodat je het ook op de homepage of in een zijbalk kunt zetten zonder dat er
+een lege melding staat. In het blok heet dat **Niets tonen als het leeg is**.
 Bezoekers zien niets als er niets te tonen is (bijvoorbeeld als aanmelden als vrijwilliger uit staat). Ben je als
 beheerder ingelogd, dan zie je een korte melding waarom.
 
