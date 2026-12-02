@@ -107,23 +107,83 @@ Openstaande bestellingen voor betalen bij afhalen vind je met het filter status 
 **Rechten:** `pos:create`{: .recht } (module Kassa). [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Met **Kassa** in het menu (direct onder Scannen) verkoop je tickets en producten ter plekke, bijvoorbeeld aan de inschrijftafel of bij een
-kraam. De bestelling is meteen betaald, contant of met pin.
+kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie [Pinnen op een Mollie-terminal](#pinnen-op-een-mollie-terminal)).
 
 ![Kassa]({{ '/assets/images/pos.png' | relative_url }})
 
 1. **Klant**: zoek een bestaande klant op naam of e-mailadres, of kies **Nieuwe klant** en vul de naam in (het
    e-mailadres is optioneel). Een nieuwe klant krijgt een webshopaccount; is het e-mailadres al bekend, dan wordt dat
-   account gebruikt.
+   account gebruikt. Hoeft er geen naam op de tickets, kies dan **Losse verkoop (zonder klant)**: je kiest dan alleen
+   wat er verkocht wordt (zie [Losse verkoop](#losse-verkoop)).
 2. **Tickets en producten**: links staan de tickettypes van de gepubliceerde events die nog niet voorbij zijn en de
    actieve producten, als tegels met hun foto (of een icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
    tegel om hem toe te voegen; dat werkt ook goed op een touchscreen. Kies per ticket voor wie het is: de
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
-3. **Betalen**: kies **Contant** of **Pin**. Bij contant vul je in wat je ontvangt; EventVOX rekent het wisselgeld uit.
-4. **Afrekenen**. Daarna kun je de tickets meteen **printen**.
+3. **Betalen**: kies **Contant**, **Pin** of **Pin op terminal**. Bij contant vul je in wat je ontvangt; EventVOX
+   rekent het wisselgeld uit. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
+   betaling niet zelf.
+4. **Afrekenen** (bij Pin op terminal: **Pinnen op terminal**). Daarna print je de **kassabon** of de tickets, zoals
+   ingesteld bij [Kassa-instellingen](#kassa-instellingen).
 
 De verkoop staat daarna als gewone, betaalde bestelling bij **Bestellingen**, met als bron *Kassa*.
+
+### Losse verkoop
+
+Verkoop je tickets of producten waar geen naam op hoeft, bijvoorbeeld kaartjes aan de deur of munten? Klik dan bij
+**Klant** op **Losse verkoop (zonder klant)**. Je hoeft per ticket niet te kiezen voor wie het is; tik gewoon zo vaak
+op een tegel als je verkoopt. Bij **Bestellingen** staat de verkoop met als klant *Losse verkoop*. Wil je toch een
+klant kiezen, klik dan op **Toch een klant**.
+
+Sommige tickets moeten **op naam**: tickets die een lidmaatschap of rol geven, een leeftijdsgrens hebben, of alleen
+samen met een abonnement of een ander ticket gekocht mogen worden. Die kun je niet zonder klant verkopen: bij een losse
+verkoop is de tegel grijs met *Op naam: kies een klant*. Kies dan eerst een klant.
+
+### Kassabon en kassa-instellingen
+{: #kassa-instellingen }
+
+Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
+
+- **Printen na een verkoop**: een **kassabon** van 80 mm (standaard) of 58 mm voor een bonprinter, de tickets als **PDF**
+  (A4), of niet printen.
+- **De kassabon meteen printen na elke verkoop**: de bon gaat dan zonder extra klik naar de printer.
+- **Elk ticket op een eigen bon** (standaard aan): elk ticket komt op een eigen stuk, met je organisatie erop. Snijdt je
+  bonprinter na elke pagina af, dan krijgt ieder zijn eigen ticket.
+- **Mollie-terminal**: op welke terminal deze kassa pint (alleen als je terminals hebt).
+
+De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
+kassa inlogt.
+
+Op de kassabon staan je organisatie, de datum, wat er verkocht is, het totaal en hoe er betaald is. Per ticket staat
+er een **QR-code**: dezelfde code als op het PDF-ticket, dus de klant kan met de bon naar binnen.
+
+{: .info }
+De bon gaat via het gewone printvenster van de browser; kies daar je bonprinter. Wil je zonder printvenster printen,
+start Chrome dan met de optie `--kiosk-printing`: de bon gaat dan meteen naar de standaardprinter.
+
+### Pinnen op een Mollie-terminal
+
+Heeft je organisatie een pinautomaat (terminal) van Mollie en is Mollie gekoppeld bij
+[Webshop › Betalen]({{ '/webshop/' | relative_url }}), dan stuurt de kassa het bedrag zelf naar de terminal. Je hoeft het
+bedrag dan niet over te typen, en de verkoop is pas geboekt als er echt betaald is.
+
+1. Kies bij **Betalen** de knop **Pin op terminal**. Heb je meer dan één terminal, kies dan bij
+   [Kassa-instellingen](#kassa-instellingen) welke; de kassa onthoudt dat op dit apparaat.
+2. Klik op **Pinnen op terminal**. Het bedrag verschijnt op de terminal en de kassa toont *Pinnen op …: laat de klant
+   betalen*.
+3. Betaalt de klant, dan staat er na een paar seconden **Verkocht** en kun je de tickets printen.
+4. Wordt de pas geweigerd of wordt de betaling afgebroken, dan zie je **Niet betaald**. Kies **Opnieuw pinnen**, of
+   **Stoppen** om anders af te rekenen (bijvoorbeeld contant). Ook tijdens het wachten kun je met **Annuleren** stoppen.
+
+Zolang er gewacht wordt, houdt EventVOX de tickets 15 minuten voor deze klant vast. Wordt er niet betaald, dan komen ze
+weer vrij.
+
+{: .info }
+Zie je **Pin op terminal** niet? Dan heeft de Mollie-koppeling geen actieve terminals, of is Mollie gekoppeld voordat de
+kassa terminals kon gebruiken. Ga dan naar **Webshop › Betalen**, open Mollie en kies **Opnieuw koppelen**: Mollie vraagt
+dan ook toestemming om je terminals te zien. Staat Mollie in **testmodus**, dan zie je bij het wachten *Testmodus* en
+telt een testbetaling als betaald, zodat je de kassa kunt uitproberen.
 
 {: .info }
 De kassa is een [module]({{ '/#modules' | relative_url }}): [neem contact met ons op]({{ '/contact/' | relative_url }}) om de module *Kassa* aan te
