@@ -107,7 +107,7 @@ Openstaande bestellingen voor betalen bij afhalen vind je met het filter status 
 **Rechten:** `pos:create`{: .recht } (module Kassa). [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Met **Kassa** in het menu (direct onder Scannen) verkoop je tickets en producten ter plekke, bijvoorbeeld aan de inschrijftafel of bij een
-kraam. De bestelling is meteen betaald, contant of met pin.
+kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie [Pinnen op een Mollie-terminal](#pinnen-op-een-mollie-terminal)).
 
 ![Kassa]({{ '/assets/images/pos.png' | relative_url }})
 
@@ -120,10 +120,35 @@ kraam. De bestelling is meteen betaald, contant of met pin.
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
-3. **Betalen**: kies **Contant** of **Pin**. Bij contant vul je in wat je ontvangt; EventVOX rekent het wisselgeld uit.
-4. **Afrekenen**. Daarna kun je de tickets meteen **printen**.
+3. **Betalen**: kies **Contant**, **Pin** of **Pin op terminal**. Bij contant vul je in wat je ontvangt; EventVOX
+   rekent het wisselgeld uit. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
+   betaling niet zelf.
+4. **Afrekenen** (bij Pin op terminal: **Pinnen op terminal**). Daarna kun je de tickets meteen **printen**.
 
 De verkoop staat daarna als gewone, betaalde bestelling bij **Bestellingen**, met als bron *Kassa*.
+
+### Pinnen op een Mollie-terminal
+
+Heeft je organisatie een pinautomaat (terminal) van Mollie en is Mollie gekoppeld bij
+[Webshop › Betalen]({{ '/webshop/' | relative_url }}), dan stuurt de kassa het bedrag zelf naar de terminal. Je hoeft het
+bedrag dan niet over te typen, en de verkoop is pas geboekt als er echt betaald is.
+
+1. Kies bij **Betalen** de knop **Pin op terminal**. Heb je meer dan één terminal, kies dan welke; de kassa onthoudt dat
+   op dit apparaat.
+2. Klik op **Pinnen op terminal**. Het bedrag verschijnt op de terminal en de kassa toont *Pinnen op …: laat de klant
+   betalen*.
+3. Betaalt de klant, dan staat er na een paar seconden **Verkocht** en kun je de tickets printen.
+4. Wordt de pas geweigerd of wordt de betaling afgebroken, dan zie je **Niet betaald**. Kies **Opnieuw pinnen**, of
+   **Stoppen** om anders af te rekenen (bijvoorbeeld contant). Ook tijdens het wachten kun je met **Annuleren** stoppen.
+
+Zolang er gewacht wordt, houdt EventVOX de tickets 15 minuten voor deze klant vast. Wordt er niet betaald, dan komen ze
+weer vrij.
+
+{: .info }
+Zie je **Pin op terminal** niet? Dan heeft de Mollie-koppeling geen actieve terminals, of is Mollie gekoppeld voordat de
+kassa terminals kon gebruiken. Ga dan naar **Webshop › Betalen**, open Mollie en kies **Opnieuw koppelen**: Mollie vraagt
+dan ook toestemming om je terminals te zien. Staat Mollie in **testmodus**, dan zie je bij het wachten *Testmodus* en
+telt een testbetaling als betaald, zodat je de kassa kunt uitproberen.
 
 {: .info }
 De kassa is een [module]({{ '/#modules' | relative_url }}): [neem contact met ons op]({{ '/contact/' | relative_url }}) om de module *Kassa* aan te
