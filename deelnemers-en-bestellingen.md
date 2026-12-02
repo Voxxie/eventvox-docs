@@ -136,6 +136,10 @@ Verkoop je tickets of producten waar geen naam op hoeft, bijvoorbeeld kaartjes a
 op een tegel als je verkoopt. Bij **Bestellingen** staat de verkoop met als klant *Losse verkoop*. Wil je toch een
 klant kiezen, klik dan op **Toch een klant**.
 
+Sommige tickets moeten **op naam**: tickets die een lidmaatschap of rol geven, een leeftijdsgrens hebben, of alleen
+samen met een abonnement of een ander ticket gekocht mogen worden. Die kun je niet zonder klant verkopen: bij een losse
+verkoop is de tegel grijs met *Op naam: kies een klant*. Kies dan eerst een klant.
+
 ### Kassabon en kassa-instellingen
 {: #kassa-instellingen }
 
@@ -144,6 +148,8 @@ Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
 - **Printen na een verkoop**: een **kassabon** van 80 mm (standaard) of 58 mm voor een bonprinter, de tickets als **PDF**
   (A4), of niet printen.
 - **De kassabon meteen printen na elke verkoop**: de bon gaat dan zonder extra klik naar de printer.
+- **Elk ticket op een eigen bon** (standaard aan): elk ticket komt op een eigen stuk, met je organisatie erop. Snijdt je
+  bonprinter na elke pagina af, dan krijgt ieder zijn eigen ticket.
 - **Mollie-terminal**: op welke terminal deze kassa pint (alleen als je terminals hebt).
 
 De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
