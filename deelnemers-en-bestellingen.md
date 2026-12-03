@@ -184,8 +184,13 @@ Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 ### Verkopen: bon opnieuw printen en terugdraaien
 {: #kassaverkopen }
 
-Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag (of kies een andere dag): de tijd,
-de klant, wat er verkocht is, de betaalwijze, wie de verkoop deed en het bedrag.
+Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag: de tijd, de klant, wat er
+verkocht is, de betaalwijze, wie de verkoop deed en het bedrag.
+
+Met het recht `pos:update`{: .recht } (Kassa wijzigen) kies je ook een andere dag en zie je bovenaan het
+**dagoverzicht**: de omzet, hoeveel er **contant in de la** moet zitten (zonder het wisselgeld), het aantal tickets en
+producten, wat er is teruggedraaid, en de omzet per betaalwijze en per kassamedewerker. Met **Overzicht printen** print
+je het als bon, handig bij het afsluiten van de kassa.
 
 - **Bon**: print de kassabon nog een keer, bijvoorbeeld als de printer vastliep.
 - **Terugdraaien**: zet een verkoop terug. De tickets en producten worden geannuleerd: de tickets werken daarna niet meer.
