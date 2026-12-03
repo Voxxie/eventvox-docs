@@ -223,7 +223,7 @@ Heeft een handscanner of tablet (Zebra, Sunmi) geen eigen barcodescanner, dan sc
 Op het scherm staat dan de knop **Camera aan**: de camera verschijnt boven het checkpoint, houd de QR-code of
 streepjescode in het kader. Een gelezen code telt als een gewone scan; houd je hem in beeld, dan telt hij maar één
 keer. Na de uitslag tik je op **Volgende** om meteen de volgende te scannen. Heeft het toestel een lamp, dan staat er
-een knop **Lamp** in het beeld. Het apparaat onthoudt dat de camera aan stond, ook na herstarten.
+rechtsboven in het beeld een zaklamp-knop: doorgestreept is uit, wit is aan. Het apparaat onthoudt dat de camera aan stond, ook na herstarten.
 
 Bij het wijzigen van een terminal met touchscreen of EHBO kies je **Scannen met de camera**:
 
