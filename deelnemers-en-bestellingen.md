@@ -174,11 +174,32 @@ zie je onder *Verkocht* alle deelnemers van die verkoop:
    gekoppeld en de volgende deelnemer is aan de beurt.
 2. Is het bandje al van iemand anders, dan zie je van wie. Pak dan een ander bandje.
 3. Met **Overslaan** sla je iemand over; met **Bandje koppelen** kies je zelf wie.
-4. Had iemand al een bandje, dan zie je dat (*al eerder gekoppeld*). Is dat bandje kwijt of kapot, klik dan op
+4. Had iemand al een bandje, dan zie je dat (*al eerder gekoppeld*; met `tags:read`{: .recht } al meteen, dan wordt die
+   deelnemer overgeslagen). Is dat bandje kwijt of kapot, klik dan op
    **Vervangen door dit bandje** of later op **Nieuw bandje (kwijt)**: het nieuwe bandje wordt gekoppeld en het oude
    werkt niet meer. Daarvoor heb je ook `tags:update`{: .recht } nodig.
 
 Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
+
+### Verkopen: bon opnieuw printen en terugdraaien
+{: #kassaverkopen }
+
+Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag (of kies een andere dag): de tijd,
+de klant, wat er verkocht is, de betaalwijze, wie de verkoop deed en het bedrag.
+
+- **Bon**: print de kassabon nog een keer, bijvoorbeeld als de printer vastliep.
+- **Terugdraaien**: zet een verkoop terug. De tickets en producten worden geannuleerd: de tickets werken daarna niet meer.
+  EventVOX zegt hoe het geld terug moet:
+  - **Contant**: geef het bedrag contant terug;
+  - **Pin**: betaal terug via je eigen pinapparaat;
+  - **Pin op terminal**: EventVOX stort het via Mollie terug op de kaart van de klant.
+
+Terugdraaien kan alleen met het recht `pos:update`{: .recht } (Kassa wijzigen), en niet als een ticket van de verkoop al
+gescand is (*Gescand*). Een teruggedraaide verkoop blijft in de lijst staan als *Teruggedraaid*.
+
+{: .info }
+Zegt EventVOX dat Mollie geen recht geeft om terug te betalen, koppel Mollie dan opnieuw (Webshop → Betalen → Mollie),
+of betaal terug in je Mollie-dashboard.
 
 ### Pinnen op een Mollie-terminal
 
