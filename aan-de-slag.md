@@ -29,6 +29,12 @@ Heb je je telefoon gekoppeld voor meldingen (zie [Meldingen en de app](#meldinge
 inloggen met een wachtwoord om goedkeuring op je telefoon. Het inlogscherm toont een getal; tik op je telefoon
 hetzelfde getal aan. Was jij het niet, tik dan op **Dit was ik niet**.
 
+Met een **passkey** hoef je niets goed te keuren. Kies hem met de knop **Inloggen met passkey**, of in de suggesties die
+je browser onder het e-mailveld toont (bijvoorbeeld *Passkey voor eventvox.nl*). Laat je de browser je opgeslagen
+wachtwoord invullen, ook als dat met je vingerafdruk of gezicht gaat, dan is dat een wachtwoord-login en vraagt EventVOX
+wel om goedkeuring. Staat het inlogscherm al op goedkeuring te wachten, dan kun je daar ook nog op **Inloggen met
+passkey** tikken.
+
 {: .tip }
 Nog geen account? Een beheerder van je organisatie stuurt je een **uitnodiging**. Via de link in die uitnodiging maak
 je je account aan en kies je zelf je wachtwoord.
