@@ -167,7 +167,7 @@ start Chrome dan met de optie `--kiosk-printing`: de bon gaat dan meteen naar de
 {: #bandjes-koppelen }
 
 Werk je met bandjes (NFC of met een QR-code), zet dan in de kassa-instellingen **Na de verkoop bandjes koppelen** aan.
-Deze instelling zie je alleen als je het recht hebt om bandjes te koppelen (Bandjes: aanmaken). Na een verkoop op naam
+Deze instelling zie je alleen met het recht `tags:create`{: .recht }. Na een verkoop op naam
 zie je onder *Verkocht* alle deelnemers van die verkoop:
 
 1. De eerste deelnemer staat op **Nu scannen**. Houd het bandje tegen de lezer of scan de code: het wordt meteen
@@ -176,7 +176,7 @@ zie je onder *Verkocht* alle deelnemers van die verkoop:
 3. Met **Overslaan** sla je iemand over; met **Bandje koppelen** kies je zelf wie.
 4. Had iemand al een bandje, dan zie je dat (*al eerder gekoppeld*). Is dat bandje kwijt of kapot, klik dan op
    **Vervangen door dit bandje** of later op **Nieuw bandje (kwijt)**: het nieuwe bandje wordt gekoppeld en het oude
-   werkt niet meer. Daarvoor heb je ook het recht nodig om bandjes te wijzigen.
+   werkt niet meer. Daarvoor heb je ook `tags:update`{: .recht } nodig.
 
 Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 
