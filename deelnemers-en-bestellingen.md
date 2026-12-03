@@ -121,7 +121,8 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
-3. **Betalen**: kies **Contant**, **Pin** of **Pin op terminal**. Bij contant vul je in wat je ontvangt; EventVOX
+3. **Betalen**: kies **Contant**, **Pin** of **Pin op terminal** (een kassa heeft óf Pin óf Pin op terminal, zie
+   hieronder). Bij contant vul je in wat je ontvangt; EventVOX
    rekent het wisselgeld uit. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
    betaling niet zelf.
 4. **Afrekenen** (bij Pin op terminal: **Pinnen op terminal**). Daarna print je de **kassabon** of de tickets, zoals
@@ -150,7 +151,8 @@ Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
 - **De kassabon meteen printen na elke verkoop**: de bon gaat dan zonder extra klik naar de printer.
 - **Elk ticket op een eigen bon** (standaard aan): elk ticket komt op een eigen stuk, met je organisatie erop. Snijdt je
   bonprinter na elke pagina af, dan krijgt ieder zijn eigen ticket.
-- **Mollie-terminal**: op welke terminal deze kassa pint (alleen als je terminals hebt).
+- **Pinnen**: op welke Mollie-terminal deze kassa pint (**Pin op terminal**), of **Eigen pinapparaat (Pin)** als deze
+  kassa een eigen pinapparaat heeft. Alleen als je organisatie Mollie-terminals heeft; anders heeft de kassa altijd **Pin**.
 - **Na de verkoop bandjes koppelen** en **Soort bandje** (standaard Armband): zie [Bandjes koppelen](#bandjes-koppelen).
 
 De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
@@ -213,12 +215,17 @@ Heeft je organisatie een pinautomaat (terminal) van Mollie en is Mollie gekoppel
 bedrag dan niet over te typen, en de verkoop is pas geboekt als er echt betaald is.
 
 1. Kies bij **Betalen** de knop **Pin op terminal**. Heb je meer dan één terminal, kies dan bij
-   [Kassa-instellingen](#kassa-instellingen) welke; de kassa onthoudt dat op dit apparaat.
+   [Kassa-instellingen](#kassa-instellingen) › **Pinnen** welke; de kassa onthoudt dat op dit apparaat.
 2. Klik op **Pinnen op terminal**. Het bedrag verschijnt op de terminal en de kassa toont *Pinnen op …: laat de klant
    betalen*.
 3. Betaalt de klant, dan staat er na een paar seconden **Verkocht** en kun je de tickets printen.
 4. Wordt de pas geweigerd of wordt de betaling afgebroken, dan zie je **Niet betaald**. Kies **Opnieuw pinnen**, of
    **Stoppen** om anders af te rekenen (bijvoorbeeld contant). Ook tijdens het wachten kun je met **Annuleren** stoppen.
+
+Een kassa pint óf op een Mollie-terminal óf op een eigen pinapparaat, nooit allebei. Heeft je organisatie terminals,
+dan toont de kassa **Pin op terminal** en geen **Pin**. Staat er bij deze kassa geen Mollie-terminal maar een eigen
+pinapparaat, kies dan bij [Kassa-instellingen](#kassa-instellingen) › **Pinnen** de keuze **Eigen pinapparaat (Pin)**:
+dan toont de kassa **Pin** en geen **Pin op terminal**.
 
 Zolang er gewacht wordt, houdt EventVOX de tickets 15 minuten voor deze klant vast. Wordt er niet betaald, dan komen ze
 weer vrij.
