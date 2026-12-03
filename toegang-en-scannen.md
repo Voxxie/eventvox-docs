@@ -209,13 +209,32 @@ ingang, of een gedeelde Zebra-handscanner. Ga naar **Toegang → Terminals**.
 | Soort | Gebruik |
 |:------|:--------|
 | **Scherm zonder aanraken** | Alleen scannen, bijvoorbeeld een Raspberry Pi bij de ingang. |
-| **Met touchscreen** | Scannen én zoeken op naam, voor een handscanner met touchscreen (Zebra). |
+| **Met touchscreen** | Scannen én zoeken op naam, voor een handscanner met touchscreen (Zebra, Sunmi); zonder scanner met de camera. |
 | **EHBO (informatie)** | Scant geen toegang, maar toont de deelnemerskaart: naam, leeftijd, medische antwoorden en de telefoonnummers van ouders. Alleen te kiezen met het recht *EHBO-terminals*. |
 
 De lijst toont per terminal of hij online is, waar hij scant, wanneer hij gezien is, de scans van vandaag en de
 wachtrij, en bij een apparaat met een batterij (zoals een Zebra) het **batterijniveau** en of hij **oplaadt** (rood als
 hij bijna leeg is). Steek je de lader erin of eruit, dan zie je dat binnen een paar seconden. Op de pagina van een terminal wijzig je hem, of trek je hem in (het apparaat stopt meteen en wist zijn
 gegevens).
+
+### Scannen met de camera
+
+Heeft een handscanner of tablet (Zebra, Sunmi) geen eigen barcodescanner, dan scant de terminal met de achtercamera.
+Op het scherm staat dan de knop **Camera aan**: de camera verschijnt boven het checkpoint, houd de QR-code of
+streepjescode in het kader. Een gelezen code telt als een gewone scan; houd je hem in beeld, dan telt hij maar één
+keer. Na de uitslag tik je op **Volgende** om meteen de volgende te scannen. Heeft het toestel een lamp, dan staat er
+een knop **Lamp** in het beeld. Het apparaat onthoudt dat de camera aan stond, ook na herstarten.
+
+Bij het wijzigen van een terminal met touchscreen of EHBO kies je **Scannen met de camera**:
+
+| Keuze | Wat |
+|:------|:----|
+| **Automatisch** (standaard) | Alleen een cameraknop als het toestel geen eigen scanner heeft. De kiosk-app ziet dat zelf. |
+| **Altijd een cameraknop** | Ook op een toestel met scanner, bijvoorbeeld als de scanner kapot is. |
+| **Nooit** | Geen cameraknop. |
+
+Op een Zebra of Sunmi heb je daarvoor een recente versie van de kiosk-app nodig: een oudere geeft de camera niet vrij.
+Een **scherm zonder aanraken** scant alleen met de scanner.
 
 ### Een terminal zonder internet
 
