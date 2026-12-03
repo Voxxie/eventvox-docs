@@ -151,6 +151,7 @@ Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
 - **Elk ticket op een eigen bon** (standaard aan): elk ticket komt op een eigen stuk, met je organisatie erop. Snijdt je
   bonprinter na elke pagina af, dan krijgt ieder zijn eigen ticket.
 - **Mollie-terminal**: op welke terminal deze kassa pint (alleen als je terminals hebt).
+- **Na de verkoop bandjes koppelen** en **Soort bandje** (standaard Armband): zie [Bandjes koppelen](#bandjes-koppelen).
 
 De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
 kassa inlogt.
@@ -161,6 +162,23 @@ er een **QR-code**: dezelfde code als op het PDF-ticket, dus de klant kan met de
 {: .info }
 De bon gaat via het gewone printvenster van de browser; kies daar je bonprinter. Wil je zonder printvenster printen,
 start Chrome dan met de optie `--kiosk-printing`: de bon gaat dan meteen naar de standaardprinter.
+
+### Bandjes koppelen
+{: #bandjes-koppelen }
+
+Werk je met bandjes (NFC of met een QR-code), zet dan in de kassa-instellingen **Na de verkoop bandjes koppelen** aan.
+Deze instelling zie je alleen met het recht `tags:create`{: .recht }. Na een verkoop op naam
+zie je onder *Verkocht* alle deelnemers van die verkoop:
+
+1. De eerste deelnemer staat op **Nu scannen**. Houd het bandje tegen de lezer of scan de code: het wordt meteen
+   gekoppeld en de volgende deelnemer is aan de beurt.
+2. Is het bandje al van iemand anders, dan zie je van wie. Pak dan een ander bandje.
+3. Met **Overslaan** sla je iemand over; met **Bandje koppelen** kies je zelf wie.
+4. Had iemand al een bandje, dan zie je dat (*al eerder gekoppeld*). Is dat bandje kwijt of kapot, klik dan op
+   **Vervangen door dit bandje** of later op **Nieuw bandje (kwijt)**: het nieuwe bandje wordt gekoppeld en het oude
+   werkt niet meer. Daarvoor heb je ook `tags:update`{: .recht } nodig.
+
+Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 
 ### Pinnen op een Mollie-terminal
 

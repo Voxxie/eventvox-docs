@@ -100,7 +100,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 |:----------|:-----|:---------|
 | Dashboard | – | Iedereen; je ziet alleen de tegels waarvoor je de rechten hebt |
 | Scannen | `scans:create`{: .recht } | `tags:create`{: .recht } tags uitgeven |
-| Kassa | `pos:create`{: .recht } | – |
+| Kassa | `pos:create`{: .recht } | `tags:create`{: .recht } bandjes koppelen na de verkoop, `tags:update`{: .recht } een bandje vervangen |
 | Voor mij (Mijn rooster, Beschikbaarheid, Mijn vragenlijsten) | – | Iedereen met de module |
 | Events → Events | `events:read`{: .recht } | `events:create`{: .recht } `events:update`{: .recht } `events:delete`{: .recht }; tickettypes: `ticket_types:create`{: .recht } `ticket_types:update`{: .recht } `ticket_types:delete`{: .recht }; tickets uitgeven: `orders:create`{: .recht } |
 | Events → Deelnemers | `tickets:read`{: .recht } | `users:update`{: .recht } `tickets:update`{: .recht } `tags:create`{: .recht } |
