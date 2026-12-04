@@ -239,6 +239,16 @@ Hoort een product bij één evenement (bijvoorbeeld muntjes voor de markt), kies
 het dan bij dat evenement: kiest de koper een evenement, dan ziet die de producten van dat evenement en de algemene. Laat
 je het leeg (**Algemeen**), dan hoort het bij elk evenement, zoals een tas of een lidmaatschapspas.
 
+Met **Barcode** geef je een product een barcode, zodat je het in de kassa kunt scannen (zie
+[Producten scannen]({{ '/deelnemers-en-bestellingen/#producten-scannen' | relative_url }})):
+
+1. Open het product bij **Verkoop → Producten** (of klik op **Nieuw product**).
+2. Klik in het veld **Barcode** en scan de barcode op het product. Typen mag ook.
+3. Klik op **Opslaan**.
+
+De Enter die de scanner na de code geeft, slaat het formulier nog niet op. Een barcode heeft geen spaties en is
+hoogstens 64 tekens. Heeft een ander product dezelfde barcode al, dan zie je welk (*Cola heeft deze barcode al.*).
+
 Met **Foto in de webshop** kies je een foto (JPEG, PNG of WebP). Die staat klein bij het product in de webshop en wordt
 met een klik groot. Een nieuwe foto vervangt de oude; **Foto verwijderen** haalt hem weg. Foto's uit EventVOX 1 zijn
 overgenomen. Gebruik je EventVOX 1 nog, dan delen beide dezelfde foto: wijzig je hem hier, dan verandert hij daar ook.
