@@ -149,8 +149,9 @@ De kassa werkt goed met je vinger: alle knoppen zijn groot genoeg om op te tikke
 
 Geef je producten een barcode (zie [Producten]({{ '/webshop/#producten' | relative_url }})), dan scan je ze gewoon in de
 kassa. Je hoeft nergens eerst in te klikken: tijdens een verkoop komt het gescande product erbij, en scan je het nog een
-keer, dan wordt het aantal hoger. Je ziet dan bijvoorbeeld *Flesje water toegevoegd.* Kent EventVOX de code niet, dan
-zie je *Geen product met barcode …*.
+keer, dan wordt het aantal hoger. Je ziet dan bijvoorbeeld *Flesje water toegevoegd.* Scan je een bandje, dan vraagt
+de kassa wat je wilt doen (zie [Een bandje scannen](#een-bandje-scannen)). Is de code geen product en geen bandje, dan
+zie je *Geen product of bandje met code …*.
 
 Een gewone USB- of bluetooth-scanner werkt, als die zich als toetsenbord gedraagt en na de code een Enter geeft (zo
 staan de meeste scanners standaard). Scannen werkt alleen tijdens een verkoop, dus niet op het scherm *Verkocht*, bij
@@ -162,8 +163,7 @@ het koppelen van bandjes of tijdens het pinnen op een terminal.
 Met **Kas** rechtsboven op de kassa houd je bij wat er in de geldla zit. Zo zie je aan het eind van de dag meteen of de
 kas klopt.
 
-1. **Bij het openen**: tik op **Kas** en vul het **wisselgeld** in dat in de la zit. Is dat nog niet gedaan, dan staat
-   er boven de kassa *De kas is vandaag nog niet geopend* met een knop **Kas openen**.
+1. **Bij het openen**: tik op **Kas** en vul het **wisselgeld** in dat in de la zit.
 2. Verkoop zoals altijd. Bij **Kas** zie je hoeveel er **contant verkocht** is en hoeveel er dus **in de la** hoort te
    zitten (wisselgeld + contante verkopen; teruggedraaide verkopen tellen niet mee).
 3. **Bij het sluiten**: tik op **Kas**, vul in wat je **geteld** hebt en eventueel een notitie, en sla op.
@@ -188,6 +188,22 @@ zijn voor …*. Heeft de deelnemer dat ticket al, dan zie je dat ook. Daarna rek
   bestelling komt.
 - Per ticket kun je nog iemand anders kiezen.
 - De knop zie je alleen als je aan de kassa mag verkopen en de deelnemer een gekoppeld account heeft.
+
+### Een bandje scannen
+{: #een-bandje-scannen }
+
+Heeft de deelnemer een bandje om, dan kan het nog sneller: scan het bandje in de kassa (met de scanner of de NFC-lezer).
+Je krijgt de vraag wat je wilt doen:
+
+- **Gebruiken in de kassa**: de kassa kiest het account van de deelnemer als klant, en de tickets die je aanklikt staan
+  meteen op naam van de deelnemer, net als bij **Verkopen aan de kassa**. Zijn er meer accounts (beide ouders), dan
+  staat er voor elk een knop. Is die klant al gekozen, dan gaan alleen de volgende tickets naar deze deelnemer.
+- **Deelnemer openen**: de pagina van de deelnemer, bijvoorbeeld om te zien welke tickets hij al heeft. Alleen als je
+  deelnemers mag bekijken.
+
+Heeft de deelnemer geen account, dan kun je alleen de deelnemer openen; verkoop dan met **Losse verkoop** of
+**Nieuwe klant**. Een ingetrokken of onbekend bandje geeft *Geen product of bandje met code …*. Na de verkoop, bij het
+[koppelen van bandjes](#bandjes-koppelen), werkt scannen zoals altijd: dan koppel je het bandje.
 
 ### Losse verkoop
 
