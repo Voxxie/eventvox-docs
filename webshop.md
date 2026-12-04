@@ -83,6 +83,9 @@ de knoppen **Alle tickets**, **Mijn bestellingen** en **Groepen** (met het aanta
 kopen**. Heeft de koper niets voor komende evenementen, dan staat er een knop **Tickets kopen** en, als er eerdere
 tickets zijn, de link **Eerdere tickets bekijken**.
 
+Onder **Alle tickets** staan standaard de tickets die nog komen, nu geldig zijn of in de afgelopen maand geldig
+waren. Met de schakelaar **Ook oudere en geannuleerde tonen** ziet de koper alles.
+
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
