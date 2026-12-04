@@ -236,6 +236,13 @@ Bij het wijzigen van een terminal met touchscreen of EHBO kies je **Scannen met 
 Op een Zebra of Sunmi heb je daarvoor een recente versie van de kiosk-app nodig: een oudere geeft de camera niet vrij.
 Een **scherm zonder aanraken** scant alleen met de scanner.
 
+### Fel zonlicht
+
+Staat een terminal buiten in de zon, dan is het donkere scherm slecht te lezen. Kies dan bij het wijzigen van de
+terminal bij **Weergave** de optie **Fel zonlicht**: zwart op wit, grotere en dikkere letters, en de uitslagen in
+volle, donkere kleuren. De terminal neemt het meestal binnen een minuut over, zonder herstarten. Met **Normaal** krijg je het
+donkere scherm terug. Op de pagina van de terminal zie je welke weergave hij heeft.
+
 ### Tags koppelen op een terminal
 
 Een terminal met touchscreen (bijvoorbeeld een Zebra) kan ook polsbandjes en keykoorden koppelen, net als

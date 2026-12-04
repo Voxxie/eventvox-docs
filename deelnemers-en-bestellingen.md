@@ -113,27 +113,70 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
 
 1. **Klant**: zoek een bestaande klant op naam of e-mailadres, of kies **Nieuwe klant** en vul de naam in (het
    e-mailadres is optioneel). Een nieuwe klant krijgt een webshopaccount; is het e-mailadres al bekend, dan wordt dat
-   account gebruikt. Hoeft er geen naam op de tickets, kies dan **Losse verkoop (zonder klant)**: je kiest dan alleen
+   account gebruikt. Hoeft er geen naam op de tickets, kies dan **Losse verkoop**: je kiest dan alleen
    wat er verkocht wordt (zie [Losse verkoop](#losse-verkoop)).
 2. **Tickets en producten**: links staan de tickettypes van de gepubliceerde events die nog niet voorbij zijn en de
-   actieve producten, als tegels met hun foto (of een icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
-   tegel om hem toe te voegen; dat werkt ook goed op een touchscreen. Kies per ticket voor wie het is: de
+   actieve producten, als tegels met hun foto (of een klein icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
+   tegel om hem toe te voegen. Heeft een product een barcode, dan kun je hem ook scannen (zie
+   [Producten scannen](#producten-scannen)). Kies per ticket voor wie het is: de
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
 3. **Betalen**: kies **Contant**, **Pin** of **Pin op terminal** (een kassa heeft óf Pin óf Pin op terminal, zie
-   hieronder). Bij contant vul je in wat je ontvangt; EventVOX
-   rekent het wisselgeld uit. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
+   hieronder). Bij contant tik je op **Gepast** of op het bedrag dat de klant geeft (afgerond op 5, 10, 20, 50 of
+   100 euro), of je typt het bij *Ontvangen*. Het **wisselgeld** staat groot in groen; is er te weinig gegeven, dan
+   staat er in rood *Nog …*. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
    betaling niet zelf.
 4. **Afrekenen** (bij Pin op terminal: **Pinnen op terminal**). Daarna print je de **kassabon** of de tickets, zoals
    ingesteld bij [Kassa-instellingen](#kassa-instellingen).
 
 De verkoop staat daarna als gewone, betaalde bestelling bij **Bestellingen**, met als bron *Kassa*.
 
+### Kassa op een tablet of telefoon
+
+De kassa werkt goed met je vinger: alle knoppen zijn groot genoeg om op te tikken.
+
+- **Kassamodus** (rechtsboven): de kassa vult het hele scherm, zonder menu en bovenbalk. Handig op een tablet bij de
+  kraam. Met **Kassamodus uit** krijg je het menu terug. Het apparaat onthoudt je keuze.
+- Op een **telefoon** staat de verkoop onder de tegels. Onderin staat een balk (bijvoorbeeld *3 items · € 50,00 ·
+  Afrekenen*): tik erop en je springt naar de verkoop.
+
+### Producten scannen
+{: #producten-scannen }
+
+Geef je producten een barcode (zie [Producten]({{ '/webshop/#producten' | relative_url }})), dan scan je ze gewoon in de
+kassa. Je hoeft nergens eerst in te klikken: tijdens een verkoop komt het gescande product erbij, en scan je het nog een
+keer, dan wordt het aantal hoger. Je ziet dan bijvoorbeeld *Flesje water toegevoegd.* Kent EventVOX de code niet, dan
+zie je *Geen product met barcode …*.
+
+Een gewone USB- of bluetooth-scanner werkt, als die zich als toetsenbord gedraagt en na de code een Enter geeft (zo
+staan de meeste scanners standaard). Scannen werkt alleen tijdens een verkoop, dus niet op het scherm *Verkocht*, bij
+het koppelen van bandjes of tijdens het pinnen op een terminal.
+
+### Kas openen en tellen
+{: #kas-tellen }
+
+Met **Kas** rechtsboven op de kassa houd je bij wat er in de geldla zit. Zo zie je aan het eind van de dag meteen of de
+kas klopt.
+
+1. **Bij het openen**: tik op **Kas** en vul het **wisselgeld** in dat in de la zit. Is dat nog niet gedaan, dan staat
+   er boven de kassa *De kas is vandaag nog niet geopend* met een knop **Kas openen**.
+2. Verkoop zoals altijd. Bij **Kas** zie je hoeveel er **contant verkocht** is en hoeveel er dus **in de la** hoort te
+   zitten (wisselgeld + contante verkopen; teruggedraaide verkopen tellen niet mee).
+3. **Bij het sluiten**: tik op **Kas**, vul in wat je **geteld** hebt en eventueel een notitie, en sla op.
+4. Je ziet *De kas klopt*, *€ … te veel* of *€ … te weinig*.
+
+Heb je **meer kassa's**, bijvoorbeeld bij de bar en bij de ingang? Geef dan elk apparaat een naam bij
+[Instellingen](#kassa-instellingen) › **Naam van deze kassa**. Elke kassa heeft dan zijn eigen wisselgeld en telling.
+Met één kassa laat je de naam leeg.
+
+Vandaag tellen kan iedereen die aan de kassa mag verkopen. Een andere dag aanpassen kan alleen met het recht
+`pos:update`{: .recht } (Kassa wijzigen).
+
 ### Losse verkoop
 
 Verkoop je tickets of producten waar geen naam op hoeft, bijvoorbeeld kaartjes aan de deur of munten? Klik dan bij
-**Klant** op **Losse verkoop (zonder klant)**. Je hoeft per ticket niet te kiezen voor wie het is; tik gewoon zo vaak
+**Klant** op **Losse verkoop**. Je hoeft per ticket niet te kiezen voor wie het is; tik gewoon zo vaak
 op een tegel als je verkoopt. Bij **Bestellingen** staat de verkoop met als klant *Losse verkoop*. Wil je toch een
 klant kiezen, klik dan op **Toch een klant**.
 
@@ -146,6 +189,8 @@ verkoop is de tegel grijs met *Op naam: kies een klant*. Kies dan eerst een klan
 
 Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
 
+- **Naam van deze kassa**: bijvoorbeeld *Bar* of *Ingang*, als je meer kassa's hebt (zie
+  [Kas openen en tellen](#kas-tellen)). Leeg als er maar één is.
 - **Printen na een verkoop**: een **kassabon** van 80 mm (standaard) of 58 mm voor een bonprinter, de tickets als **PDF**
   (A4), of niet printen.
 - **De kassabon meteen printen na elke verkoop**: de bon gaat dan zonder extra klik naar de printer.
@@ -187,12 +232,13 @@ Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 {: #kassaverkopen }
 
 Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag: de tijd, de klant, wat er
-verkocht is, de betaalwijze, wie de verkoop deed en het bedrag.
+verkocht is, de betaalwijze, de kassa (als die een naam heeft), wie de verkoop deed en het bedrag.
 
 Met het recht `pos:update`{: .recht } (Kassa wijzigen) kies je ook een andere dag en zie je bovenaan het
 **dagoverzicht**: de omzet, hoeveel er **contant in de la** moet zitten (zonder het wisselgeld), het aantal tickets en
-producten, wat er is teruggedraaid, en de omzet per betaalwijze en per kassamedewerker. Met **Overzicht printen** print
-je het als bon, handig bij het afsluiten van de kassa.
+producten, wat er is teruggedraaid, **per kassa** de telling (wisselgeld, contant verkocht, verwacht, geteld en het
+verschil, zie [Kas openen en tellen](#kas-tellen)), en de omzet per betaalwijze en per kassamedewerker. Met
+**Overzicht printen** print je het als bon, handig bij het afsluiten van de kassa.
 
 - **Bon**: print de kassabon nog een keer, bijvoorbeeld als de printer vastliep.
 - **Terugdraaien**: zet een verkoop terug. De tickets en producten worden geannuleerd: de tickets werken daarna niet meer.
