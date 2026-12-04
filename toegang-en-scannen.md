@@ -236,6 +236,28 @@ Bij het wijzigen van een terminal met touchscreen of EHBO kies je **Scannen met 
 Op een Zebra of Sunmi heb je daarvoor een recente versie van de kiosk-app nodig: een oudere geeft de camera niet vrij.
 Een **scherm zonder aanraken** scant alleen met de scanner.
 
+### Tags koppelen op een terminal
+
+Een terminal met touchscreen (bijvoorbeeld een Zebra) kan ook polsbandjes en keykoorden koppelen, net als
+[Tags uitgeven](#tags-uitgeven). Dat staat **standaard uit**. Zet het per terminal aan bij het wijzigen: vink
+**Bandjes (tags) koppelen** aan en kies de **Soort tag** (Armband, Keykoord, …). Aanzetten mag alleen wie tags mag
+aanmaken.
+
+Op de terminal staan dan bovenin twee tabs: **Scannen** en **Tags koppelen**. De terminal onthoudt welke tab aan stond.
+
+1. Tik op **Tags koppelen**.
+2. Scan het ticket, of tik op **Zoeken op naam** en kies de deelnemer.
+3. Houd het bandje tegen het toestel (NFC), of scan de QR-code van het keykoord (scanner of camera).
+4. Groen **Gekoppeld**: klaar voor de volgende.
+
+**Al een tag?** Dan wordt het scherm oranje met de soort, wanneer hij gekoppeld is en het evenement. Kies
+**Vervangen** (de oude stopt met werken), **Toch erbij** (allebei werken) of **Annuleren**.
+
+Een bandje dat al van iemand anders is, koppelt de terminal niet. Hij toont dan nooit van wie het is: pak een ander
+bandje. Een tag verplaatsen naar een andere deelnemer kan alleen in EventVOX ([Tags beheren](#tags-beheren)).
+Tags koppelen werkt alleen met internet; scannen gaat zonder internet gewoon door. In het logboek staat bij elke
+gekoppelde tag de naam van de terminal.
+
 ### Een terminal zonder internet
 
 Net als het scanscherm houdt een terminal de tickets bij en scant hij door als het internet wegvalt; de scans
