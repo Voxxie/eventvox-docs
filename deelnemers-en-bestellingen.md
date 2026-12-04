@@ -64,6 +64,9 @@ Je ziet:
 Standaard staan alleen recente tickets en scans erbij (van het afgelopen half jaar). Met de schakelaar **Ook oudere
 tickets en scans tonen** zie je alles.
 
+Wil de deelnemer er ter plekke een ticket bij, bijvoorbeeld voor een extra dag? Klik dan op **Verkopen aan de kassa**
+(zie [Verkopen vanaf een deelnemer](#verkopen-vanaf-een-deelnemer)).
+
 ## Bestellingen
 
 {: .rechten }
@@ -172,6 +175,19 @@ Met één kassa laat je de naam leeg.
 
 Vandaag tellen kan iedereen die aan de kassa mag verkopen. Een andere dag aanpassen kan alleen met het recht
 `pos:update`{: .recht } (Kassa wijzigen).
+
+### Verkopen vanaf een deelnemer
+{: #verkopen-vanaf-een-deelnemer }
+
+Staat iemand aan de tafel die er een ticket bij wil, bijvoorbeeld voor een extra dag? Zoek de deelnemer op bij
+**Deelnemers** en klik rechtsboven op **Verkopen aan de kassa**. De kassa opent met het account van de deelnemer (of
+van de ouder) als klant, en elk ticket dat je aanklikt staat meteen op naam van die deelnemer. Je ziet *Nieuwe tickets
+zijn voor …*. Heeft de deelnemer dat ticket al, dan zie je dat ook. Daarna reken je af zoals altijd.
+
+- Zijn er meer accounts aan de deelnemer gekoppeld (bijvoorbeeld beide ouders), dan kies je eerst op wiens account de
+  bestelling komt.
+- Per ticket kun je nog iemand anders kiezen.
+- De knop zie je alleen als je aan de kassa mag verkopen en de deelnemer een gekoppeld account heeft.
 
 ### Losse verkoop
 
