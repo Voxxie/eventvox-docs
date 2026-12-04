@@ -187,6 +187,9 @@ zijn voor …*. Heeft de deelnemer dat ticket al, dan zie je dat ook. Daarna rek
 - Zijn er meer accounts aan de deelnemer gekoppeld (bijvoorbeeld beide ouders), dan kies je eerst op wiens account de
   bestelling komt.
 - Per ticket kun je nog iemand anders kiezen.
+- Tik je hetzelfde ticket twee keer aan, dan komt het tweede niet nog een keer op die deelnemer: je kiest zelf voor wie
+  het is. Iemand kan een ticket maar één keer per bestelling krijgen; kies je toch dezelfde, dan zie je meteen in rood
+  *Staat al in deze verkoop voor …*.
 - De knop zie je alleen als je aan de kassa mag verkopen en de deelnemer een gekoppeld account heeft.
 
 ### Een bandje scannen
