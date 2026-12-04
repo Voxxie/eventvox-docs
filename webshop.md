@@ -45,8 +45,13 @@ Zo ziet de webshop eruit:
 
 Bij het kopen:
 
-- Heeft een tickettype of product een **foto**, dan staat die er klein bij; met een klik wordt hij groot. Zonder foto
-  staat er een grijs vlak met een icoon, zodat de lijst netjes in lijn blijft.
+- Elk evenement staat in een eigen blok: bovenaan de naam, de datum en tijd (bijvoorbeeld *do 24 dec 2026 · 10:00 –
+  22:00*) en de plaats, daaronder de tickets. Heeft een tickettype een eigen **kleur**, dan staat die als balk links.
+- Heeft een tickettype of product een **foto**, dan staat die er klein bij; met een klik wordt hij groot. Hebben andere
+  tickets in dezelfde lijst wel een foto, dan staat er bij een ticket zonder foto een grijs vlak, zodat de lijst in lijn
+  blijft. Heeft geen enkel ticket een foto, dan staat er niets.
+- Uitverkochte tickets en tickets die nog niet te koop zijn, zijn grijs. Wat de koper al gekozen heeft, staat onder het
+  ticket bij *In je mandje*.
 - Heeft een tickettype een **leeftijdsgrens**, dan staat die erbij ("12–17 jaar"). Bij het kiezen van de deelnemers
   rekent de webshop de leeftijd uit. Is de leeftijd een harde eis, dan kan een deelnemer die te jong of te oud is (of
   geen geboortedatum heeft) niet gekozen worden; met **Geboortedatum invullen** vult de koper die meteen in. Is het
