@@ -308,6 +308,12 @@ dan toont de kassa **Pin op terminal** en geen **Pin**. Staat er bij deze kassa 
 pinapparaat, kies dan bij [Kassa-instellingen](#kassa-instellingen) › **Pinnen** de keuze **Eigen pinapparaat (Pin)**:
 dan toont de kassa **Pin** en geen **Pin op terminal**.
 
+**Geen verbinding met de pinterminal?** Antwoordt Mollie niet, of staat de terminal bij Mollie niet meer aan, dan zie je
+in de kassa *Geen verbinding met de pinterminal*. Pinnen kan dan niet: reken contant af, of kies **Opnieuw verbinden**.
+Pin je even op een ander, eigen pinapparaat, kies dan **Eigen pinapparaat gebruiken**; typ het bedrag daar zelf in en
+reken pas af als er betaald is. Lukt het niet om het bedrag op de terminal te zetten, dan zegt de kassa dat er niet
+betaald is en blijft de verkoop staan.
+
 Zolang er gewacht wordt, houdt EventVOX de tickets 15 minuten voor deze klant vast. Wordt er niet betaald, dan komen ze
 weer vrij.
 
