@@ -51,8 +51,8 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
 - `env.sh` werkt ook op gewoon Linux. Draai `capture.js` dan met Chromium in plaats van Edge, via
   `EVX_BROWSER=<pad naar een scriptje>`. Dat scriptje zet `LANGUAGE=nl` (anders staan datumvelden en
   bestandsknoppen in het Engels) en, als je als root draait, `--no-sandbox` voor Chromium.
-- Staat de database in een andere tijdzone dan PHP (`Europe/Amsterdam`), dan staan de terminals op "Offline". Zet
-  dan tijdens het maken `SET GLOBAL time_zone = '+01:00'` (winter) en daarna weer `'SYSTEM'`.
+- De backend zet de tijdzone van de database zelf gelijk aan die van PHP (`Europe/Amsterdam`, sinds backend #174):
+  `SET GLOBAL time_zone` is niet meer nodig, ook niet met een database in UTC.
 - `env.sh` start de backend met `MAILBOX_PRIVATE_HOSTS=1`: de backend controleert anders of de (fictieve) mailserver
   `mail.vlietdorp.example` bestaat, en dan stopt `seed.js` bij de mailboxen.
 - Vraagt MariaDB om een wachtwoord voor root, geef het mee: `MYSQL_PWD=... sh env.sh reset-db` (ook bij `start`).
