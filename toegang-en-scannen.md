@@ -243,6 +243,11 @@ terminal bij **Weergave** de optie **Fel zonlicht**: zwart op wit, grotere en di
 volle, donkere kleuren. De terminal neemt het meestal binnen een minuut over, zonder herstarten. Met **Normaal** krijg je het
 donkere scherm terug. Op de pagina van de terminal zie je welke weergave hij heeft.
 
+Op een terminal met touchscreen kan het ook op het toestel zelf: tik rechtsonder op de naam van de terminal
+(**Dit toestel**) en tik op **Fel zonlicht: uit** om het aan te zetten (nog een keer tikken zet het weer uit). Dat geldt
+alleen voor dat toestel, ook na herstarten, tot iemand in EventVOX de weergave van de terminal wijzigt; dan geldt weer
+wat in EventVOX staat. De pagina van de terminal in EventVOX toont de weergave uit EventVOX, niet die van het toestel.
+
 ### Tags koppelen op een terminal
 
 Een terminal met touchscreen (bijvoorbeeld een Zebra) kan ook polsbandjes en keykoorden koppelen, net als
