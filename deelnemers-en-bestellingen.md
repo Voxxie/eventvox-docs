@@ -61,7 +61,7 @@ Je ziet:
 - de **gekoppelde accounts**, met hun telefoon en noodnummer. Met het juiste recht koppel je er een account bij of
   haal je er een af.
 
-Standaard staan alleen recente tickets en scans erbij (van het afgelopen half jaar). Met de schakelaar **Ook oudere
+Standaard staan alleen recente tickets en scans erbij (van de afgelopen maand). Met de schakelaar **Ook oudere
 tickets en scans tonen** zie je alles.
 
 Wil de deelnemer er ter plekke een ticket bij, bijvoorbeeld voor een extra dag? Klik dan op **Verkopen aan de kassa**
