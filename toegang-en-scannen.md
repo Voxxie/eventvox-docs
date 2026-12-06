@@ -246,7 +246,8 @@ donkere scherm terug. Op de pagina van de terminal zie je welke weergave hij hee
 Op een terminal met touchscreen kan het ook op het toestel zelf: tik rechtsonder op de naam van de terminal
 (**Dit toestel**) en tik op **Fel zonlicht: uit** om het aan te zetten (nog een keer tikken zet het weer uit). Dat geldt
 alleen voor dat toestel, ook na herstarten, tot iemand in EventVOX de weergave van de terminal wijzigt; dan geldt weer
-wat in EventVOX staat. De pagina van de terminal in EventVOX toont de weergave uit EventVOX, niet die van het toestel.
+wat in EventVOX staat. Wijkt het toestel af, dan staat dat op de pagina van de terminal in EventVOX onder de weergave,
+bijvoorbeeld *Op het toestel zelf: Normaal* (de terminal meldt het binnen een minuut).
 
 ### Tags koppelen op een terminal
 
