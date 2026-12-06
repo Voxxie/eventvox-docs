@@ -110,6 +110,14 @@ telt binnen 2 seconden maar één keer, ook als hij tegelijk via NFC en via de s
 - **Terugkijken**: tik op een regel bij *Laatste scans* en je ziet die uitslag opnieuw, compleet ("Eerdere scan, 14:32").
   Er wordt niets opnieuw geteld.
 
+### Snel scannen, ook met een slechte verbinding
+
+Het scanscherm beoordeelt een scan eerst zelf, met de tickets die het bij zich heeft, net als een terminal: zonder
+limiet op het checkpoint zie je een geldig ticket meteen als *Toegelaten* en gaat de scan direct naar EventVOX; met een
+limiet, of als het scherm het ticket zou weigeren of niet kent, vraagt het eerst EventVOX. Zie
+[Snel scannen op een terminal](#snel-scannen-op-een-terminal) voor de details. De gegevens worden elke
+minuut bijgewerkt.
+
 ### Zonder internet
 
 Het scanscherm downloadt op de achtergrond alle tickets van lopende en komende events. Valt het internet weg, dan
@@ -271,7 +279,7 @@ bandje. Een tag verplaatsen naar een andere deelnemer kan alleen in EventVOX ([T
 Tags koppelen werkt alleen met internet; scannen gaat zonder internet gewoon door. In het logboek staat bij elke
 gekoppelde tag de naam van de terminal.
 
-### Snel scannen, ook met een slechte verbinding
+### Snel scannen op een terminal
 
 Een terminal beoordeelt een scan eerst zelf, met de tickets die hij bij zich heeft, zodat een trage of haperende
 verbinding de rij niet ophoudt:
