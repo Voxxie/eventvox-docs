@@ -237,6 +237,8 @@ async function loginAdmin(context, username) {
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
     // Dutch time, also where this runs on a server in UTC (times on the screens as the organisation sees them)
     await page.emulateTimezone('Europe/Amsterdam');
+    // Not the prompt to turn on notifications on the dashboard ("Niet nu" for a week)
+    await page.evaluateOnNewDocument(() => { localStorage.setItem('eventvox.pushPrompt.hiddenUntil', String(Date.now() + 7 * 864e5)); });
     await page.goto(`${APP}/login`, { waitUntil: 'networkidle0' });
     await page.type('input[autocomplete~=username]', username);
     await page.type('input[type=password]', PASSWORD);
@@ -293,7 +295,12 @@ async function loginShop(context, email) {
         return pages[who];
     };
     const todo = args.length ? SHOTS.filter((s) => args.includes(s.name)) : SHOTS;
+    let failed = 0;
     for (const shot of todo) {
+        // One that fails (a card not on the page) does not stop the others
+        try { await capture(shot); } catch (e) { failed++; console.error(`FOUT bij ${shot.name}:`, e.message); }
+    }
+    async function capture(shot) {
         const page = await pageFor(shot.who || 'sanne');
         const viewport = shot.viewport || { width: 1280, height: 800 };
         await page.setViewport({ ...viewport, deviceScaleFactor: shot.scale || 1 });
@@ -317,4 +324,5 @@ async function loginShop(context, email) {
         console.log('gemaakt:', shot.name);
     }
     await browser.close();
+    if (failed) { console.error(`${failed} niet gemaakt`); process.exit(1); }
 })().catch((e) => { console.error('FOUT:', e.message); process.exit(1); });

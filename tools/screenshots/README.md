@@ -39,7 +39,9 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
   backend op 8090 (`date.timezone=Europe/Amsterdam`, eigen `MAILBOX_KEY` en VAPID-sleutel).
 - Seed en capture horen op dezelfde dag te draaien: de datums zijn relatief aan vandaag (de Herfstwandelvierdaagse
   heeft vandaag de laatste avond, de Kerstmarkt is op 12 december, het Zomerfeest is een concept voor volgend jaar).
-  Opnieuw seeden kan alleen tegen een lege database (`env.sh reset-db`).
+  Opnieuw seeden kan alleen tegen een lege database (`env.sh reset-db`). Draai op maandag tot en met vrijdag (vóór
+  21:00): de eerste Pick-Up-ronde is de komende zaterdag, en alleen dan staat *Pick-Up deze week* op het dashboard
+  (`dashboard-pickup`). In het weekend mislukt die ene; capture gaat dan door met de rest en meldt hem aan het eind.
 - Inloggen: `sanne` (beheerder), `julia.deboer@vlietdorp.example` (vrijwilliger), `lucas.bakker@vlietdorp.example`
   (webshop), allemaal met wachtwoord `Vlietdorp!2026`. De platformbeheerder `beheer` maakt alleen de organisatie
   aan en is daarna geen lid meer.
