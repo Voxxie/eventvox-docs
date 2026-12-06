@@ -47,6 +47,8 @@ const firstItems = (title, n) => async (page) => {
     await cardWith(title)(page);
     await page.evaluate((k) => document.querySelectorAll('[data-shot] .list-group > li').forEach((li, i) => { if (i >= k) li.remove(); }), n);
 };
+// The demo has no mail server: not its warning on the webshop page
+const noMailWarning = (p) => p.evaluate(() => document.querySelectorAll('.alert-warning').forEach((a) => { if (/mailbox van EventVOX/.test(a.textContent)) a.remove(); }));
 const SHOTS = [
     // Aan de slag
     { name: 'dashboard', url: '', viewport: { width: 1280, height: 1460 } },
@@ -60,7 +62,7 @@ const SHOTS = [
     { name: 'event', url: () => `event?uuid=${D.events.walk}` },
     { name: 'tickets', url: () => `tickets?event_uuid=${D.events.walk}` },
     // Delen on the event page: link, QR code and embed code
-    { name: 'event-share', url: () => `event?uuid=${D.events.xmas}`, element: '.modal.show .modal-content', before: async (p) => {
+    { name: 'event-share', url: () => `event?uuid=${D.events.xmas}`, viewport: { width: 1280, height: 1300 }, element: '.modal.show .modal-content', before: async (p) => {
         await click(p, '[data-share]'); await p.waitForSelector('.modal.show [data-qr] svg');
         // With a source chosen: its own link and QR code
         await p.select('.modal.show [data-bron]', 'poster-supermarkt');
@@ -163,7 +165,7 @@ const SHOTS = [
     { name: 'pickups', url: 'pickups' },
     { name: 'pickup', url: () => `pickup?uuid=${D.slots.pickup[0]}`, before: async () => wait(2500) },
     // The same round on a phone: the addresses as cards with big status buttons
-    { name: 'pickup-phone', url: () => `pickup?uuid=${D.slots.pickup[0]}`, viewport: { width: 390, height: 844 }, element: '[data-shot]', before: firstItems('Adressen', 3) },
+    { name: 'pickup-phone', url: () => `pickup?uuid=${D.slots.pickup[0]}`, viewport: { width: 390, height: 1700 }, element: '[data-shot]', before: firstItems('Adressen', 3) },
     // Pick-Up -> Instellingen: the sign-up form and where the route starts
     { name: 'pickup-settings', url: 'pickups', viewport: { width: 1280, height: 1500 }, element: '.modal.show .modal-content', before: async (p) => {
         await clickText(p, 'button', 'Instellingen');
@@ -172,9 +174,13 @@ const SHOTS = [
     } },
     { name: 'report-pickups', url: 'reports-pickups', viewport: { width: 1280, height: 1100 } },
     // Verkoop en webshop
-    { name: 'webshop', url: 'webshop' },
+    { name: 'webshop', url: 'webshop', before: noMailWarning },
     // Logo, accent colour, font and corners with the preview
-    { name: 'webshop-huisstijl', url: 'webshop?tab=huisstijl' },
+    { name: 'webshop-huisstijl', url: 'webshop?tab=huisstijl', before: async (p) => {
+        await noMailWarning(p);
+        // An own accent colour, as an organisation would have (not saved)
+        await p.evaluate(() => { const c = document.querySelector('#w-b-accent-on'); if (c && !c.checked) c.click(); });
+    } },
     { name: 'products', url: 'products' },
     { name: 'product-pickups', url: 'product-pickups' },
     { name: 'subscription', url: () => `subscription?uuid=${D.subscription}` },
@@ -203,7 +209,7 @@ const SHOTS = [
     // Voor vrijwilligers (Julia)
     { name: 'vrijw-my-schedule', who: 'julia', url: 'my-schedule' },
     // Julia's Pick-Up round on her phone: the address cards
-    { name: 'vrijw-pickup', who: 'julia', url: () => `my-schedule?shift=${D.slots.pickup[0]}`, viewport: { width: 390, height: 844 }, element: '[data-shot]', before: firstItems('Adressen', 3) },
+    { name: 'vrijw-pickup', who: 'julia', url: () => `my-schedule?shift=${D.slots.pickup[0]}`, viewport: { width: 390, height: 1700 }, element: '[data-shot]', before: firstItems('Adressen', 3) },
     { name: 'vrijw-availability', who: 'julia', url: 'availability' },
     // Diensten ruilen on Julia's phone: what colleagues offer, and her own shift with "Dienst aanbieden"
     { name: 'vrijw-swap-offers', who: 'julia', url: 'my-schedule', viewport: { width: 390, height: 844 }, element: '[data-offers]' },
