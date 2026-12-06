@@ -29,8 +29,9 @@ const clickText = async (page, selector, text) => {
     await page.evaluate((s, t) => [...document.querySelectorAll(s)].find((e) => e.textContent.includes(t) && e.offsetParent).click(), selector, text);
 };
 // The terminals were paired by seed.js: a heartbeat now makes them online
-const heartbeats = () => Promise.all((demo.terminalTokens || []).map((token) => fetch(`${process.env.EVX_API || 'http://localhost:8090'}/terminal/heartbeat`, {
-    method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ version: '1.4.2', queue: 0 }),
+const heartbeats = () => Promise.all((demo.terminalTokens || []).map((token, i) => fetch(`${process.env.EVX_API || 'http://localhost:8090'}/terminal/heartbeat`, {
+    method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ version: '1.4.2', queue: 0, display_device: demo.terminalDisplays?.[i] ?? 'normal' }),
 })));
 
 // Each entry: name, url (relative to the app; ?t= is added), who (sanne, julia, lucas: shop), before(page), viewport,
@@ -105,6 +106,24 @@ const SHOTS = [
     { name: 'scan', url: () => `scan?checkpoint=${D.checkpoints.start}` },
     { name: 'tags', url: 'tags' },
     { name: 'terminals', url: 'terminals', before: async (p) => { await heartbeats(); await p.reload({ waitUntil: 'networkidle0' }); } },
+    // A terminal whose display was set on the device itself (Fel zonlicht): the card with Weergave
+    { name: 'terminal-display', url: () => `terminal?uuid=${D.terminals.left}`, element: '[data-shot]', before: async (p) => {
+        await heartbeats();
+        await p.reload({ waitUntil: 'networkidle0' });
+        await p.evaluate(() => {
+            const card = [...document.querySelectorAll('.card')].find((c) => /Weergave/.test(c.textContent));
+            if (card) { card.setAttribute('data-shot', '1'); card.style.height = 'auto'; card.parentElement.style.alignSelf = 'flex-start'; }
+        });
+    } },
+    // The scanterminal itself (Stempelpost Molenweg, Fel zonlicht) right after a scan, as on a handheld
+    { name: 'scanterminal-sunlight', who: 'terminal', url: 'scanterminal/', viewport: { width: 400, height: 700 }, scale: 2, before: async (p) => {
+        await p.waitForSelector('[data-bottom]');
+        await p.waitForFunction(() => /tickets?/.test(document.querySelector('[data-bottom]')?.innerText || ''), { timeout: 20000 }).catch(() => {});
+        await p.keyboard.type(D.walkTickets[0].code);
+        await p.keyboard.press('Enter');
+        await p.waitForSelector('.term[class*="result-"]');
+        await wait(700); // the colour fades in
+    } },
     // Vrijwilligers en roosters
     { name: 'employees', url: 'employees' },
     { name: 'employee', url: () => `employee?uuid=${D.employees['wout.meijer@vlietdorp.example']}` },
@@ -216,8 +235,10 @@ async function loginAdmin(context, username) {
     const page = await context.newPage();
     await page.setViewport({ width: 1280, height: 800 });
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+    // Dutch time, also where this runs on a server in UTC (times on the screens as the organisation sees them)
+    await page.emulateTimezone('Europe/Amsterdam');
     await page.goto(`${APP}/login`, { waitUntil: 'networkidle0' });
-    await page.type('input[autocomplete=username]', username);
+    await page.type('input[autocomplete~=username]', username);
     await page.type('input[type=password]', PASSWORD);
     await Promise.all([page.waitForNavigation({ waitUntil: 'networkidle0' }).catch(() => {}), page.keyboard.press('Enter')]);
     await wait(1000);
@@ -228,6 +249,16 @@ async function guestPage(context) {
     const page = await context.newPage();
     await page.setViewport({ width: 1280, height: 800 });
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+    // Dutch time, also where this runs on a server in UTC (times on the screens as the organisation sees them)
+    await page.emulateTimezone('Europe/Amsterdam');
+    return page;
+}
+
+// The scanterminal as the paired Stempelpost Molenweg: its token in localStorage (no login)
+async function terminalPage(context) {
+    const page = await guestPage(context);
+    // Before the page's own scripts, or it pairs as a new terminal
+    await page.evaluateOnNewDocument((token) => { localStorage.setItem('eventvox.terminal.token', token); }, demo.terminalPostToken);
     return page;
 }
 
@@ -235,6 +266,8 @@ async function loginShop(context, email) {
     const page = await context.newPage();
     await page.setViewport({ width: 1280, height: 800 });
     await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'light' }]);
+    // Dutch time, also where this runs on a server in UTC (times on the screens as the organisation sees them)
+    await page.emulateTimezone('Europe/Amsterdam');
     await page.goto(`${APP}/shop/login?t=${T}`, { waitUntil: 'networkidle0' });
     await page.waitForSelector('#s-email');
     await page.type('#s-email', email);
@@ -253,6 +286,7 @@ async function loginShop(context, email) {
             const context = await browser.createBrowserContext();
             // guest: the shop without logging in
             pages[who] = who === 'guest' ? await guestPage(context)
+                : who === 'terminal' ? await terminalPage(context)
                 : who === 'lucas' ? await loginShop(context, LUCAS) : await loginAdmin(context, who === 'julia' ? JULIA : SANNE);
             pages[who].on('console', (m) => { if (m.type() === 'error') console.log(`  console (${who}):`, m.text()); });
         }

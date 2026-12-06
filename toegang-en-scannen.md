@@ -251,11 +251,15 @@ terminal bij **Weergave** de optie **Fel zonlicht**: zwart op wit, grotere en di
 volle, donkere kleuren. De terminal neemt het meestal binnen een minuut over, zonder herstarten. Met **Normaal** krijg je het
 donkere scherm terug. Op de pagina van de terminal zie je welke weergave hij heeft.
 
+![Een uitslag in Fel zonlicht op een handscanner]({{ '/assets/images/scanterminal-sunlight.png' | relative_url }}){: width="320" }
+
 Op een terminal met touchscreen kan het ook op het toestel zelf: tik rechtsonder op de naam van de terminal
 (**Dit toestel**) en tik op **Fel zonlicht: uit** om het aan te zetten (nog een keer tikken zet het weer uit). Dat geldt
 alleen voor dat toestel, ook na herstarten, tot iemand in EventVOX de weergave van de terminal wijzigt; dan geldt weer
 wat in EventVOX staat. Wijkt het toestel af, dan staat dat op de pagina van de terminal in EventVOX onder de weergave,
-bijvoorbeeld *Op het toestel zelf: Normaal* (de terminal meldt het binnen een minuut).
+bijvoorbeeld *Op het toestel zelf: Fel zonlicht* (de terminal meldt het binnen een minuut).
+
+![Weergave op de pagina van de terminal]({{ '/assets/images/terminal-display.png' | relative_url }})
 
 ### Tags koppelen op een terminal
 
@@ -293,6 +297,9 @@ verbinding de rij niet ophoudt:
   beslist de terminal zelf.
 - **Geweigerd of onbekend**: de terminal vraagt eerst EventVOX; daar kan het ticket net gekocht of aangepast zijn.
   Lukt dat niet, dan geldt het oordeel van de terminal.
+
+Wacht de terminal op EventVOX, dan staat er na een kwart seconde *Controleren…* met de code, zodat je ziet dat de scan
+gelezen is. Scan dan niet nog een keer.
 
 De terminal haalt elke minuut de wijzigingen op, zodat hij scans bij andere ingangen snel kent.
 
