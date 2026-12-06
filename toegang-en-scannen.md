@@ -271,6 +271,23 @@ bandje. Een tag verplaatsen naar een andere deelnemer kan alleen in EventVOX ([T
 Tags koppelen werkt alleen met internet; scannen gaat zonder internet gewoon door. In het logboek staat bij elke
 gekoppelde tag de naam van de terminal.
 
+### Snel scannen, ook met een slechte verbinding
+
+Een terminal beoordeelt een scan eerst zelf, met de tickets die hij bij zich heeft, zodat een trage of haperende
+verbinding de rij niet ophoudt:
+
+- **Geen limiet op het checkpoint**: laat de terminal het ticket toe, dan zie je de uitslag meteen. De scan gaat direct
+  naar EventVOX. Ziet EventVOX het anders (bijvoorbeeld net bij een andere ingang gescand), dan verandert de uitslag
+  nog zolang hij op het scherm staat. Antwoorden bij het scannen, het kaartnummer bij een kaart op naam van de koper en
+  de voortgang verschijnen een tel later, zodra EventVOX antwoordt.
+- **Wel een limiet** (*Maar één keer naar binnen*, een maximum aantal scans, ook per dag): de terminal vraagt eerst
+  EventVOX, omdat een scan bij een andere ingang dan meetelt. Antwoordt EventVOX niet binnen anderhalve seconde, dan
+  beslist de terminal zelf.
+- **Geweigerd of onbekend**: de terminal vraagt eerst EventVOX; daar kan het ticket net gekocht of aangepast zijn.
+  Lukt dat niet, dan geldt het oordeel van de terminal.
+
+De terminal haalt elke minuut de wijzigingen op, zodat hij scans bij andere ingangen snel kent.
+
 ### Een terminal zonder internet
 
 Net als het scanscherm houdt een terminal de tickets bij en scant hij door als het internet wegvalt; de scans
