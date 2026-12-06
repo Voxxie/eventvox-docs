@@ -473,18 +473,25 @@ async function organisation(t) {
         await api('POST', '/tags', { token: t, body: { code: `04${(0xa1b2c3 + i * 7919).toString(16).toUpperCase()}${(0x5e + i).toString(16).toUpperCase()}80`, kind: i % 3 === 2 ? 'Keycord' : 'Polsbandje', participant_uuid: k.participant_uuid } }).catch((e) => log('  (tag)', e.message));
     }
 
-    const pair = async (serial, name, mode, checkpoint, message) => {
+    // display: Weergave in EventVOX; device: the display the device itself uses (Dit toestel → Fel zonlicht)
+    const pair = async (serial, name, mode, checkpoint, message, { display = 'normal', device: shown = display } = {}) => {
         const device = await api('POST', '/terminal/pair', { tenant: null, body: { serial } });
-        const r = await api('POST', '/terminals', { token: t, body: { pairing_code: device.pairing_code, name, mode, checkpoint_uuid: checkpoint, message } });
-        await api('POST', '/terminal/heartbeat', { token: device.token, tenant: null, body: { version: '1.4.2', queue: 0 } });
+        const r = await api('POST', '/terminals', { token: t, body: { pairing_code: device.pairing_code, name, mode, checkpoint_uuid: checkpoint, message, display } });
+        await api('POST', '/terminal/heartbeat', { token: device.token, tenant: null, body: { version: '1.4.2', queue: 0, display_device: shown } });
         // capture.js sends a heartbeat again just before the photo, so they show as online
         (state.terminalTokens ||= []).push(device.token);
+        (state.terminalDisplays ||= []).push(shown);
         return uuidOf(r);
     };
-    await pair('PI-0042', 'Inschrijftafel links', 'kiosk', state.checkpoints.start);
-    await pair('PI-0043', 'Inschrijftafel rechts', 'kiosk', state.checkpoints.start);
-    await pair('TC52-117', 'Stempelpost Molenweg', 'touch', state.checkpoints.post);
-    await pair('PI-0051', 'EHBO-post', 'info', null, 'EHBO: scan het polsbandje voor de gegevens van de wandelaar.');
+    state.terminals = {
+        // Fel zonlicht turned on at the device itself: the terminal page says so
+        left: await pair('PI-0042', 'Inschrijftafel links', 'kiosk', state.checkpoints.start, null, { device: 'sunlight' }),
+        right: await pair('PI-0043', 'Inschrijftafel rechts', 'kiosk', state.checkpoints.start),
+        // Outside in the sun: Fel zonlicht from EventVOX
+        post: await pair('TC52-117', 'Stempelpost Molenweg', 'touch', state.checkpoints.post, null, { display: 'sunlight' }),
+        ehbo: await pair('PI-0051', 'EHBO-post', 'info', null, 'EHBO: scan het polsbandje voor de gegevens van de wandelaar.'),
+    };
+    state.terminalPostToken = state.terminalTokens[2];
     await api('POST', `/checkpoints/${state.checkpoints.start}/tags`, { token: t, body: { kind: 'qr' } });
     await api('POST', `/checkpoints/${state.checkpoints.post}/tags`, { token: t, body: { kind: 'qr' } });
     log('telefoonboek, favorieten, tags en terminals');
