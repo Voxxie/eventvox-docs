@@ -86,6 +86,17 @@ tickets zijn, de link **Eerdere tickets bekijken**.
 Onder **Alle tickets** staan standaard de tickets die nog komen, nu geldig zijn of in de afgelopen maand geldig
 waren. Met de schakelaar **Ook oudere en geannuleerde tonen** ziet de koper alles.
 
+**Bij de ingang met meer tickets:** heeft de koper meer tickets voor hetzelfde evenement (bijvoorbeeld voor het hele
+gezin), dan bladert hij op de ticketpagina met **Vorige** en **Volgende** (of door over het ticket te vegen) van ticket
+naar ticket; bovenaan staat bijvoorbeeld "2 van 4" met de naam van de deelnemer. **Alle QR-codes** toont alle codes van
+dat evenement onder elkaar; die link staat ook op het overzicht bij het evenement.
+
+**Zonder netwerk:** de tickets van evenementen die bezig zijn of binnen een week beginnen, worden op het toestel
+bewaard zodra de koper de webshop met verbinding opent. Is er bij de ingang geen bereik, dan opent de webshop toch met
+die tickets en hun QR-code, met de melding wanneer ze voor het laatst zijn bijgewerkt. Bewaard wordt alleen wat bij de
+ingang nodig is (QR-code, evenement, tickettype en de voornaam). Bij **Uitloggen** en een dag na het evenement worden
+ze weer verwijderd.
+
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
