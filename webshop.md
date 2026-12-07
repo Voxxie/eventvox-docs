@@ -87,7 +87,7 @@ Onder **Alle tickets** staan standaard de tickets die nog komen, nu geldig zijn 
 waren. Met de schakelaar **Ook oudere en geannuleerde tonen** ziet de koper alles.
 
 **Bij de ingang met meer tickets:** heeft de koper meer tickets voor hetzelfde evenement (bijvoorbeeld voor het hele
-gezin), dan bladert hij op de ticketpagina met **Vorige** en **Volgende** (of door over het ticket te vegen) van ticket
+gezin), dan bladert de koper op de ticketpagina met **Vorige** en **Volgende** (of door over het ticket te vegen) van ticket
 naar ticket; bovenaan staat bijvoorbeeld "2 van 4" met de naam van de deelnemer. **Alle QR-codes** toont alle codes van
 dat evenement onder elkaar; die link staat ook op het overzicht bij het evenement.
 
