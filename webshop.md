@@ -212,7 +212,8 @@ In de kaart **Betaalmethodes** zie je welke methodes je organisatie mag aanbiede
 - **Overboeken**: de koper krijgt jouw uitleg (rekeningnummer, omschrijving). Zodra het geld binnen is, zet je de
   bestelling op betaald;
 - **Betalen bij afhalen**: de koper betaalt ter plekke;
-- **Online betalen** (via Mollie of myPOS): de koper betaalt meteen met iDEAL, creditcard, enz.
+- **Online betalen** (via Mollie of Rabo Smart Pay, de webkassa van de Rabobank): de koper betaalt meteen met iDEAL,
+  creditcard, enz.
 
 Per methode zet je hem aan of uit en geef je hem een eigen naam en uitleg. Met de pijltjes bepaal je de volgorde. Biedt
 de webshop meer methodes aan, dan kiest de koper er een bij het bestellen. Kost de bestelling niets (alleen gratis
@@ -223,16 +224,24 @@ status (*Niet gekoppeld*, *Testmodus*, *Gekoppeld*). Klik op **Koppelen met Moll
 **Beheren** het **websiteprofiel**; daar zet je ook de testmodus en ontkoppel je. Een nieuwe koppeling begint in **testmodus**: dan zien alleen beheerders de methode in de
 webshop. Zet de testmodus uit als je echt geld wilt ontvangen.
 
-**myPOS koppelen:** maak in je myPOS-account een webwinkel (**Stores → eCommerce**). Op het tabblad **Integration**
-van die winkel genereer je het **configuratiepakket**. Klik in EventVOX op **Gegevens invoeren** bij myPOS en plak het
-pakket (of vul Store ID, walletnummer, key index, private key en het certificaat van myPOS los in). De gegevens worden
-versleuteld bewaard. Ook een myPOS-koppeling begint in **testmodus**: de betaling gaat dan naar de testomgeving van
-myPOS, dus gebruik daar eerst de testgegevens van je winkel. Klaar met testen? Kies **Gegevens vervangen**, plak het
-echte pakket en zet de testmodus uit. Terugbetalen doe je in je myPOS-account.
+**Rabo Smart Pay koppelen:** heb je een webkassa bij de Rabobank (Rabo Smart Pay, vroeger Rabo OmniKassa), dan koppel je
+die met twee sleutels uit het Rabo Smart Pay-dashboard. Het geld komt rechtstreeks op je eigen rekening.
+
+1. Log in op het Rabo Smart Pay-dashboard en zoek bij je webkassa de **Refresh token** en de **Signing key**.
+2. Klik in EventVOX op het tabblad **Betalen** op **Koppelen met Rabo Smart Pay**.
+3. Wil je eerst testen? Zet **Testomgeving (sandbox)** aan en gebruik de sleutels van de testomgeving van Rabo.
+4. Plak de **Refresh token** en de **Signing key** en klik op **Koppelen**. EventVOX controleert de sleutels meteen bij
+   Rabo. Kloppen ze niet, dan zie je dat direct; kopieer ze dan opnieuw uit het dashboard.
+5. Kopieer het **webhook-adres** uit hetzelfde venster en zet het in het Rabo Smart Pay-dashboard als webhook. Dan is
+   een bestelling meteen betaald zodra de koper betaald heeft. Zonder webhook werkt het ook, maar ziet EventVOX de
+   betaling pas na een paar minuten.
+
+Zolang je met de testomgeving gekoppeld bent, zien alleen beheerders Rabo Smart Pay in de webshop. Er is geen schakelaar
+voor de testmodus: klaar met testen? Kies via **Beheren** de knop **Opnieuw koppelen**, zet *Testomgeving* uit en plak de
+echte sleutels. Terugbetalen doe je in het Rabo Smart Pay-dashboard; EventVOX ziet het daarna bij de bestelling.
 
 {: .info }
-Is een bestelling al verlopen of geannuleerd als de myPOS-betaling binnenkomt, dan weigert EventVOX hem en betaalt
-myPOS het bedrag vanzelf terug aan de koper.
+Rabo Smart Pay is alleen voor de webshop. Pinnen op een terminal in de kassa kan alleen met Mollie.
 
 {: .let_op }
 Zet bij Mollie geen trage betaalmethodes aan, zoals **bankoverschrijving**. Zo'n betaling komt pas na dagen binnen,
