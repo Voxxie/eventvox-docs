@@ -79,11 +79,11 @@ Je opent de webshop zoals bezoekers hem zien via **Verkoop → Bezoekersgedeelte
 bovenaan de webshopinstellingen. Die opent in een nieuw tabblad.
 
 Op het **overzicht** staat het blok **Mijn tickets**: de tickets voor evenementen die nu bezig zijn of nog komen, met
-de knoppen **Alle tickets**, **Mijn bestellingen** en **Groepen** (met het aantal actieve groepen) en de knop **Tickets
-kopen**. Heeft de koper niets voor komende evenementen, dan staat er een knop **Tickets kopen** en, als er eerdere
+de knop **Tickets kopen**. Alle tickets, de bestellingen en de groepen vindt de koper in het menu: **Mijn tickets**, en
+onder **Mijn account** de **Bestellingen** en **Groepen**. Heeft de koper niets voor komende evenementen, dan staat er een knop **Tickets kopen** en, als er eerdere
 tickets zijn, de link **Eerdere tickets bekijken**.
 
-Onder **Alle tickets** staan standaard de tickets die nog komen, nu geldig zijn of in de afgelopen maand geldig
+Onder **Mijn tickets** (in het menu) staan standaard de tickets die nog komen, nu geldig zijn of in de afgelopen maand geldig
 waren. Met de schakelaar **Ook oudere en geannuleerde tonen** ziet de koper alles.
 
 **Bij de ingang met meer tickets:** heeft de koper meer tickets voor hetzelfde evenement (bijvoorbeeld voor het hele
