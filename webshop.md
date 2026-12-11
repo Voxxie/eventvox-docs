@@ -88,8 +88,7 @@ waren. Met de schakelaar **Ook oudere en geannuleerde tonen** ziet de koper alle
 
 **Bij de ingang met meer tickets:** heeft de koper meer tickets voor hetzelfde evenement (bijvoorbeeld voor het hele
 gezin), dan bladert de koper op de ticketpagina met **Vorige** en **Volgende** (of door over het ticket te vegen) van ticket
-naar ticket; bovenaan staat bijvoorbeeld "2 van 4" met de naam van de deelnemer. **Alle QR-codes** toont alle codes van
-dat evenement onder elkaar; die link staat ook op het overzicht bij het evenement.
+naar ticket; bovenaan staat bijvoorbeeld "2 van 4" met de naam van de deelnemer.
 
 **Zonder netwerk:** de tickets van evenementen die bezig zijn of binnen een week beginnen, worden op het toestel
 bewaard zodra de koper de webshop met verbinding opent. Is er bij de ingang geen bereik, dan opent de webshop toch met
