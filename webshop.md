@@ -152,6 +152,7 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 |:--------|:-----------|:-------|
 | Algemeen | **Webshop staat aan** | Uit = bezoekers zien een melding dat de webshop gesloten is. |
 | Algemeen | **Titel** | Bovenaan de webshop. |
+| Algemeen | **Tekst voor Tickets kopen** en **Kort, voor de menubalk** | Hoe de knop en het menu-item *Tickets kopen* in de webshop heten, bijvoorbeeld "Inschrijven" of "Kaarten bestellen". De korte tekst (hooguit 12 tekens) staat in de menubalk onderaan op een telefoon. Leeg: *Tickets kopen* en *Kopen*, of de lange tekst als die kort genoeg is. |
 | Algemeen | **Welkomsttekst voor bezoekers** en **Welkomsttekst na het inloggen** | Op de startpagina: de eerste voor wie nog niet is ingelogd, de tweede voor ingelogde kopers. Met de editor maak je opmaak, koppen, lijsten, links en afbeeldingen (zoals bij Nieuws). Is de tekst voor bezoekers leeg, dan zien zij de andere. De teksten uit EventVOX 1 zijn overgenomen. |
 | Algemeen | **Mails versturen vanaf** | De mailbox waarvandaan bevestigingen en tickets verstuurd worden. Geen eigen mailbox: de mails komen van EventVOX, met de naam van je organisatie als afzender. |
 | Algemeen | **Nieuwe kopers kunnen zelf een account aanmaken** | Uit = alleen bestaande accounts kunnen kopen. |
