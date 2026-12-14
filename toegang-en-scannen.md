@@ -63,7 +63,9 @@ Hier zie je de instellingen, de knop **Scannen**, alle scans van dit checkpoint 
 resultaat) en de **checkpoint-tags** (zie [Terminals](#terminals)).
 
 {: .let_op }
-Een checkpoint waar al gescand is, kun je niet verwijderen. Zet het uit.
+Een checkpoint waar al gescand is, kun je niet verwijderen. Zet het uit. Is het checkpoint het enige waar een terminal
+mag scannen, dan kan het ook niet weg (een terminal zonder keuze mag overal scannen): kies bij die terminal eerst een
+ander checkpoint.
 
 ## Scannen met je telefoon of tablet
 
