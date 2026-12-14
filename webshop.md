@@ -108,6 +108,8 @@ link niet meer.
 - **Ander e-mailadres**: de koper wijzigt het zelf in de webshop. De link in de mail naar het nieuwe adres werkt alleen
   als hij is ingelogd met zijn eigen account; anders vraagt de pagina eerst in te loggen (met het huidige adres) en
   bevestigt daarna. Met een ander account of een verlopen link verandert er niets.
+- **Inloggen met een link per e-mail** (als dat aanstaat): de link opent de webshop met *Je logt in als …*; pas met
+  **Doorgaan** is de koper ingelogd.
 - **Wachtwoord vergeten** of een nieuwe bevestigingsmail: hoogstens 3 mails per adres per kwartier.
 - Een account heeft hoogstens **200 deelnemers**.
 
@@ -236,8 +238,9 @@ tickets of producten), dan hoeft de koper niets te kiezen: de bestelling is mete
 
 **Online betalen koppelen:** op het tabblad **Betalen** staat onder de betaalmethodes per provider een regel met de
 status (*Niet gekoppeld*, *Testmodus*, *Gekoppeld*). Klik op **Koppelen met Mollie** en log in bij Mollie om toestemming te geven (alleen met het recht om de
-betaalmethodes te wijzigen; heb je dat recht niet meer als je terugkomt van Mollie, dan wordt de koppeling niet
-afgerond). Daarna kies je via
+betaalmethodes te wijzigen). Mollie vraagt die toestemming elke keer. Daarna kom je terug in EventVOX en rondt de pagina
+de koppeling af. Dat lukt alleen in dezelfde browser en met hetzelfde account waarmee je op **Koppelen met Mollie**
+klikte; opent iemand anders de link van Mollie, dan wordt er niets gekoppeld. Daarna kies je via
 **Beheren** het **websiteprofiel**; daar zet je ook de testmodus en ontkoppel je. Een nieuwe koppeling begint in **testmodus**: dan zien alleen beheerders de methode in de
 webshop. Zet de testmodus uit als je echt geld wilt ontvangen.
 

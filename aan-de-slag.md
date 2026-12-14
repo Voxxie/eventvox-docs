@@ -23,7 +23,9 @@ organisatie het heeft ingesteld, kun je ook inloggen met:
 - **een passkey**: inloggen met je vingerafdruk, gezicht of pincode van je apparaat, zonder wachtwoord;
 - **Google** of **Apple**: met je Google-account of je Apple ID;
 - **een link per e-mail**: vul je e-mailadres in en klik op de knop **Inloggen met een link per e-mail**. Je krijgt een
-  mail met een knop waarmee je meteen bent ingelogd, zonder wachtwoord. De link werkt een kwartier en één keer.
+  mail met een knop. Die opent EventVOX met *Je logt in als …* (je naam en e-mailadres): klik **Doorgaan** en je bent
+  ingelogd, zonder wachtwoord. Staat er een ander account, kies dan **Niet inloggen**: iemand anders heeft je die link
+  gestuurd. De link werkt een kwartier en één keer.
 
 Heb je je telefoon gekoppeld voor meldingen (zie [Meldingen en de app](#meldingen-en-de-app)), dan vraagt EventVOX bij
 inloggen met een wachtwoord om goedkeuring op je telefoon. Het inlogscherm toont een getal; tik op je telefoon
