@@ -110,6 +110,10 @@ link niet meer.
   bevestigt daarna. Met een ander account of een verlopen link verandert er niets.
 - **Inloggen met een link per e-mail** (als dat aanstaat): de link opent de webshop met *Je logt in als …*; pas met
   **Doorgaan** is de koper ingelogd.
+- **Een account dat ook in de beheeromgeving werkt** (een medewerker of vrijwilliger met een rol) logt in de webshop
+  in zonder goedkeuring op zijn telefoon. Daarom wijzigt hij zijn e-mailadres, wachtwoord en een adres of
+  telefoonnummer dat al is ingevuld niet in de webshop, maar in EventVOX onder **Mijn profiel**; de webshop zegt dat
+  ook. Een leeg veld invullen, zoals een telefoonnummer dat de webshop vraagt voor de bestelling, kan wel.
 - **Wachtwoord vergeten** of een nieuwe bevestigingsmail: hoogstens 3 mails per adres per kwartier.
 - Een account heeft hoogstens **200 deelnemers**.
 
