@@ -30,7 +30,8 @@ webshopkopers. Filter op soort (*Beheer* of *Publiek*) en op rol.
 - **Uitnodigen** (aanbevolen): vul het e-mailadres in en kies de rol(len). EventVOX maakt een uitnodigingslink; de
   persoon maakt daarmee zelf een account aan en kiest zijn eigen wachtwoord. Heeft diegene al een EventVOX-account
   (bij een andere organisatie), dan accepteert hij de uitnodiging met dat account. Open uitnodigingen staan onder de
-  lijst; je kunt ze intrekken of een nieuwe link maken.
+  lijst; je kunt ze intrekken of een nieuwe link maken. Per e-mailadres gaan er hoogstens 3 uitnodigingen per uur uit
+  (een nieuwe link telt mee), en vanuit je organisatie samen 100 per uur.
 - **Nieuwe gebruiker**: je maakt het account zelf aan, met een wachtwoord. Vul je een e-mailadres in, dan krijgt de
   persoon eerst een bevestigingslink op dat adres: pas als hij die opent (ingelogd met dit account) gaat het adres in.
   Tot die tijd staat het bij de gebruiker als *wacht op bevestiging* en krijgt hij nog geen mails van EventVOX, ook
@@ -74,6 +75,10 @@ Er zijn twee soorten rollen:
   nieuwe koper.
 
 Elke organisatie heeft de rollen **admin** (alle rechten) en **user** (de basis).
+
+**Een rol verwijderen** kan alleen als niemand hem meer heeft en hij niets afschermt: bepaalt de rol wie een tickettype
+mag kopen of wie een taak in een rooster mag nemen, dan noemt EventVOX welke. Haal de rol daar eerst weg; anders zou dat
+tickettype of die taak ineens voor iedereen open staan.
 
 {: .tip }
 Geef mensen alleen de rechten die ze nodig hebben. Een scanner bij de ingang heeft genoeg aan *scans aanmaken*; een
@@ -151,7 +156,8 @@ nodig, bij **Organisatie → Tijdelijke rechten**: met een reden en voor een bep
 vanzelf.
 
 Activeren bevestig je met je **passkey**, of zonder passkey op een ander gekoppeld apparaat. Zolang een tijdelijke rol
-actief is, staat er bovenaan een balk met **Nu beëindigen**.
+actief is, staat er bovenaan een balk met **Nu beëindigen**. Haalt een beheerder de rol weg uit de tijdelijk te
+activeren rollen terwijl hij actief is, dan stopt hij meteen.
 
 ## API-tokens
 

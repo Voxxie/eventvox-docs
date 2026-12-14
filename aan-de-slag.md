@@ -192,6 +192,10 @@ zich vanzelf opnieuw aan zodra je EventVOX daar opent; je hoeft het niet opnieuw
 het apparaat *Wacht op een nieuwe aanmelding*. Een apparaat dat zich binnen 30 dagen niet opnieuw aanmeldt, wordt
 ontkoppeld.
 
+**Je laatste apparaat** dat inloggen goedkeurt, verwijder je niet met alleen je wachtwoord: het is je tweede
+beveiliging. Zet de meldingen uit op dat apparaat zelf, of klik in **Mijn profiel → Meldingen** op **Verwijderen** en
+daarna **Bevestigen met passkey**. Heb je geen passkey, dan kan een beheerder het verwijderen.
+
 {: .tip }
 Telefoon kwijt? Vraag een beheerder om je apparaten te verwijderen (Gebruikers → je account → *Apparaten
 verwijderen*). Je passkey kwijt? De beheerder kan ook je passkeys verwijderen.

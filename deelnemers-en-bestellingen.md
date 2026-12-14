@@ -59,7 +59,10 @@ Je ziet:
 - de **tags** (polsbandjes, keykoorden), met koppelen en intrekken; zie [Tags]({{ '/toegang-en-scannen/#tags' | relative_url }});
 - de **abonnementen**;
 - de **gekoppelde accounts**, met hun telefoon en noodnummer. Met het juiste recht koppel je er een account bij of
-  haal je er een af.
+  haal je er een af. Afhalen kan alleen bij een account dat een beheerder koppelde: heeft de koper de deelnemer zelf
+  toegevoegd of gedeeld gekregen, dan staat er *Eigen deelnemer van dit account*. Je eigen account koppel je hier niet;
+  dat doe je zelf in de webshop. Een account koppelen kan alleen bij een deelnemer met een geldig ticket in je
+  organisatie.
 
 Standaard staan alleen recente tickets en scans erbij (van de afgelopen maand). Met de schakelaar **Ook oudere
 tickets en scans tonen** zie je alles.

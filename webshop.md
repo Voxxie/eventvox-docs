@@ -96,6 +96,21 @@ die tickets en hun QR-code, met de melding wanneer ze voor het laatst zijn bijge
 ingang nodig is (QR-code, evenement, tickettype en de voornaam). Bij **Uitloggen** en een dag na het evenement worden
 ze weer verwijderd.
 
+### Een account in de webshop
+
+Een bezoeker klikt op **Account aanmaken** en vult zijn naam, geboortedatum en e-mailadres in, nog zonder wachtwoord.
+Hij krijgt een mail met een link. Die link opent **Je account afmaken**: daar kiest hij zijn wachtwoord (twee keer) en
+klikt op **Account aanmaken**. Staat inloggen met een link per e-mail aan, dan kan hij ook **Zonder wachtwoord
+verder**. Zo kiest alleen wie de mail op dat adres leest het wachtwoord: niemand maakt een account met andermans
+e-mailadres en een wachtwoord dat hij zelf kent. Neemt de webshop intussen geen nieuwe accounts meer aan, dan werkt de
+link niet meer.
+
+- **Ander e-mailadres**: de koper wijzigt het zelf in de webshop. De link in de mail naar het nieuwe adres werkt alleen
+  als hij is ingelogd met zijn eigen account; anders vraagt de pagina eerst in te loggen (met het huidige adres) en
+  bevestigt daarna. Met een ander account of een verlopen link verandert er niets.
+- **Wachtwoord vergeten** of een nieuwe bevestigingsmail: hoogstens 3 mails per adres per kwartier.
+- Een account heeft hoogstens **200 deelnemers**.
+
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
@@ -220,7 +235,9 @@ de webshop meer methodes aan, dan kiest de koper er een bij het bestellen. Kost 
 tickets of producten), dan hoeft de koper niets te kiezen: de bestelling is meteen betaald.
 
 **Online betalen koppelen:** op het tabblad **Betalen** staat onder de betaalmethodes per provider een regel met de
-status (*Niet gekoppeld*, *Testmodus*, *Gekoppeld*). Klik op **Koppelen met Mollie** en log in bij Mollie om toestemming te geven. Daarna kies je via
+status (*Niet gekoppeld*, *Testmodus*, *Gekoppeld*). Klik op **Koppelen met Mollie** en log in bij Mollie om toestemming te geven (alleen met het recht om de
+betaalmethodes te wijzigen; heb je dat recht niet meer als je terugkomt van Mollie, dan wordt de koppeling niet
+afgerond). Daarna kies je via
 **Beheren** het **websiteprofiel**; daar zet je ook de testmodus en ontkoppel je. Een nieuwe koppeling begint in **testmodus**: dan zien alleen beheerders de methode in de
 webshop. Zet de testmodus uit als je echt geld wilt ontvangen.
 
