@@ -304,7 +304,7 @@ hoogstens 64 tekens. Heeft een ander product dezelfde barcode al, dan zie je wel
 
 Met **Foto in de webshop** kies je een foto (JPEG, PNG of WebP). Die staat klein bij het product in de webshop en wordt
 met een klik groot. Een nieuwe foto vervangt de oude; **Foto verwijderen** haalt hem weg. Foto's uit EventVOX 1 zijn
-overgenomen. Gebruik je EventVOX 1 nog, dan delen beide dezelfde foto: wijzig je hem hier, dan verandert hij daar ook.
+overgenomen.
 
 ### Productuitgifte
 

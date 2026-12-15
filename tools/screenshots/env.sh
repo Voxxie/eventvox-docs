@@ -38,8 +38,6 @@ start)
     mkdir -p "$FILES"
     cp -r "$ROOT/eventvox-files/." "$FILES/"
     printf "<?php\nreturn ['api_key' => 'filekey-test'];\n" > "$FILES/config.local.php"
-    # The sponsor folder (EventVox 1) has its upload token in its script; the backend needs the same one
-    FILES_API_TOKEN=$(sed -n "s/.*valid_token = '\([^']*\)'.*/\1/p" "$FILES/sponsor/upload.php")
     (cd "$FILES" && php -d date.timezone=Europe/Amsterdam -S 127.0.0.1:8091 >"$FILES.log" 2>&1 &)
 
     # Frontend: a copy of public/ pointing at the local backend and files server
@@ -84,7 +82,7 @@ CONF
     cd "$ROOT/eventvox-backend/src"
     export DB_HOST=127.0.0.1 DB_NAME=$DB DB_USER=evx DB_PASS=evx JWT_SECRET=demo-secret-123 \
         CORS_ALLOWED_ORIGINS=http://localhost:8099 SHOP_URL=http://localhost:8099/shop/ APP_URL=http://localhost:8099 \
-        FILES_URL=http://127.0.0.1:8091 FILES_API_KEY=filekey-test FILES_API_TOKEN="$FILES_API_TOKEN" \
+        FILES_URL=http://127.0.0.1:8091 FILES_API_KEY=filekey-test \
         VAPID_PRIVATE_KEY="$VAPID_PRIVATE_KEY" MAILBOX_PRIVATE_HOSTS=1 MAILBOX_KEY=$(printf 'evx-demo-mailbox-key-32-bytes!!!' | base64)
     exec php -d date.timezone=Europe/Amsterdam -S 0.0.0.0:8090 index.php
     ;;
