@@ -60,7 +60,7 @@ bijvoorbeeld wie alle dagen heeft gelopen, voor de uitreiking van de medailles.
 ### De pagina van een checkpoint
 
 Hier zie je de instellingen, de knop **Scannen**, alle scans van dit checkpoint (ook de geweigerde, te filteren op
-resultaat) en de **checkpoint-tags** (zie [Terminals](#terminals)).
+resultaat) en de **tags** waarmee een terminal naar dit checkpoint wisselt (zie [Terminal-tags](#terminal-tags)).
 
 {: .let_op }
 Een checkpoint waar al gescand is, kun je niet verwijderen. Zet het uit. Is het checkpoint het enige waar een terminal
@@ -203,7 +203,7 @@ alle oude tags in of verwijder je ze, bijvoorbeeld na afloop van het seizoen.
 **Rechten:** `terminals:read`{: .recht } om ze te zien; `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } om ze te beheren; `info_terminals:update`{: .recht } voor de soort *EHBO*. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Een **terminal** is een vast scanapparaat zonder eigen account: een Raspberry Pi met een scanner en een scherm bij de
-ingang, of een gedeelde Zebra-handscanner. Ga naar **Toegang → Terminals**.
+ingang, of een gedeelde Zebra-handscanner. Ga naar **Terminals → Terminals**.
 
 ![Terminals]({{ '/assets/images/terminals.png' | relative_url }})
 
@@ -221,6 +221,8 @@ ingang, of een gedeelde Zebra-handscanner. Ga naar **Toegang → Terminals**.
 | **Scherm zonder aanraken** | Alleen scannen, bijvoorbeeld een Raspberry Pi bij de ingang. |
 | **Met touchscreen** | Scannen én zoeken op naam, voor een handscanner met touchscreen (Zebra, Sunmi); zonder scanner met de camera. |
 | **EHBO (informatie)** | Scant geen toegang, maar toont de deelnemerskaart: naam, leeftijd, medische antwoorden en de telefoonnummers van ouders. Alleen te kiezen met het recht *EHBO-terminals*. |
+| **Kassa** | Scant geen tickets: wie verkoopt, logt in met de kassapas, met nummer en code of met de telefoon, en gebruikt dan de [kassa]({{ '/deelnemers-en-bestellingen/' | relative_url }}). |
+| **Sponsorscherm** | Scant niet: toont de sponsorslideshow of de sponsornamen over het hele scherm (zie [Schermen]({{ '/sponsoring-en-schermen/#schermen' | relative_url }})). |
 
 De lijst toont per terminal of hij online is, waar hij scant, wanneer hij gezien is, de scans van vandaag en de
 wachtrij, en bij een apparaat met een batterij (zoals een Zebra) het **batterijniveau** en of hij **oplaadt** (rood als
@@ -323,7 +325,46 @@ Meerdere terminals tegelijk aanpassen: vink in de lijst de terminals aan (of **A
 filter toont, bijvoorbeeld alle terminals bij één checkpoint) en kies
 **Checkpoint wijzigen** of **Bericht**. Bij een nieuw checkpoint staat **Ook toevoegen aan de checkpoints waar hij mag
 scannen** aan, zodat ook terminals die maar bij een paar checkpoints mogen scannen meegaan. EHBO-terminals worden
-overgeslagen. Laat je het bericht leeg, dan gaat het weg. De terminals nemen het binnen een minuut over.
+overgeslagen. Laat je het bericht leeg, dan gaat het weg. De terminals nemen het binnen een minuut over. Terminals in
+een groep worden ook overgeslagen: die krijgen hun instellingen van de groep.
+
+### Per tijd een andere soort
+
+Een terminal kan op vaste tijden vanzelf van soort wisselen, bijvoorbeeld overdag een kassa en 's avonds een
+sponsorscherm. Kies bij het wijzigen van de terminal bij **Per tijd een andere soort** de knop **Tijd toevoegen**, en
+geef de dagen, de tijden en de soort. Je kunt ook **Gesloten** kiezen: dan scant en verkoopt hij in die tijd niets.
+
+- Buiten de tijden is hij de soort die je bovenaan kiest.
+- Gelden er twee regels tegelijk, dan wint de eerste.
+- Is *tot* eerder dan *van* (bijvoorbeeld 22:00–03:00), dan loopt de regel door tot de volgende dag.
+- De terminal wisselt vanzelf, ook als hij even uit stond. Wie bij een kassa is ingelogd, wordt afgemeld als de kassa
+  wisselt.
+
+In de lijst en op de pagina van de terminal zie je de tijden, welke soort hij nu heeft en tot wanneer.
+
+### Terminals sluiten
+
+Staat een terminal (even) niet in gebruik, bijvoorbeeld een kassa na sluitingstijd, dan sluit je hem: klik op de pagina
+van de terminal op **Sluiten**, of vink in de lijst een paar terminals aan en kies **Sluiten**. Een gesloten terminal
+toont *Gesloten* met het bericht op het scherm, en scant en verkoopt niets. In de lijst staat hij met het label
+*Gesloten*. Het apparaat neemt het binnen een minuut over.
+
+Met **Openen** scant hij weer zoals ingesteld. Een terminal gaat ook open als er op het apparaat een
+[terminal-tag](#terminal-tags) gescand wordt. Is hij per tijd gesloten, dan blijft hij na **Openen** open tot het eind
+van die tijd.
+
+### Groepen
+
+Terminals die hetzelfde werk doen, zoals alle kassa's bij de bar of alle handscanners bij de ingang, stel je in één
+keer in met een **groep**. Op de pagina **Terminals → Terminals** staat de kaart **Groepen**: kies **Groep maken**, geef
+een naam en de instellingen, en kies welke terminals erin zitten.
+
+- De groep bepaalt de soort (ook per tijd), de checkpoints, de camera, de weergave, het koppelen van tags, het bericht
+  op het scherm en de kiosk-instellingen. De naam van de terminal (en van een kassa) blijft per terminal.
+- Wijzig je de groep, dan krijgen alle terminals erin het meteen. Een terminal die erbij komt, krijgt de instellingen
+  van de groep; een terminal die eruit gaat, houdt wat hij had.
+- Op de pagina van een terminal in een groep staat in welke groep hij zit. Die instellingen wijzig je bij de groep.
+- Met **Sluiten** en **Openen** bij de groep sluit of open je alle terminals erin tegelijk.
 
 ### Zebra-handscanner met de kiosk-app
 
@@ -393,11 +434,32 @@ heet de kaart **EventVOX-Pi (Raspberry Pi)**, met het model, de temperatuur en d
 
 Op afstand meekijken op het scherm van de Pi kan met Raspberry Pi Connect; zie de handleiding van EventVOX-Pi.
 
-### Wisselen van checkpoint met een tag
+### Terminal-tags
 
-Op de pagina van een checkpoint maak je een **checkpoint-tag**: een QR-code om te printen, of een NFC-chip. Scan je die
-bij een terminal of op het scanscherm, dan wisselt het apparaat naar dat checkpoint. Handig als één apparaat
-afwisselend bij de ingang en bij de uitgang staat.
+Met een **terminal-tag** wissel je een terminal ter plekke van checkpoint of van soort, zonder EventVOX te openen: scan
+de tag bij de terminal en hij wisselt. Handig als één apparaat afwisselend bij de ingang en bij de uitgang staat, of
+als een handscanner even kassa moet zijn. Ga naar **Terminals → Terminal-tags**.
+
+{: .rechten }
+**Rechten:** `terminals:read`{: .recht } of `checkpoints:read`{: .recht } om ze te zien; `checkpoints:update`{: .recht } voor een tag met alleen een checkpoint; `terminals:update`{: .recht } voor een tag met een soort (EHBO ook `info_terminals:update`{: .recht }). [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Kies **Tag maken** en geef aan wat de tag doet:
+
+- **Alleen een checkpoint**: de terminal wisselt naar dat checkpoint, als hij daar mag scannen. Dat werkt ook zonder
+  internet, en ook op het [scanscherm](#scannen-met-je-telefoon-of-tablet).
+- **Een soort** (zoals Kassa of EHBO): de terminal wordt die soort. Heeft hij per tijd een andere soort, dan geldt de
+  tag tot de volgende wissel. Dit werkt alleen met internet.
+- **Allebei**: eerst de soort, dan het checkpoint. Alleen bij *Scherm zonder aanraken* en *Met touchscreen*.
+
+Een tag is een QR-code om te printen (begint met `EVXT-`; oudere codes met `EVXCP-` blijven werken) of een NFC-chip.
+Met de filters zoek je op checkpoint of soort. **QR-codes printen** zet alle codes die je ziet op één vel.
+
+Een gesloten terminal gaat open als er een terminal-tag gescand wordt. Op de pagina van een checkpoint zie je ook de
+tags die naar dat checkpoint wisselen.
+
+{: .tip }
+De kassapassen waarmee medewerkers inloggen bij een kassa, horen bij een persoon. Die staan bij
+**Terminals → Kassamedewerkers**.
 
 ### De EHBO-terminal
 
