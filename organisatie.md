@@ -114,7 +114,8 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Vragenlijsten | `surveys:read`{: .recht } | `surveys:create`{: .recht } `surveys:update`{: .recht } `surveys:delete`{: .recht }; antwoorden: `survey_answers:read`{: .recht } `survey_answers:update`{: .recht }; gevoelige vragen: `survey_sensitive:read`{: .recht } `survey_sensitive:update`{: .recht } |
 | Toegang → Checkpoints | `checkpoints:read`{: .recht } | `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } |
 | Toegang → Tags | `tags:read`{: .recht } | `tags:create`{: .recht } `tags:update`{: .recht } `tags:delete`{: .recht } |
-| Toegang → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht }; EHBO: `info_terminals:update`{: .recht } |
+| Terminals → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } (ook groepen, sluiten en openen); EHBO: `info_terminals:update`{: .recht } |
+| Terminals → Terminal-tags | `terminals:read`{: .recht } of `checkpoints:read`{: .recht } | `checkpoints:update`{: .recht } tags met alleen een checkpoint; `terminals:update`{: .recht } tags met een soort (EHBO ook `info_terminals:update`{: .recht }) |
 | Verkoop → Bestellingen | `orders:read`{: .recht } | `orders:update`{: .recht } |
 | Verkoop → Producten | `products:read`{: .recht } | `products:create`{: .recht } `products:update`{: .recht } `products:delete`{: .recht } |
 | Verkoop → Productuitgifte | `products:read`{: .recht } | `products:update`{: .recht } uitgeven |
