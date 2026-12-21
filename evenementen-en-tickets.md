@@ -110,6 +110,7 @@ Bovenaan staat wat je bij bijna elk tickettype invult:
 | **Capaciteit** | Hoeveel tickets er maximaal zijn. Leeg = onbeperkt. |
 | **Max. per koper** | Hoeveel tickets één account mag kopen. |
 | **Te koop** | Uit = niet meer te koop, bestaande tickets blijven geldig. |
+| **Btw-tarief** | Alleen als [btw]({{ '/webshop/#btw' | relative_url }}) aan staat: 21%, 9%, 0%, vrijgesteld of **Standaardtarief** (zoals ingesteld bij de webshop). |
 | **Verkoop vanaf / tot en met** | De periode waarin het type in de webshop te koop is. Leeg = vanaf nu, tot het einde. Buiten die periode staat het type niet in de webshop; is er bij een event geen enkel type te koop, dan staat het event er ook niet (ook niet in de WordPress-widget). Zodra de verkoop begint, verschijnt het vanzelf. |
 
 De rest staat in blokken eronder. Een blok is ingeklapt en laat in één regel zien wat er is ingesteld, bijvoorbeeld

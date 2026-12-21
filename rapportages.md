@@ -37,6 +37,11 @@ hij betaald is. De pagina opent op het **laatste event**: het event dat het laat
 ander event, **Alle events**, of een **periode**. Onderaan staan de bestellingen per betaalwijze en per **kanaal**
 (webshop, beheer of kassa); waar de webshopbestellingen vandaan kwamen, zie je bij [Herkomst](#herkomst).
 
+Met [btw]({{ '/webshop/#btw' | relative_url }}) aan staat er ook een tabel **Btw per tarief**: per tarief het bedrag
+zonder btw, de btw en het bedrag met btw, voor tickets, producten en administratiekosten samen. Wat verkocht is voordat
+btw aan stond, staat apart als *Geen btw vastgelegd*. Geef deze tabel (met **Excel**) aan je boekhouder voor de
+btw-aangifte.
+
 ![Verkoop]({{ '/assets/images/report-sales.png' | relative_url }})
 
 ## Herkomst

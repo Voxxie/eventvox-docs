@@ -158,7 +158,7 @@ Ga naar **Verkoop → Webshop**. De instellingen staan in tabbladen:
 
 - **Algemeen**: aan/uit, titel, welkomsttekst, mailbox en registreren;
 - **Betalen**: de betaalmethodes en de koppelingen met online betaalproviders;
-- **Bestellen**: hoe lang bestellingen tickets vasthouden, administratiekosten, gegevens van de koper en leeftijd;
+- **Bestellen**: hoe lang bestellingen tickets vasthouden, administratiekosten, [btw](#btw), gegevens van de koper en leeftijd;
 - **Extra**: vrijwilligers en abonnementen (alleen met die modules);
 - **Huisstijl**: het logo, de accentkleur, het lettertype en de hoeken, met een voorbeeld (zie [Huisstijl](#huisstijl));
 - **Delen**: het adres van de webshop en de code om hem in te sluiten; met de module Vrijwilligers ook die van de aanmeldpagina voor vrijwilligers.
@@ -182,6 +182,7 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 | Bestellen | **Leeftijd** | Wat er gebeurt als de leeftijd van een deelnemer niet past bij een tickettype met een leeftijdsgrens: een **harde eis** (niet te bestellen, ook niet zonder geboortedatum) of **alleen een waarschuwing**. Per tickettype kun je hiervan afwijken. |
 | Bestellen | **Gegevens van de koper** | Wat een koper ingevuld moet hebben om te bestellen: **niets**, een **telefoonnummer** (standaard) of **adres en telefoonnummer**. De koper controleert zijn gegevens altijd bij het bestellen. |
 | Bestellen | **Administratiekosten** | Een vast bedrag per bestelling (maximaal € 25), alleen als er een ticket in zit dat geld kost. Niet bij gratis bestellingen, bestellingen met alleen producten of verkoop aan de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}). 0: geen kosten. |
+| Bestellen | **Btw gebruiken** | Zet aan als je organisatie btw afdraagt. Standaard uit; zie [Btw](#btw). |
 | Bestellen | **Verkoop binnenkort** | Zet aan en kies hoeveel **dagen vooraf**: tickets waarvan de verkoop binnen die dagen begint, staan dan al in de webshop en bij **Aanbod** met *Te koop vanaf …* (datum en tijd). Bestellen kan pas als de verkoop begint. Uit: alleen wat nu te koop is. |
 | Extra | **Aanmelden als vrijwilliger via de webshop** | Bezoekers kunnen zich aanmelden als vrijwilliger, met een eigen tekst. Je keurt ze goed bij [Aanmeldingen]({{ '/vrijwilligers/#aanmeldingen' | relative_url }}). |
 | Extra | **Woord (enkelvoud)** en **Woord (meervoud)** | Een eigen woord voor "vrijwilliger", bijvoorbeeld *donateur*. Bezoekers zien het in de webshop (*Donateur worden*) en in de mail bij goedkeuring. EventVOX zelf blijft "vrijwilliger" zeggen. Leeg: vrijwilliger; laat je het meervoud leeg, dan wordt het het enkelvoud met een s. |
@@ -202,6 +203,42 @@ Met de module Vrijwilligers staan daar ook het adres en de insluitcode van de **
 {: .info }
 De koper ziet de administratiekosten in het winkelmandje ("incl. € … administratiekosten"), bij de bestelling en in de
 bevestigingsmail. Ze tellen mee in het bedrag dat online betaald wordt.
+
+### Btw
+
+Draagt je organisatie btw af, zet dan bij **Verkoop → Webshop**, tabblad **Bestellen**, **Btw gebruiken** aan. Het geldt
+voor de webshop én de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}). Daarna vul je in:
+
+| Instelling | Uitleg |
+|:-----------|:-------|
+| **Btw-nummer** | Het btw-identificatienummer van je organisatie, bijvoorbeeld NL123456789B01. Het staat op de kassabon en in de bevestigingsmail. Spaties en punten mogen, EventVOX haalt ze weg. |
+| **Standaardtarief** | Voor tickettypes en producten zonder eigen tarief: **21% (hoog)**, **9% (laag)**, **0%** of **Vrijgesteld**. |
+| **Administratiekosten** | Het tarief van de [administratiekosten](#de-webshop-instellen), of **Standaardtarief**. |
+
+Met btw aan krijgen [tickettypes]({{ '/evenementen-en-tickets/#tickettypes' | relative_url }}) en [producten](#producten)
+een veld **Btw-tarief**. Staat daar **Standaardtarief** (zo begint het), dan geldt het standaardtarief. Zo kan een ticket 9% hebben en een tas 21%.
+
+Prijzen blijven **inclusief btw**: een ticket van € 10,90 kost de koper € 10,90, en daarvan is € 0,90 btw (9%). EventVOX
+rekent de btw per tarief uit over het totaal van de bestelling.
+
+Elke verkoop **bewaart het tarief van dat moment**. Verander je later een tarief, dan geldt dat alleen voor nieuwe
+verkopen: wat al verkocht is, houdt het tarief van toen. Wat verkocht is voordat je btw aanzette, heeft geen tarief en
+staat in de rapportage als *Geen btw vastgelegd*.
+
+De btw per tarief zie je:
+
+- op de **kassabon** en in de **bevestigingsmail**, onder het totaal, met het btw-nummer;
+- bij de **bestelling** in EventVOX en in de webshop;
+- bij [Rapportages → Verkoop]({{ '/rapportages/#verkoop' | relative_url }}), in de tabel **Btw per tarief**.
+
+Zet je btw weer uit, dan verdwijnt de btw van nieuwe bestellingen en bonnen. Wat al verkocht is met een tarief, blijft in
+de rapportage staan.
+
+{: .let_op }
+Welk tarief bij wat hoort, bepaalt je boekhouder of de Belastingdienst, niet EventVOX. Vraag het na voor je begint,
+bijvoorbeeld of de toegang tot je evenement onder 9% valt, of je organisatie (deels) is vrijgesteld, en welk tarief bij
+de administratiekosten hoort. Een terugbetaling haalt een geannuleerd ticket of product uit de btw; een terugbetaling
+van alleen een bedrag (zonder iets te annuleren) niet.
 
 ### Huisstijl
 
@@ -287,7 +324,8 @@ Producten**.
 ![Producten]({{ '/assets/images/products.png' | relative_url }})
 
 Per product stel je de naam, omschrijving, prijs, **voorraad**, **max. per bestelling** en de verkoopperiode in, en of
-het **te koop in de webshop** is. Vink **Af te halen** aan als de koper het product ergens ophaalt.
+het **te koop in de webshop** is. Vink **Af te halen** aan als de koper het product ergens ophaalt. Met [btw](#btw) aan
+kies je ook het **Btw-tarief** (of **Standaardtarief**).
 
 Hoort een product bij één evenement (bijvoorbeeld muntjes voor de markt), kies dan dat **Evenement**. In de webshop staat
 het dan bij dat evenement: kiest de koper een evenement, dan ziet die de producten van dat evenement en de algemene. Laat

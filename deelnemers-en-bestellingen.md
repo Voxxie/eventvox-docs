@@ -254,7 +254,8 @@ Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
 De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
 kassa inlogt.
 
-Op de kassabon staan je organisatie, de datum, wat er verkocht is, het totaal en hoe er betaald is. Per ticket staat
+Op de kassabon staan je organisatie, de datum, wat er verkocht is, het totaal en hoe er betaald is; met
+[btw]({{ '/webshop/#btw' | relative_url }}) aan ook de btw per tarief en je btw-nummer. Per ticket staat
 er een **QR-code**: dezelfde code als op het PDF-ticket, dus de klant kan met de bon naar binnen.
 
 {: .info }
