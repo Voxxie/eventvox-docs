@@ -1,6 +1,6 @@
 ---
 title: Organisatie
-nav_order: 16
+nav_order: 17
 permalink: /organisatie/
 ---
 
