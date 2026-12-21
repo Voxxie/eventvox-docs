@@ -93,8 +93,11 @@ organisatie. Filter op
 **status** (wacht op betaling, betaald, geannuleerd, verlopen), **betaalmethode**, **inhoud** (met tickets of met
 producten) en **herkomst**: via een bepaalde bron, via een bron, of **direct** (webshopbestellingen zonder bron; zie
 [Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }})). De lijst toont
-per bestelling het aantal tickets en producten, het kanaal en de herkomst; die gaan ook mee in de Excel-download. Het
-filter staat in het adres, dus een gefilterde lijst kun je delen.
+per bestelling het aantal tickets en producten, het kanaal en de herkomst; die gaan ook mee in de Excel-download. Werk je
+met [btw]({{ '/webshop/#btw' | relative_url }}), dan krijgt de Excel per bestelling ook de btw: excl. btw en btw voor 21%
+en 9%, de bedragen tegen 0%, vrijgesteld en zonder tarief (verkocht voordat btw aan stond), en de btw totaal. Dat is de btw
+na wat er is terugbetaald, zoals bij de bestelling zelf. Het filter staat in het adres, dus een gefilterde lijst kun je
+delen.
 
 ![Bestellingen]({{ '/assets/images/orders.png' | relative_url }})
 
