@@ -108,8 +108,26 @@ Open een bestelling voor de details:
 - de **betalingen** (handmatig of online, met de status);
 - de **tickets** en producten, met de PDF van de hele bestelling; af te halen producten geef je hier ook af (zie
   [Productuitgifte]({{ '/webshop/#productuitgifte' | relative_url }}));
-- **Markeer als betaald** (bij een bestelling die wacht, bijvoorbeeld een overboeking die binnen is) en
-  **Annuleren**.
+- **Markeer als betaald** (bij een bestelling die wacht, bijvoorbeeld een overboeking die binnen is),
+  **Annuleren en terugbetalen** (zie hieronder) en **Annuleren** (de hele bestelling, zonder dat er geld teruggaat).
+
+### Annuleren en terugbetalen
+
+Wil een koper een deel van een betaalde bestelling terug, open dan de bestelling en kies **Annuleren en terugbetalen**.
+Vink de tickets aan en kies per product hoeveel er terug moeten. Precies hun prijs gaat terug; de rest van de bestelling
+blijft geldig. De administratiekosten gaan niet mee terug.
+
+![Annuleren en terugbetalen]({{ '/assets/images/order-refund.png' | relative_url }})
+
+- **Betaald via Mollie** (iDEAL, kaart en dergelijke): Mollie betaalt het bedrag terug aan de koper. Weigert Mollie,
+  dan wordt er niets geannuleerd; koppel Mollie dan opnieuw (Webshop → Betalen) en probeer het nog eens.
+- **Anders betaald** (contant, pin, overboeken): betaal het bedrag zelf terug aan de koper. EventVOX legt vast dat het
+  is terugbetaald.
+- Zet **Geld terugbetalen** uit om alleen te annuleren, zonder dat er geld teruggaat.
+
+Van producten gaan eerst de stuks terug die nog niet zijn afgegeven. Is alles geannuleerd, dan is de bestelling
+geannuleerd. Werk je met [btw]({{ '/webshop/#btw' | relative_url }}), dan gaat precies de btw van die tickets en
+producten eraf. Het staat in het logboek bij de bestelling.
 
 {: .info }
 Een bestelling in de webshop die niet betaald wordt, vervalt vanzelf na de tijd die je bij de
