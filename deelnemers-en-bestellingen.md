@@ -86,7 +86,7 @@ Wil de deelnemer er ter plekke een ticket bij, bijvoorbeeld voor een extra dag? 
 ## Bestellingen
 
 {: .rechten }
-**Rechten:** `orders:read`{: .recht } om ze te zien; `orders:update`{: .recht } om ze te wijzigen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+**Rechten:** `orders:read`{: .recht } om ze te zien; `orders:update`{: .recht } om ze te wijzigen; `orders:refund`{: .recht } om terug te betalen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 **Verkoop → Bestellingen** toont alle bestellingen: uit de webshop, van de [kassa](#kassa) en uitgegeven door de
 organisatie. Filter op
@@ -114,6 +114,9 @@ Open een bestelling voor de details:
 ### Annuleren en terugbetalen
 
 Wil een koper een deel van een betaalde bestelling terug, open dan de bestelling en kies **Annuleren en terugbetalen**.
+Daarvoor is het recht **Bestellingen → terugbetalen** (`orders:refund`{: .recht }) nodig: beheerders hebben het, andere
+rollen alleen als je het ze geeft bij [Rollen]({{ '/organisatie/#rollen' | relative_url }}). Met alleen *wijzigen* kun je
+een bestelling wel annuleren, maar gaat er geen geld terug.
 Vink de tickets aan en kies per product hoeveel er terug moeten. Precies hun prijs gaat terug; de rest van de bestelling
 blijft geldig. De administratiekosten gaan niet mee terug.
 
