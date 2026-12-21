@@ -237,8 +237,10 @@ de rapportage staan.
 {: .let_op }
 Welk tarief bij wat hoort, bepaalt je boekhouder of de Belastingdienst, niet EventVOX. Vraag het na voor je begint,
 bijvoorbeeld of de toegang tot je evenement onder 9% valt, of je organisatie (deels) is vrijgesteld, en welk tarief bij
-de administratiekosten hoort. Een terugbetaling haalt een geannuleerd ticket of product uit de btw; een terugbetaling
-van alleen een bedrag (zonder iets te annuleren) niet.
+de administratiekosten hoort. Met [Annuleren en terugbetalen]({{ '/deelnemers-en-bestellingen/#annuleren-en-terugbetalen' | relative_url }})
+gaat precies de btw van de geannuleerde tickets en producten eraf. Is er buiten EventVOX om geld terugbetaald (in het
+Mollie-dashboard, of de koper heeft de betaling teruggeboekt), dan weet EventVOX niet waarvoor: dan gaat dat bedrag
+naar verhouding van de tarieven van de btw af. Bij de bestelling en in de rapportage staat dat erbij.
 
 ### Huisstijl
 
