@@ -36,6 +36,17 @@ tickets heeft.
   Bijvoorbeeld *Afwezig* sinds 22:00, of *Aanwezig* tot 12:00: wie er al sinds de ochtend is. *Aanwezigheid wijzigen*
   voor de hele lijst gebruikt dezelfde filters.
 
+De lijst **ververst vanzelf** elke 20 seconden zolang er een event gekozen is, zodat je ziet wie er net binnenkwam;
+naast de schakelaar staat *Bijgewerkt om …*. Zet **Automatisch verversen** uit als je dat niet wilt; je browser onthoudt
+de keuze. Terwijl je typt of een menu open hebt, wacht het verversen even.
+
+### Aanwezigheid van één deelnemer wijzigen
+
+Kies een event en tik op de aanwezigheid in de regel (*Aanwezig*, *Afwezig* of *Onbekend*). Kies de nieuwe stand: die
+wordt meteen bewaard. Vergist? Tik in de melding die verschijnt op **Ongedaan maken**. Op de
+[deelnemerspagina](#de-deelnemerspagina) kan hetzelfde per ticket. Dit kan alleen met het recht om tickets te wijzigen;
+anders zie je de aanwezigheid alleen.
+
 ### Aanwezigheid in één keer wijzigen
 
 Kies eerst een event. Vink deelnemers aan, of kies *alle in deze lijst*, en zet ze op **Aanwezig**, **Afwezig** of

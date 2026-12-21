@@ -184,6 +184,7 @@ bolletje en springt de pagina ernaartoe. De koppelingen met betaalproviders word
 | Bestellen | **Administratiekosten** | Een vast bedrag per bestelling (maximaal € 25), alleen als er een ticket in zit dat geld kost. Niet bij gratis bestellingen, bestellingen met alleen producten of verkoop aan de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}). 0: geen kosten. |
 | Bestellen | **Verkoop binnenkort** | Zet aan en kies hoeveel **dagen vooraf**: tickets waarvan de verkoop binnen die dagen begint, staan dan al in de webshop en bij **Aanbod** met *Te koop vanaf …* (datum en tijd). Bestellen kan pas als de verkoop begint. Uit: alleen wat nu te koop is. |
 | Extra | **Aanmelden als vrijwilliger via de webshop** | Bezoekers kunnen zich aanmelden als vrijwilliger, met een eigen tekst. Je keurt ze goed bij [Aanmeldingen]({{ '/vrijwilligers/#aanmeldingen' | relative_url }}). |
+| Extra | **Woord (enkelvoud)** en **Woord (meervoud)** | Een eigen woord voor "vrijwilliger", bijvoorbeeld *donateur*. Bezoekers zien het in de webshop (*Donateur worden*) en in de mail bij goedkeuring. EventVOX zelf blijft "vrijwilliger" zeggen. Leeg: vrijwilliger; laat je het meervoud leeg, dan wordt het het enkelvoud met een s. |
 | Extra | **Abonnementen in de webshop** | Alleen met de module Abonnementen; staat standaard aan. Uit: kopers zien geen pagina **Abonnementen** en geen lidmaatschappen, en abonnementen zijn niet te koop in de webshop. Aan de kassa en in het beheer blijven ze werken. Zonder de module Abonnementen staat het altijd uit. |
 | Extra | **Naam (enkelvoud / meervoud)** | Hoe abonnementen in de webshop heten, bijvoorbeeld "Donateurschap" / "Donateurschappen". |
 
@@ -324,6 +325,18 @@ afgegeven, met **Terugdraaien** als het per ongeluk was.
 {: .info }
 Een bestelling met *betalen bij afhalen* zet je eerst op betaald (**Markeer als betaald**); daarna kun je de producten
 afgeven.
+
+**Bij het koppelen van een tag:** heeft de deelnemer nog producten op te halen (uit een betaalde bestelling), dan zie je
+na het koppelen het blok **Nog ophalen** met wat er nog openstaat. Dat werkt bij
+[Tags uitgeven]({{ '/toegang-en-scannen/#tags-uitgeven' | relative_url }}) en bij
+[Tags koppelen op een terminal]({{ '/toegang-en-scannen/#tags-koppelen-op-een-terminal' | relative_url }}). Geef ze
+meteen mee met **Afgeven**:
+- bij **Scannen** kies je, net als hierboven, per product hoeveel je nu afgeeft (alleen met het recht om producten te
+  wijzigen);
+- op een **terminal** geef je alles in één keer af. Na de eerste tik vraagt de terminal **Ja, 3 producten afgeven** of
+  **Annuleren**; tik je niet binnen 5 seconden, dan gebeurt er niets. In het logboek staat de naam van de terminal.
+
+Bij een gewone scan bij een ingang of checkpoint verschijnt *Nog ophalen* niet: dat houdt de rij niet op.
 
 ## Abonnementen
 

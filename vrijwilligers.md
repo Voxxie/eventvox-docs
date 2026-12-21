@@ -126,9 +126,13 @@ daar aanmelden, met een telefoonnummer en een bericht. Je vindt de aanmeldingen 
 Wie aanmeldingen mag beoordelen, krijgt bij een nieuwe aanmelding een pushmelding (als meldingen aanstaan); een tik
 op de melding opent de aanmeldingen. Uitzetten kan bij **Mijn profiel → Meldingen**.
 
+Gebruik je liever een ander woord dan "vrijwilliger" (bijvoorbeeld *donateur*)? Stel het in bij
+**Verkoop → Webshop**, tab **Extra**. De webshop en de mail bij goedkeuring gebruiken dan dat woord.
+
 Keur je een aanmelding goed, dan krijgt de nieuwe vrijwilliger meteen een welkomstbericht (mail en push) met een link
 om de beschikbaarheid door te geven. De tekst, en eventuele bijlagen zoals huisregels, pas je aan bij
-**Communicatie → Notificaties → Aanmelding als vrijwilliger goedgekeurd**; daar kun je hem ook uitzetten.
+**Communicatie → Notificaties → Aanmelding als vrijwilliger goedgekeurd**; daar kun je hem ook uitzetten. Met de placeholder
+`{vrijwilliger}` komt daar het eigen woord in te staan.
 
 {: .info }
 Aanmeldingen uit EventVOX 1 zijn overgenomen, met het bericht en de datum. Wie in EventVOX 1 nog op beoordeling
