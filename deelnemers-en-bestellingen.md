@@ -43,8 +43,9 @@ de keuze. Terwijl je typt of een menu open hebt, wacht het verversen even.
 ### Aanwezigheid van één deelnemer wijzigen
 
 Kies een event en tik op de aanwezigheid in de regel (*Aanwezig*, *Afwezig* of *Onbekend*). Kies de nieuwe stand: die
-wordt meteen bewaard. Vergist? Tik in de melding die verschijnt op **Ongedaan maken**. Op de
-[deelnemerspagina](#de-deelnemerspagina) kan hetzelfde per ticket. Dit kan alleen met het recht om tickets te wijzigen;
+wordt meteen bewaard. Vergist? Tik in de melding die verschijnt op **Ongedaan maken**. Is de deelnemer intussen
+gescand of door iemand anders gewijzigd, dan zet EventVOX niets terug: de nieuwe stand blijft staan en je krijgt een
+melding *Niet teruggezet*. Op de [deelnemerspagina](#de-deelnemerspagina) kan hetzelfde per ticket. Dit kan alleen met het recht om tickets te wijzigen;
 anders zie je de aanwezigheid alleen.
 
 ### Aanwezigheid in één keer wijzigen
