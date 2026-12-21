@@ -1,6 +1,6 @@
 ---
 title: Toegang en scannen
-nav_order: 5
+nav_order: 6
 permalink: /toegang-en-scannen/
 ---
 

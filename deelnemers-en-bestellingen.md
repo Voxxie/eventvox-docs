@@ -1,6 +1,6 @@
 ---
 title: Deelnemers en bestellingen
-nav_order: 4
+nav_order: 5
 permalink: /deelnemers-en-bestellingen/
 ---
 
@@ -48,6 +48,7 @@ wordt meteen bewaard. Vergist? Tik in de melding die verschijnt op **Ongedaan ma
 anders zie je de aanwezigheid alleen.
 
 ### Aanwezigheid in één keer wijzigen
+{: #aanwezigheid-in-een-keer-wijzigen }
 
 Kies eerst een event. Vink deelnemers aan, of kies *alle in deze lijst*, en zet ze op **Aanwezig**, **Afwezig** of
 **Onbekend**. De selectie blijft staan als je bladert of zoekt, dus je kunt mensen een voor een opzoeken.
