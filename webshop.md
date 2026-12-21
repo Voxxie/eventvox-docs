@@ -214,6 +214,8 @@ voor de webshop én de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relativ
 | **Btw-nummer** | Het btw-identificatienummer van je organisatie, bijvoorbeeld NL123456789B01. Het staat op de kassabon en in de bevestigingsmail. Spaties en punten mogen, EventVOX haalt ze weg. |
 | **Standaardtarief** | Voor tickettypes en producten zonder eigen tarief: **21% (hoog)**, **9% (laag)**, **0%** of **Vrijgesteld**. |
 | **Administratiekosten** | Het tarief van de [administratiekosten](#de-webshop-instellen), of **Standaardtarief**. |
+| **Adres op de factuur** | Het adres van je organisatie op de [factuur]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}), hoogstens 5 regels. Leeg: geen adres. |
+| **KvK-nummer** | Het KvK-nummer op de factuur (8 cijfers). Leeg: geen KvK-nummer. |
 
 Met btw aan krijgen [tickettypes]({{ '/evenementen-en-tickets/#tickettypes' | relative_url }}) en [producten](#producten)
 een veld **Btw-tarief**. Staat daar **Standaardtarief** (zo begint het), dan geldt het standaardtarief. Zo kan een ticket 9% hebben en een tas 21%.
@@ -230,6 +232,9 @@ De btw per tarief zie je:
 - op de **kassabon** en in de **bevestigingsmail**, onder het totaal, met het btw-nummer;
 - bij de **bestelling** in EventVOX en in de webshop;
 - bij [Rapportages → Verkoop]({{ '/rapportages/#verkoop' | relative_url }}), in de tabel **Btw per tarief**.
+
+Bij een betaalde bestelling kun je een [factuur]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}) als PDF
+downloaden, en de koper kan dat ook in de webshop.
 
 Zet je btw weer uit, dan verdwijnt de btw van nieuwe bestellingen en bonnen. Wat al verkocht is met een tarief, blijft in
 de rapportage staan.

@@ -111,6 +111,7 @@ Open een bestelling voor de details:
 - de **betalingen** (handmatig of online, met de status);
 - de **tickets** en producten, met de PDF van de hele bestelling; af te halen producten geef je hier ook af (zie
   [Productuitgifte]({{ '/webshop/#productuitgifte' | relative_url }}));
+- met [btw]({{ '/webshop/#btw' | relative_url }}): **Factuur (PDF)** bij een betaalde bestelling (zie [Factuur](#factuur));
 - **Markeer als betaald** (bij een bestelling die wacht, bijvoorbeeld een overboeking die binnen is),
   **Annuleren en terugbetalen** (zie hieronder) en **Annuleren** (de hele bestelling, zonder dat er geld teruggaat).
 
@@ -134,6 +135,37 @@ blijft geldig. De administratiekosten gaan niet mee terug.
 Van producten gaan eerst de stuks terug die nog niet zijn afgegeven. Is alles geannuleerd, dan is de bestelling
 geannuleerd. Werk je met [btw]({{ '/webshop/#btw' | relative_url }}), dan gaat precies de btw van die tickets en
 producten eraf. Het staat in het logboek bij de bestelling.
+
+### Factuur
+
+Werk je met [btw]({{ '/webshop/#btw' | relative_url }}), dan kun je bij een betaalde bestelling een factuur als PDF
+downloaden: open de bestelling en kies **Factuur (PDF)**. Daarvoor is het recht om bestellingen te zien
+(`orders:read`{: .recht }) genoeg. De koper kan de factuur van zijn eigen bestelling ook zelf downloaden in de webshop,
+bij **Mijn bestellingen**.
+
+De eerste keer dat iemand de factuur opvraagt, krijgt hij een **factuurnummer**. Dat nummer loopt per jaar door voor je
+organisatie: 2026-0001, 2026-0002, enzovoort. Daarna is het steeds dezelfde factuur, met hetzelfde nummer.
+
+Op de factuur staan:
+
+- je organisatie, met het adres, het KvK-nummer en het btw-nummer (stel die in bij [Btw]({{ '/webshop/#btw' | relative_url }}));
+- de koper, met zijn adres als dat bij de bestelling bekend is;
+- het factuurnummer, de datum, wanneer er betaald is en het nummer van de bestelling;
+- de tickets, producten en administratiekosten, elk met het btw-tarief;
+- het totaal excl. btw, de btw per tarief en het betaalde totaal.
+
+![Een factuur]({{ '/assets/images/factuur.png' | relative_url }})
+
+Een factuur verandert niet meer. Wordt er daarna iets [geannuleerd of terugbetaald](#annuleren-en-terugbetalen), dan zie
+je bij de bestelling onder **Facturen** de knop **Creditfactuur maken**, met het bedrag. De creditfactuur krijgt een eigen
+nummer uit dezelfde reeks, verwijst naar de factuur en trekt per btw-tarief af wat niet meer verkocht is. Alle facturen en
+creditfacturen van de bestelling staan in die lijst, met een knop om de PDF te openen.
+
+![Facturen bij een bestelling]({{ '/assets/images/factuur-bestelling.png' | relative_url }})
+
+{: .info }
+Wordt een hele bestelling geannuleerd zonder dat er geld teruggaat, dan telt die ook als niet meer verkocht. Ook dan
+kun je een creditfactuur maken.
 
 {: .info }
 Een bestelling in de webshop die niet betaald wordt, vervalt vanzelf na de tijd die je bij de
