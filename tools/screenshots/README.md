@@ -63,6 +63,13 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
   dan met `php src/migrate.php` in plaats van `env.sh reset-db`.
 
 
+## Fysieke tickets
+
+`fysieke-tickets`, `-intrekken` en `-scannen` komen uit `capture.js` (de reeksen van het Zomerfeest uit `seed.js`;
+`-scannen` trekt nummer 112 in, een volgende keer staat er *was al ingetrokken*). `fysieke-tickets-pdf` en
+`fysieke-tickets-bon` zijn de PDF en de bon van de backend met de gegevens van deze demo, als afbeelding;
+`fysieke-tickets-bonprinter` is het venster met een nagebootste printer (de demo heeft geen bonprinter).
+
 ## WordPress-plugin
 
 De afbeeldingen `wordpress-*.png` komen niet uit `capture.js`. Ze zijn gemaakt met een WordPress-testsite (WP-CLI,

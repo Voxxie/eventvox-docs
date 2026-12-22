@@ -582,6 +582,19 @@ async function eventsAndTickets(t) {
         summer: await type(state.events.summer, { name: 'Weekendpolsbandje', price_cents: 1500, capacity: 1500, max_per_user: 6 }),
     };
 
+    // Fysieke tickets of the Zomerfeest: a reeks for the presale at the bakery (four numbers lost: ingetrokken) and
+    // vrijkaarten for the sponsors. capture.js scans one valid and one ingetrokken code (batchCodes).
+    const batches = `/ticket-types/${state.types.summer}/batches`;
+    const batch = async (body) => uuidOf(await api('POST', batches, { token: t, body }));
+    state.batches = {
+        bakery: await batch({ quantity: 200, name: 'Voorverkoop Bakkerij Van Vliet' }),
+        free: await batch({ quantity: 40, name: 'Sponsors en gasten', free: true }),
+    };
+    await api('POST', `${batches}/${state.batches.bakery}/revoke`, { token: t, body: { from: 37, to: 40, revoked: true } });
+    const bakery = await api('GET', `${batches}/${state.batches.bakery}`, { token: t });
+    const codeOf = (n) => bakery.tickets.find((k) => k.number === n).code;
+    state.batchCodes = { valid: codeOf(112), revoked: codeOf(38) };
+
     // Products next to the tickets: picked up at the start
     const product = async (body, image) => {
         const r = await api('POST', '/products', { token: t, body });
@@ -594,7 +607,7 @@ async function eventsAndTickets(t) {
         shirt: await product({ name: 'Wandel-T-shirt', description: 'Oranje shirt met het logo van de vierdaagse.', price_cents: 1250, stock: 80, max_per_order: 4, in_shop: true, needs_pickup: true, sort_order: 2, event_uuid: state.events.walk }, 'product-shirt.jpg'),
         parking: await product({ name: 'Parkeerkaart Kerstmarkt', description: 'Parkeren op het terrein van De Vliet.', price_cents: 500, stock: 120, max_per_order: 1, in_shop: true, needs_pickup: false, sort_order: 3, event_uuid: state.events.xmas }),
     };
-    log('events, tickettypes, checkpoints en producten');
+    log('events, tickettypes, fysieke tickets, checkpoints en producten');
 }
 
 async function shopAndOrders(t) {
