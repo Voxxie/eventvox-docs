@@ -213,6 +213,47 @@ de eventpagina op **Uitgeven**.
 {: .info }
 Bij uitgeven gelden de verkoopperiode, de rollen, de leeftijd en het maximum per gebruiker niet. De capaciteit wel.
 
+## Fysieke tickets
+
+{: .rechten }
+**Rechten:** `tickets:read`{: .recht } om ze te zien en te printen; `orders:create`{: .recht } om ze te maken; `tickets:update`{: .recht } om ze in te trekken. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Verkoop je ook papieren kaartjes, bijvoorbeeld via een voorverkoopadres zoals de sigarenzaak, of aan de deur? Dan maak je
+vooraf een **reeks tickets zonder naam** en print je die. Klik op de eventpagina bij het tickettype op het
+printer-icoon (**Fysieke tickets**).
+
+![Fysieke tickets]({{ '/assets/images/fysieke-tickets.png' | relative_url }})
+
+1. Vul het **aantal** in (hoogstens 2000 per keer) en eventueel een **naam** voor de reeks, bijvoorbeeld
+   *Voorverkoop sigarenzaak*. Je ziet hoeveel plekken er nog vrij zijn.
+2. Klik **Maken**. De tickets krijgen elk een eigen QR-code en een **nummer** in de reeks (1 tot het aantal).
+3. Klik **PDF** om ze te printen: standaard **8 per A4**, met snijlijnen. Via het pijltje kies je **één per pagina**.
+   Op elk ticket staan het event, het tickettype, de prijs, de QR-code en de code eronder. Het nummer staat er niet op.
+4. Met **Excel** download je de lijst met nummers en codes, bijvoorbeeld voor een drukker die zelf de kaartjes maakt, of
+   voor je eigen administratie. Daarin staat ook of een ticket ingetrokken of al gescand is. Zo vind je bij de code op
+   een ticket het nummer.
+
+![8 tickets per A4]({{ '/assets/images/fysieke-tickets-pdf.png' | relative_url }})
+
+Fysieke tickets zijn **meteen geldig** en scannen bij de ingang als elk ander ticket, ook offline. Ze tellen mee voor het
+maximum van het tickettype, zodat je niet meer verkoopt dan er plek is. Ze staan op naam van *Losse verkoop*.
+
+**Intrekken.** Raakt er een stapel kwijt, of blijft er iets over dat niet verkocht is? Klik **Intrekken** en vul de
+nummers in (uit de Excel), bijvoorbeeld *37* tot en met *40*. Die tickets worden bij de ingang geweigerd, en hun plek komt weer vrij.
+Vergist? Kies **Terugzetten**: dat kan zolang er nog plek is.
+
+![Intrekken]({{ '/assets/images/fysieke-tickets-intrekken.png' | relative_url }})
+
+{: .info }
+Het geld voor fysieke tickets komt buiten EventVOX binnen. Daarom staan ze niet in de
+[verkooprapportages]({{ '/rapportages/#verkoop' | relative_url }}) en hebben ze geen btw: boek de opbrengst zelf, of sla
+het totaal aan de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}) aan. Bij **Bestellingen** staat per reeks
+één bestelling met de bron *Fysieke tickets*.
+
+{: .info }
+Een tickettype dat over een persoon gaat (met een leeftijdsgrens, een lidmaatschap, een rol of een vereist ticket), een
+groepsticket of een abonnement kan niet als fysiek ticket: die hebben een naam nodig.
+
 ## Tickets bekijken
 
 {: .rechten }
