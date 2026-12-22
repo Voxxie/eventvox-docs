@@ -234,7 +234,10 @@ De btw per tarief zie je:
 - bij [Rapportages → Verkoop]({{ '/rapportages/#verkoop' | relative_url }}), in de tabel **Btw per tarief**.
 
 Bij een betaalde bestelling kun je een [factuur]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}) als PDF
-downloaden, en de koper kan dat ook in de webshop.
+downloaden, en de koper kan dat ook in de webshop, desgewenst op naam van een bedrijf. Wordt er daarna iets geannuleerd of
+terugbetaald, dan komt er vanzelf een creditfactuur. Alle facturen staan onder
+[Verkoop → Facturen]({{ '/deelnemers-en-bestellingen/#overzicht-van-alle-facturen' | relative_url }}), met een Excel voor
+je boekhouding.
 
 Zet je btw weer uit, dan verdwijnt de btw van nieuwe bestellingen en bonnen. Wat al verkocht is met een tarief, blijft in
 de rapportage staan.

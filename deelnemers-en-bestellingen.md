@@ -143,29 +143,51 @@ downloaden: open de bestelling en kies **Factuur (PDF)**. Daarvoor is het recht 
 (`orders:read`{: .recht }) genoeg. De koper kan de factuur van zijn eigen bestelling ook zelf downloaden in de webshop,
 bij **Mijn bestellingen**.
 
-De eerste keer dat iemand de factuur opvraagt, krijgt hij een **factuurnummer**. Dat nummer loopt per jaar door voor je
-organisatie: 2026-0001, 2026-0002, enzovoort. Daarna is het steeds dezelfde factuur, met hetzelfde nummer.
+De eerste keer dat iemand de factuur opvraagt, vraagt EventVOX op wiens naam hij moet: op naam van de koper, of **op naam
+van een bedrijf**. Kies je een bedrijf, vul dan de bedrijfsnaam in en eventueel het btw-nummer van het bedrijf. Op de
+factuur staat dan het bedrijf bovenaan, de koper als "t.a.v." en het btw-nummer van het bedrijf. Dat kan de koper in de
+webshop ook zelf kiezen.
+
+![Factuur op naam van een bedrijf]({{ '/assets/images/factuur-bedrijf.png' | relative_url }})
+
+Daarna krijgt de factuur een **factuurnummer**. Dat nummer loopt per jaar door voor je organisatie: 2026-0001,
+2026-0002, enzovoort. Vanaf dan is het steeds dezelfde factuur, met hetzelfde nummer en dezelfde koper.
 
 Op de factuur staan:
 
 - je organisatie, met het adres, het KvK-nummer en het btw-nummer (stel die in bij [Btw]({{ '/webshop/#btw' | relative_url }}));
-- de koper, met zijn adres als dat bij de bestelling bekend is;
+- de koper, met zijn adres als dat bij de bestelling bekend is (of het bedrijf, t.a.v. de koper);
 - het factuurnummer, de datum, wanneer er betaald is en het nummer van de bestelling;
 - de tickets, producten en administratiekosten, elk met het btw-tarief;
 - het totaal excl. btw, de btw per tarief en het betaalde totaal.
 
 ![Een factuur]({{ '/assets/images/factuur.png' | relative_url }})
 
-Een factuur verandert niet meer. Wordt er daarna iets [geannuleerd of terugbetaald](#annuleren-en-terugbetalen), dan zie
-je bij de bestelling onder **Facturen** de knop **Creditfactuur maken**, met het bedrag. De creditfactuur krijgt een eigen
-nummer uit dezelfde reeks, verwijst naar de factuur en trekt per btw-tarief af wat niet meer verkocht is. Alle facturen en
-creditfacturen van de bestelling staan in die lijst, met een knop om de PDF te openen.
+Een factuur verandert niet meer. Wordt er daarna iets [geannuleerd of terugbetaald](#annuleren-en-terugbetalen), dan
+maakt EventVOX **vanzelf een creditfactuur**. Dat gebeurt bij Annuleren en terugbetalen, bij het annuleren van de hele
+bestelling of van één ticket, en ook als er via Mollie wordt terugbetaald (of een betaling wordt teruggeboekt). De
+creditfactuur krijgt een eigen nummer uit dezelfde reeks, verwijst naar de factuur, staat op naam van dezelfde koper en
+trekt per btw-tarief af wat niet meer verkocht is. Alle facturen en creditfacturen van de bestelling staan bij de
+bestelling onder **Facturen**, met een knop om de PDF te openen.
 
 ![Facturen bij een bestelling]({{ '/assets/images/factuur-bestelling.png' | relative_url }})
 
 {: .info }
-Wordt een hele bestelling geannuleerd zonder dat er geld teruggaat, dan telt die ook als niet meer verkocht. Ook dan
-kun je een creditfactuur maken.
+Wordt een hele bestelling geannuleerd zonder dat er geld teruggaat, dan telt die ook als niet meer verkocht: ook dan komt
+er een creditfactuur. Zie je bij een bestelling toch de knop **Creditfactuur maken**, dan is er iets veranderd waarvoor nog
+geen creditfactuur is gemaakt (bijvoorbeeld van vóór deze functie); met die knop maak je hem alsnog.
+
+### Overzicht van alle facturen
+
+Onder **Verkoop → Facturen** staan alle facturen en creditfacturen van je organisatie, de nieuwste bovenaan. Kies een
+**periode** (deze of vorige maand, dit of vorig kwartaal, dit of vorig jaar, of zelf kiezen) en eventueel alleen facturen
+of alleen creditfacturen. Je kunt zoeken op nummer, koper of bedrijf. Klik op een nummer om de PDF te openen.
+
+Met **Exporteren → Excel** download je de lijst voor je boekhouding. Per factuur staan daarin het nummer, de soort, de
+datum, de koper, het bedrijf met het btw-nummer, bij een creditfactuur het nummer van de factuur, en per btw-tarief het
+bedrag zonder btw en de btw. Daarvoor is het recht om bestellingen te zien (`orders:read`{: .recht }) genoeg.
+
+![Overzicht van alle facturen]({{ '/assets/images/facturen.png' | relative_url }})
 
 {: .info }
 Een bestelling in de webshop die niet betaald wordt, vervalt vanzelf na de tijd die je bij de
