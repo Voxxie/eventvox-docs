@@ -61,6 +61,28 @@ const SHOTS = [
     { name: 'event-new', url: 'event' },
     { name: 'event', url: () => `event?uuid=${D.events.walk}` },
     { name: 'tickets', url: () => `tickets?event_uuid=${D.events.walk}` },
+    // Fysieke tickets of the Zomerfeest (seed.js: a presale reeks with 37-40 ingetrokken, and vrijkaarten)
+    { name: 'fysieke-tickets', url: () => `ticket-batches?ticket_type_uuid=${D.types.summer}`, viewport: { width: 1280, height: 900 } },
+    { name: 'fysieke-tickets-intrekken', url: () => `ticket-batches?ticket_type_uuid=${D.types.summer}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, `[data-batch-row="${D.batches.bakery}"] [data-revoke]`);
+        await p.waitForSelector('.modal.show #r-from', { visible: true });
+        await p.type('#r-from', '151');
+        await p.type('#r-to', '200');
+        await wait(400);
+    } },
+    // Scans one valid ticket (ingetrokken; again on a later run: "was al ingetrokken"), one ingetrokken and an unknown code
+    { name: 'fysieke-tickets-scannen', url: () => `ticket-batches?ticket_type_uuid=${D.types.summer}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-scan-revoke]');
+        await p.waitForSelector('.modal.show #sr-code', { visible: true });
+        for (const [i, code] of [D.batchCodes.revoked, 'K7QXM 2HDPA', D.batchCodes.valid].entries()) {
+            await p.type('#sr-code', code);
+            await p.keyboard.press('Enter');
+            await p.waitForFunction((n) => document.querySelectorAll('.modal.show [data-result]').length === n, {}, i + 1);
+        }
+        // Not the camera's permission question nor focus rings in the picture
+        await p.evaluate(() => document.activeElement?.blur());
+        await wait(400);
+    } },
     // Delen on the event page: link, QR code and embed code
     { name: 'event-share', url: () => `event?uuid=${D.events.xmas}`, viewport: { width: 1280, height: 1300 }, element: '.modal.show .modal-content', before: async (p) => {
         await click(p, '[data-share]'); await p.waitForSelector('.modal.show [data-qr] svg');
