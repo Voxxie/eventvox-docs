@@ -179,13 +179,19 @@ geen creditfactuur is gemaakt (bijvoorbeeld van vóór deze functie); met die kn
 
 ### Overzicht van alle facturen
 
-Onder **Verkoop → Facturen** staan alle facturen en creditfacturen van je organisatie, de nieuwste bovenaan. Kies een
-**periode** (deze of vorige maand, dit of vorig kwartaal, dit of vorig jaar, of zelf kiezen) en eventueel alleen facturen
-of alleen creditfacturen. Je kunt zoeken op nummer, koper of bedrijf. Klik op een nummer om de PDF te openen.
+Onder **Verkoop → Facturen** staan alle facturen en creditfacturen van je organisatie, de nieuwste bovenaan: die van
+bestellingen én de [facturen aan sponsoren]({{ '/sponsoring-en-schermen/#facturen-aan-een-sponsor' | relative_url }}).
+Kies een **periode** (deze of vorige maand, dit of vorig kwartaal, dit of vorig jaar, of zelf kiezen) en eventueel alleen
+facturen of alleen creditfacturen. Met **Bron** kies je alleen bestellingen of alleen sponsoren, met **Betaling** de
+sponsorfacturen die nog niet betaald zijn, te laat zijn of betaald zijn. Je kunt zoeken op nummer, koper of bedrijf.
+Klik op een nummer om de PDF te openen.
 
 Met **Exporteren → Excel** download je de lijst voor je boekhouding. Per factuur staan daarin het nummer, de soort, de
 datum, de koper, het bedrijf met het btw-nummer, bij een creditfactuur het nummer van de factuur, en per btw-tarief het
-bedrag zonder btw en de btw. Daarvoor is het recht om bestellingen te zien (`orders:read`{: .recht }) genoeg.
+bedrag zonder btw en de btw; bij een sponsorfactuur ook de vervaldatum en de status. Daarvoor is het recht om
+bestellingen te zien (`orders:read`{: .recht }) genoeg.
+
+![Sponsorfacturen die te laat zijn]({{ '/assets/images/facturen-sponsoren.png' | relative_url }})
 
 ![Overzicht van alle facturen]({{ '/assets/images/facturen.png' | relative_url }})
 

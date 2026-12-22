@@ -214,8 +214,6 @@ voor de webshop én de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relativ
 | **Btw-nummer** | Het btw-identificatienummer van je organisatie, bijvoorbeeld NL123456789B01. Het staat op de kassabon en in de bevestigingsmail. Spaties en punten mogen, EventVOX haalt ze weg. |
 | **Standaardtarief** | Voor tickettypes en producten zonder eigen tarief: **21% (hoog)**, **9% (laag)**, **0%** of **Vrijgesteld**. |
 | **Administratiekosten** | Het tarief van de [administratiekosten](#de-webshop-instellen), of **Standaardtarief**. |
-| **Adres op de factuur** | Het adres van je organisatie op de [factuur]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}), hoogstens 5 regels. Leeg: geen adres. |
-| **KvK-nummer** | Het KvK-nummer op de factuur (8 cijfers). Leeg: geen KvK-nummer. |
 
 Met btw aan krijgen [tickettypes]({{ '/evenementen-en-tickets/#tickettypes' | relative_url }}) en [producten](#producten)
 een veld **Btw-tarief**. Staat daar **Standaardtarief** (zo begint het), dan geldt het standaardtarief. Zo kan een ticket 9% hebben en een tas 21%.
@@ -249,6 +247,23 @@ de administratiekosten hoort. Met [Annuleren en terugbetalen]({{ '/deelnemers-en
 gaat precies de btw van de geannuleerde tickets en producten eraf. Is er buiten EventVOX om geld terugbetaald (in het
 Mollie-dashboard, of de koper heeft de betaling teruggeboekt), dan weet EventVOX niet waarvoor: dan gaat dat bedrag
 naar verhouding van de tarieven van de btw af. Bij de bestelling en in de rapportage staat dat erbij.
+
+
+### Factuurgegevens
+
+Onder **Factuurgegevens** (tabblad **Bestellen**) staat wat op je facturen komt: op de
+[facturen van bestellingen]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}) en op de
+[facturen aan sponsoren]({{ '/sponsoring-en-schermen/#facturen-aan-een-sponsor' | relative_url }}). Dit blok staat er ook als
+btw uit staat.
+
+| Instelling | Uitleg |
+|:-----------|:-------|
+| **Adres op de factuur** | Het adres van je organisatie, hoogstens 5 regels. Leeg: geen adres. |
+| **KvK-nummer** | Het KvK-nummer (8 cijfers). Leeg: geen KvK-nummer. |
+| **IBAN** | Het rekeningnummer waarop een sponsor betaalt. Het staat op de sponsorfactuur en in de mail, met de naam van je organisatie. EventVOX controleert of het nummer klopt. |
+| **Betaaltermijn** | Hoeveel dagen een sponsor heeft om te betalen (standaard 30). Bij het maken van een factuur kun je een andere vervaldatum kiezen. |
+
+![Factuurgegevens]({{ '/assets/images/factuurgegevens.png' | relative_url }})
 
 ### Huisstijl
 
