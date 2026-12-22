@@ -235,6 +235,19 @@ printer-icoon (**Fysieke tickets**).
 
 ![8 tickets per A4]({{ '/assets/images/fysieke-tickets-pdf.png' | relative_url }})
 
+**Op de bonprinter.** Heb je een bonprinter bij een scanterminal, bijvoorbeeld aan de deur? Kies dan via het pijltje
+naast **PDF** voor **Op de bonprinter…**. Kies de printer, de nummers (hoogstens 200 per keer) en de breedte van het papier
+(80 of 58 mm), en klik **Printen**. Elk ticket komt op een eigen strook: de printer snijdt tussen de tickets. Ingetrokken
+tickets worden overgeslagen. Ook hier staat het nummer niet op het ticket.
+
+![Op de bonprinter]({{ '/assets/images/fysieke-tickets-bonprinter.png' | relative_url }})
+
+![Tickets van de bonprinter]({{ '/assets/images/fysieke-tickets-bon.png' | relative_url }}){: style="max-width: 260px" }
+
+{: .info }
+De bonprinter hangt aan een [Raspberry Pi met EventVOX-Pi]({{ '/toegang-en-scannen/#raspberry-pi-met-eventvox-pi' | relative_url }}).
+Staat er geen bonprinter aan, dan zie je een melding. Een bonprinter zet je aan bij **Terminals → Bonprinters**.
+
 Fysieke tickets zijn **meteen geldig** en scannen bij de ingang als elk ander ticket, ook offline. Ze tellen mee voor het
 maximum van het tickettype, zodat je niet meer verkoopt dan er plek is. Ze staan op naam van *Losse verkoop*.
 
