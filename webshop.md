@@ -329,7 +329,25 @@ wordt geweigerd.
 
 Zolang je met de testomgeving gekoppeld bent, zien alleen beheerders Rabo Smart Pay in de webshop. Er is geen schakelaar
 voor de testmodus: klaar met testen? Kies via **Beheren** de knop **Opnieuw koppelen**, zet *Testomgeving* uit en plak de
-echte sleutels. Terugbetalen doe je in het Rabo Smart Pay-dashboard; EventVOX ziet het daarna bij de bestelling.
+echte sleutels. Terugbetalen kan vanuit EventVOX met [Annuleren en terugbetalen]({{ '/deelnemers-en-bestellingen/#annuleren-en-terugbetalen' | relative_url }}):
+Rabo Smart Pay stort het bedrag terug. Betaal je terug in het Rabo Smart Pay-dashboard, dan ziet EventVOX dat daarna
+bij de bestelling.
+
+**Werkt de koppeling?** Kies bij Mollie of Rabo Smart Pay **Beheren**. Bij **Laatste melding (webhook)** zie je wanneer
+de provider het laatst een betaling aan EventVOX meldde. Staat daar *Nog geen*, dan is er nog niet betaald sinds de
+koppeling, of staat bij Rabo het webhook-adres nog niet in het dashboard. Kwam de melding van Rabo op het oude adres
+(zonder de code van je organisatie), dan zie je een waarschuwing: zet dan het adres uit het venster in het dashboard.
+
+Klik op **Test de koppeling** om het meteen na te gaan. EventVOX vraagt de provider dan of de koppeling werkt, en laat
+per punt zien wat goed is (groen), wat aandacht vraagt (oranje) en wat niet werkt (rood):
+
+| Punt | Wat het zegt |
+|---|---|
+| Koppeling | De provider antwoordt. Weigert hij, koppel dan opnieuw. |
+| Websiteprofiel (Mollie) | Er is een profiel gekozen dat bij Mollie bestaat en is goedgekeurd. |
+| Testmodus | Of betalingen echt zijn, of dat alleen beheerders de methode zien. |
+| Terugbetalen (Mollie) | Of je vanuit EventVOX mag terugbetalen; anders opnieuw koppelen. |
+| Webhook | Wanneer de laatste melding kwam, en of dat op het goede adres was. |
 
 {: .info }
 Rabo Smart Pay is alleen voor de webshop. Pinnen op een terminal in de kassa kan alleen met Mollie.
