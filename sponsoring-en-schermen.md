@@ -94,7 +94,8 @@ Alle sponsorfacturen staan ook onder [Verkoop → Facturen]({{ '/deelnemers-en-b
 Kies daar **Bron: Sponsoren** en **Betaling: Te laat** voor een lijst van wie je nog moet herinneren.
 
 {: .info }
-Verwijder je een sponsor, dan blijven zijn facturen bewaard; je vindt ze nog in het overzicht van alle facturen.
+Verwijder je een sponsor, dan blijven zijn facturen bewaard; je vindt ze nog in het overzicht van alle facturen, en
+de PDF opent daar gewoon.
 
 ## Schermen
 
