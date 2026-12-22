@@ -312,7 +312,9 @@ klikte; opent iemand anders de link van Mollie, dan wordt er niets gekoppeld. Da
 webshop. Zet de testmodus uit als je echt geld wilt ontvangen.
 
 **Rabo Smart Pay koppelen:** heb je een webkassa bij de Rabobank (Rabo Smart Pay, vroeger Rabo OmniKassa), dan koppel je
-die met twee sleutels uit het Rabo Smart Pay-dashboard. Het geld komt rechtstreeks op je eigen rekening.
+die met twee sleutels uit het Rabo Smart Pay-dashboard. Het geld komt rechtstreeks op je eigen rekening. Elke
+organisatie heeft een eigen webkassa nodig: een webkassa die al aan een andere organisatie in EventVOX gekoppeld is,
+wordt geweigerd.
 
 1. Log in op het Rabo Smart Pay-dashboard en zoek bij je webkassa de **Refresh token** en de **Signing key**.
 2. Klik in EventVOX op het tabblad **Betalen** op **Koppelen met Rabo Smart Pay**.
@@ -321,7 +323,8 @@ die met twee sleutels uit het Rabo Smart Pay-dashboard. Het geld komt rechtstree
    Rabo. Kloppen ze niet, dan zie je dat direct; kopieer ze dan opnieuw uit het dashboard.
 5. Kopieer het **webhook-adres** uit hetzelfde venster en zet het in het Rabo Smart Pay-dashboard als webhook. Dan is
    een bestelling meteen betaald zodra de koper betaald heeft. Zonder webhook werkt het ook, maar ziet EventVOX de
-   betaling pas na een paar minuten.
+   betaling pas na een paar minuten. Het adres eindigt op de code van jouw organisatie. Heb je Rabo al eerder gekoppeld
+   met een adres zonder die code? Dat blijft werken; met het nieuwe adres is het wel duidelijker van wie de melding is.
 
 Zolang je met de testomgeving gekoppeld bent, zien alleen beheerders Rabo Smart Pay in de webshop. Er is geen schakelaar
 voor de testmodus: klaar met testen? Kies via **Beheren** de knop **Opnieuw koppelen**, zet *Testomgeving* uit en plak de
