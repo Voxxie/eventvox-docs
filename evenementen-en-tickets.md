@@ -225,13 +225,18 @@ printer-icoon (**Fysieke tickets**).
 ![Fysieke tickets]({{ '/assets/images/fysieke-tickets.png' | relative_url }})
 
 1. Vul het **aantal** in (hoogstens 2000 per keer) en eventueel een **naam** voor de reeks, bijvoorbeeld
-   *Voorverkoop sigarenzaak*. Je ziet hoeveel plekken er nog vrij zijn.
+   *Voorverkoop sigarenzaak*. Je ziet hoeveel plekken er nog vrij zijn. Zijn het **vrijkaarten**, bijvoorbeeld voor
+   sponsors, gasten of vrijwilligers? Vink dan **Vrijkaarten** aan: op het ticket staat dan *Vrijkaart* in plaats van
+   de prijs.
 2. Klik **Maken**. De tickets krijgen elk een eigen QR-code en een **nummer** in de reeks (1 tot het aantal).
 3. Klik **PDF** om ze te printen: standaard **8 per A4**, met snijlijnen. Via het pijltje kies je **één per pagina**.
    Op elk ticket staan het event, het tickettype, de prijs, de QR-code en de code eronder. Het nummer staat er niet op.
-4. Met **Excel** download je de lijst met nummers en codes, bijvoorbeeld voor een drukker die zelf de kaartjes maakt, of
-   voor je eigen administratie. Daarin staat ook of een ticket ingetrokken of al gescand is. Zo vind je bij de code op
-   een ticket het nummer.
+4. Met **Excel** download je de lijst met nummers en codes voor je eigen administratie. Daarin staat ook of een ticket
+   ingetrokken of al gescand is. Zo vind je bij de code op een ticket het nummer.
+5. Laat je de kaartjes maken door een **drukker** die ze zelf ontwerpt? Kies via het pijltje naast **PDF** voor
+   **QR-codes voor een drukker (zip)**. In de zip staat per ticket de QR-code als afbeelding (PNG en SVG, met het nummer
+   en de code als naam), en een lijst (`tickets.csv`) met nummer, code en bestandsnaam. Daarmee zet de drukker op elk
+   kaartje de juiste QR-code. Ingetrokken tickets zitten er niet in.
 
 ![8 tickets per A4]({{ '/assets/images/fysieke-tickets-pdf.png' | relative_url }})
 
@@ -256,6 +261,14 @@ nummers in (uit de Excel), bijvoorbeeld *37* tot en met *40*. Die tickets worden
 Vergist? Kies **Terugzetten**: dat kan zolang er nog plek is.
 
 ![Intrekken]({{ '/assets/images/fysieke-tickets-intrekken.png' | relative_url }})
+
+**Intrekken door te scannen.** Heb je de stapel die over is in handen? Dan hoef je de nummers niet op te zoeken: klik bij
+**Reeksen** op **Intrekken door te scannen** en scan de tickets één voor één, met een scanner of met de camera van je
+telefoon of laptop (**Camera**). Je kunt de code ook typen. Elk ticket wordt meteen ingetrokken en komt bovenaan in de
+lijst. Was een ticket al eens gescand bij de ingang, dan zie je dat erbij. Kies **Terugzetten** om een ticket op dezelfde
+manier weer geldig te maken.
+
+![Intrekken door te scannen]({{ '/assets/images/fysieke-tickets-scannen.png' | relative_url }})
 
 {: .info }
 Het geld voor fysieke tickets komt buiten EventVOX binnen. Daarom staan ze niet in de
