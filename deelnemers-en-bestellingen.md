@@ -126,8 +126,9 @@ blijft geldig. De administratiekosten gaan niet mee terug.
 
 ![Annuleren en terugbetalen]({{ '/assets/images/order-refund.png' | relative_url }})
 
-- **Betaald via Mollie** (iDEAL, kaart en dergelijke): Mollie betaalt het bedrag terug aan de koper. Weigert Mollie,
-  dan wordt er niets geannuleerd; koppel Mollie dan opnieuw (Webshop → Betalen) en probeer het nog eens.
+- **Betaald via Mollie of Rabo Smart Pay** (iDEAL, kaart en dergelijke): de provider betaalt het bedrag terug aan de
+  koper. Weigert hij, dan wordt er niets geannuleerd; koppel dan opnieuw (Webshop → Betalen) of kijk in het dashboard
+  van de provider, en probeer het nog eens.
 - **Anders betaald** (contant, pin, overboeken): betaal het bedrag zelf terug aan de koper. EventVOX legt vast dat het
   is terugbetaald.
 - Zet **Geld terugbetalen** uit om alleen te annuleren, zonder dat er geld teruggaat.
@@ -194,6 +195,18 @@ bestellingen te zien (`orders:read`{: .recht }) genoeg.
 ![Sponsorfacturen die te laat zijn]({{ '/assets/images/facturen-sponsoren.png' | relative_url }})
 
 ![Overzicht van alle facturen]({{ '/assets/images/facturen.png' | relative_url }})
+
+### Betalingen
+
+Onder **Verkoop → Betalingen** staan alle betalingen die je organisatie ontving, de nieuwste bovenaan. Handig voor de
+penningmeester: zo streep je de betalingen af tegen de uitbetalingen van Mollie of Rabo Smart Pay op je bankrekening.
+Per betaling zie je wanneer en hoe er betaald is (Mollie, Rabo Smart Pay, overboeking, bij afhalen, met de methode zoals
+iDEAL), het **kenmerk** van de provider (bij Mollie begint dat met *tr_*, bij Rabo is het het ordernummer van Rabo), de
+koper, de bestelling, het bedrag, wat er terugging (terugbetaald of teruggeboekt) en wat overbleef (**Netto**).
+
+Kies een **periode** (standaard deze maand) en eventueel bij **Betaald via** één manier van betalen. Je kunt zoeken op
+bestelling, kenmerk of koper. Met **Exporteren → Excel** download je de lijst, met alle kolommen. Testbetalingen staan
+er niet in. Daarvoor is het recht om bestellingen te zien (`orders:read`{: .recht }) genoeg.
 
 {: .info }
 Een bestelling in de webshop die niet betaald wordt, vervalt vanzelf na de tijd die je bij de
