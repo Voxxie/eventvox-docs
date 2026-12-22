@@ -297,7 +297,8 @@ In de kaart **Betaalmethodes** zie je welke methodes je organisatie mag aanbiede
   bestelling op betaald;
 - **Betalen bij afhalen**: de koper betaalt ter plekke;
 - **Online betalen** (via Mollie of Rabo Smart Pay, de webkassa van de Rabobank): de koper betaalt meteen met iDEAL,
-  creditcard, enz.
+  creditcard, enz. In het dashboard van Mollie of Rabo Smart Pay zie je bij elke betaling wat er gekocht is: de
+  tickets, producten en administratiekosten, met aantal, prijs en btw.
 
 Per methode zet je hem aan of uit en geef je hem een eigen naam en uitleg. Met de pijltjes bepaal je de volgorde. Biedt
 de webshop meer methodes aan, dan kiest de koper er een bij het bestellen. Kost de bestelling niets (alleen gratis
