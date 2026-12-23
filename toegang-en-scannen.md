@@ -430,7 +430,8 @@ heet de kaart **EventVOX-Pi (Raspberry Pi)**, met het model, de temperatuur en d
 | **App herstarten** | Start de browser opnieuw. |
 | **Nu bijwerken** | De nieuwste EventVOX-Pi én de updates van de Pi zelf; daarna herstart hij (alleen als er iets nieuws was). |
 | **Zoek mij** | Het scherm knippert en de Pi piept via de luidsprekers van het scherm. Een Pi heeft geen GPS, dus geen locatie. |
-| **Kiosk-instellingen** | Een Pi gebruikt alleen *Kanaal*, *Automatisch bijwerken* en het nachtelijk herladen. |
+| **Printers zoeken** | Extra opdracht: de Pi zoekt meteen naar bonprinters in zijn netwerk. Dat doet hij verder alleen bij het starten, dus kies dit als je een printer hebt bijgezet. Werkt alleen als *Netwerkprinters zoeken* aanstaat bij de kiosk-instellingen. |
+| **Kiosk-instellingen** | Een Pi gebruikt alleen *Kanaal*, *Automatisch bijwerken*, het nachtelijk herladen en *Netwerkprinters zoeken*. |
 
 Op afstand meekijken op het scherm van de Pi kan met Raspberry Pi Connect; zie de handleiding van EventVOX-Pi.
 
