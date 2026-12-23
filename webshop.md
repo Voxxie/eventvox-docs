@@ -349,11 +349,10 @@ per punt zien wat goed is (groen), wat aandacht vraagt (oranje) en wat niet werk
 | Terugbetalen (Mollie) | Of je vanuit EventVOX mag terugbetalen; anders opnieuw koppelen. |
 | Webhook | Wanneer de laatste melding kwam, en of dat op het goede adres was. |
 
-EventVOX doet deze controle ook **elke dag zelf**. Gaat er iets mis, dan krijgt iedereen die de betaalinstellingen mag
-beheren een mail: als de provider de koppeling weigert, als het websiteprofiel ontbreekt, geblokkeerd is of nog niet is
-goedgekeurd, of als er betalingen binnenkwamen zonder melding (webhook). Zo merk je het voordat kopers niet meer kunnen
-betalen. Hetzelfde probleem krijg je hoogstens één keer per week opnieuw, en als het weer werkt krijg je daar ook een
-mail van.
+EventVOX doet deze controle ook **elke dag zelf**. Ziet EventVOX een probleem, dan krijgt het beheer van EventVOX een
+mail: als de provider de koppeling weigert, als het websiteprofiel ontbreekt, geblokkeerd is of nog niet is goedgekeurd,
+of als er betalingen binnenkwamen zonder melding (webhook). Het beheer neemt dan contact met je op, zodat het opgelost is
+voordat kopers niet meer kunnen betalen.
 
 {: .info }
 Rabo Smart Pay is alleen voor de webshop. Pinnen op een terminal in de kassa kan alleen met Mollie.
