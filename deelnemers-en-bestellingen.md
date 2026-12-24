@@ -235,7 +235,8 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
    actieve producten, als tegels met hun foto (of een klein icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
    tegel om hem toe te voegen. Heeft een product een barcode, dan kun je hem ook scannen (zie
    [Producten scannen](#producten-scannen)). Hebben de producten een categorie, dan kies je eerst de categorie (zie
-   [Productcategorieën](#productcategorieen)). Kies per ticket voor wie het is: de
+   [Productcategorieën](#productcategorieen)). Zoek je één product, typ dan een deel van de naam bij
+   [Zoek een product](#zoek-een-product). Kies per ticket voor wie het is: de
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
@@ -268,6 +269,48 @@ deel mee, en in het dagoverzicht staat de verkoop als *Contant + pin*.
 Zie je de knop **Rest € … pinnen** niet? Dan heeft de kassa geen Pin of Pin op terminal, of is de klant genoeg contant
 gegeven.
 
+#### Aantal
+{: #aantal }
+
+Verkoop je meer van hetzelfde, bijvoorbeeld een rondje van 6 bier? Tik op het product en dan in de verkoop op de naam of
+het aantal. Er komt een numpad: tik **6** en **OK**. Met **C** wis je het aantal, met het pijltje haal je het laatste
+cijfer weg. Een toetsenbord werkt ook: typ het aantal en druk op Enter. Met **0** haal je de regel weg.
+
+Voor tickets werkt het net zo: tik op het ticket in de verkoop en kies het aantal. Er komen dan tickets van dat soort bij,
+of de laatste gaan eraf. Er kunnen er nooit meer in de verkoop dan er nog te koop zijn.
+
+#### Korting
+{: #korting }
+
+Met het recht `pos:update`{: .recht } (Kassa wijzigen) geef je korting op een hele verkoop:
+
+1. Tik boven het totaal op **Korting**.
+2. Vul eventueel een reden in, bijvoorbeeld *vrijwilliger* of *beschadigd*.
+3. Tik op **10%**, **15%**, **25%**, **50%** of **100%**, of typ een bedrag (*2,50*) of een percentage (*12,5%*) en tik
+   op **Toepassen**.
+
+Boven het totaal staan dan *Subtotaal* en *Korting*; met het kruisje haal je de korting weer weg. Op de kassabon staan
+de gewone prijzen, het subtotaal, de korting met de reden en het totaal. De korting wordt over de regels van de verkoop
+verdeeld, zodat de btw, terugbetalen per regel en de factuur kloppen. Bij [Kassaverkopen](#kassaverkopen) zie je de
+korting per verkoop en hoeveel korting er die dag is gegeven.
+
+{: .info }
+Zie je de knop **Korting** niet? Dan heb je het recht Kassa wijzigen niet. Een kassamedewerker met alleen Kassa
+gebruiken kan geen korting geven.
+
+#### In de wacht
+{: #in-de-wacht }
+
+Zoekt een klant nog zijn pas, of wil hij nog iets bestellen? Tik onder **Afrekenen** op **In de wacht zetten**. De
+verkoop gaat opzij en je helpt intussen de volgende klant. Bovenaan de verkoop staat dan de knop **In de wacht** met het
+aantal verkopen. Tik erop: in het venster staat per verkoop de klant, de kassa, de tijd, het aantal, wie hem het laatst in
+de wacht zette en het bedrag. Tik op een verkoop om hem terug te halen. Staat er op dat moment al een verkoop op het
+scherm, dan gaat die in de wacht.
+
+Een verkoop in de wacht staat op **elke kassa** van je organisatie. Zet je hem aan de bar in de wacht, dan kan de kassa
+bij de ingang hem afrekenen. Terughalen kan maar één keer: haalt een andere kassa hem net eerder terug, dan zie je
+*Deze verkoop is al teruggehaald, op een andere kassa*. Na 24 uur verdwijnt een verkoop uit de wacht vanzelf.
+
 ### Kassa op een tablet of telefoon
 
 De kassa werkt goed met je vinger: alle knoppen zijn groot genoeg om op te tikken.
@@ -285,6 +328,8 @@ Verkoop je veel producten, deel ze dan in met een **Categorie** in het product, 
 per categorie:
 
 - **Alles**: alle producten (zo opent de kassa);
+- **Populair**: de producten die de afgelopen 7 dagen het meest aan de kassa verkocht zijn, het meest verkochte eerst
+  (hoogstens 12). Deze knop staat er ook als je geen categorieën gebruikt;
 - een **categorie**: alleen de producten daarin (een product in twee categorieën staat onder beide);
 - **Overig**: de producten zonder categorie (alleen als die er zijn).
 
@@ -293,6 +338,22 @@ De knoppen staan in de volgorde die je bij **Categorieën** instelt (zie
 
 Een product dat al in de verkoop zit, blijft erin als je van categorie wisselt. Een gescande barcode werkt altijd, welke
 categorie er ook gekozen is.
+
+### Zoek een product
+{: #zoek-een-product }
+
+Naast de titel *Producten* in de kassa staat het veld **Zoek een product**. Typ een deel van de naam of de barcode, en je
+ziet alleen de producten die erbij passen:
+
+- er wordt in **alle categorieën** gezocht, ook als je een categorie hebt gekozen (de knoppen worden dan lichter);
+- hoofdletters en accenten maken niet uit: *rose* vindt ook *Rosé*;
+- typ je meer woorden, dan moeten ze allemaal in de naam staan (*rode wijn*);
+- is er precies één product gevonden, dan zet **Enter** het in de verkoop en is het veld weer leeg voor het volgende.
+
+Met **Escape**, het kruisje in het veld of een tik op een categorie maak je het veld leeg.
+
+{: .tip }
+Een barcode scannen in het zoekveld werkt ook: het product komt meteen in de verkoop.
 
 ### Producten scannen
 {: #producten-scannen }
