@@ -285,7 +285,7 @@ Verkoop je veel producten, deel ze dan in met een **Categorie** in het product, 
 per categorie:
 
 - **Alles**: alle producten (zo opent de kassa);
-- een **categorie**: alleen de producten daarvan;
+- een **categorie**: alleen de producten daarin (een product in twee categorieën staat onder beide);
 - **Overig**: de producten zonder categorie (alleen als die er zijn).
 
 De knoppen staan in de volgorde die je bij **Categorieën** instelt (zie

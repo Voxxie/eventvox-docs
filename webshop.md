@@ -395,13 +395,16 @@ de producten een knop per categorie, zodat een lange lijst overzichtelijk blijft
 producten dan onder een kopje per categorie, en die zonder categorie onder *Overig*. In de lijst met producten staat de
 categorie bij de naam, en met zoeken vind je alle producten van een categorie.
 
-Je kiest de categorie uit een vaste lijst die je zelf beheert. Klik bovenaan bij Producten op **Categorieën**:
+Een product kan in meer dan één categorie staan, bijvoorbeeld *Bier* onder *Drinken* en onder *Actie*: vink ze allebei
+aan. Het staat dan in de kassa onder beide knoppen en in de webshop onder beide kopjes.
+
+Je kiest de categorieën uit een vaste lijst die je zelf beheert. Klik bovenaan bij Producten op **Categorieën**:
 
 - **Toevoegen**: typ de naam en klik op *Toevoegen*. Elke naam kan maar één keer.
 - **Volgorde**: met de pijltjes omhoog en omlaag. In deze volgorde staan de knoppen in de kassa en de kopjes in de webshop.
 - **Hernoemen**: met het potlood. De producten houden hun categorie.
-- **Verwijderen**: met de prullenbak, en nog een keer klikken om het te bevestigen. De producten in die categorie
-  hebben daarna geen categorie meer en staan onder *Overig*.
+- **Verwijderen**: met de prullenbak, en nog een keer klikken om het te bevestigen. De producten staan er daarna niet
+  meer in; hebben ze geen andere categorie, dan staan ze onder *Overig*.
 
 Bij elke categorie zie je hoeveel producten erin zitten.
 
