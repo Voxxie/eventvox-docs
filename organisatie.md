@@ -117,6 +117,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Terminals → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } (ook groepen, sluiten en openen); EHBO: `info_terminals:update`{: .recht } |
 | Terminals → Terminal-tags | `terminals:read`{: .recht } of `checkpoints:read`{: .recht } | `checkpoints:update`{: .recht } tags met alleen een checkpoint; `terminals:update`{: .recht } tags met een soort (EHBO ook `info_terminals:update`{: .recht }) |
 | Verkoop → Bestellingen | `orders:read`{: .recht } | `orders:update`{: .recht } (als betaald markeren, annuleren); terugbetalen: `orders:refund`{: .recht } |
+| Verkoop → Kortingscodes | `discount_codes:read`{: .recht } | `discount_codes:create`{: .recht } `discount_codes:update`{: .recht } `discount_codes:delete`{: .recht } |
 | Verkoop → Producten | `products:read`{: .recht } | `products:create`{: .recht } `products:update`{: .recht } `products:delete`{: .recht } |
 | Verkoop → Productuitgifte | `products:read`{: .recht } | `products:update`{: .recht } uitgeven |
 | Verkoop → Webshop | `webshop:read`{: .recht } of `payment_settings:read`{: .recht } | `webshop:update`{: .recht } (ook logo en huisstijl); betaalmethodes: `payment_settings:update`{: .recht } |

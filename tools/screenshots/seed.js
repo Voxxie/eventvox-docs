@@ -637,20 +637,29 @@ async function shopAndOrders(t) {
         return list[i % list.length];
     };
 
+    // Kortingscodes: 10% for friends of the club (once per account), € 5 on the Kerstmarkt, and last summer's (expired, off)
+    const day = (n) => new Date(Date.now() + n * 86400e3).toISOString().slice(0, 10);
+    await api('POST', '/discount-codes', { token: t, body: { code: 'VRIENDEN10', description: 'Vrienden van Vlietdorp', percent: 10, on_tickets: true, on_products: true,
+        max_uses: 100, max_per_account: 1 } });
+    await api('POST', '/discount-codes', { token: t, body: { code: 'KERST5', description: 'Vroegboekkorting Kerstmarkt', amount_cents: 500, on_tickets: true, on_products: false,
+        event_uuids: [state.events.xmas], valid_until: `${day(30)} 23:59:00`, max_uses: 50 } });
+    await api('POST', '/discount-codes', { token: t, body: { code: 'ZOMER2026', description: null, percent: 15, on_tickets: true, on_products: false,
+        valid_from: `${day(-200)} 00:00:00`, valid_until: `${day(-120)} 23:59:00`, is_active: false } });
+
     state.orders = [];
     const shopLogin = async (p) => (await api('POST', '/login', { body: { username: p.email, password: PASSWORD, audience: 'shop' }, tenant: null })).token;
     const T = state.types;
-    // [buyer, participants (null = the buyer), ticket types, products, how]
+    // [buyer, participants (null = the buyer), ticket types, products, how, kortingscode]
     const plan = [
         [0, [null, 0, 1], ['w10', 'kid', 'kid'], [['medal', 3]], 'shop-paid'],
         [1, [null, 0], ['w10', 'kid'], [], 'admin'],
         [2, [null], ['w5'], [], 'admin'],
-        [3, [null, 0], ['w5', 'kid'], [['shirt', 1]], 'shop-paid'],
+        [3, [null, 0], ['w5', 'kid'], [['shirt', 1]], 'shop-paid', 'VRIENDEN10'],
         [4, [null], ['w10'], [['medal', 1]], 'shop-paid'],
         [5, [null], ['w5'], [], 'admin'],
         [6, [null], ['w5'], [], 'shop-paid'],
         [7, [null], ['w10'], [], 'shop-paid'],
-        [8, [null], ['w5'], [['shirt', 2]], 'shop-paid'],
+        [8, [null], ['w5'], [['shirt', 2]], 'shop-paid', 'VRIENDEN10'],
         [9, [null], ['w10'], [], 'admin'],
         [10, [null], ['w5'], [], 'shop-paid'],
         [11, [null], ['w10'], [['medal', 1]], 'shop-paid'],
@@ -663,7 +672,7 @@ async function shopAndOrders(t) {
         // The Kerstmarkt
         [0, [null, 0, 1], ['xmas', 'xmasKid', 'xmasKid'], [['parking', 1]], 'shop-paid'],
         [2, [null], ['xmas'], [], 'shop-paid'],
-        [4, [null], ['xmas'], [], 'shop-paid'],
+        [4, [null], ['xmas'], [], 'shop-paid', 'KERST5'],
         [6, [null], ['xmas'], [], 'shop-paid'],
         [9, [null], ['xmas'], [], 'shop-paid'],
         [13, [null], ['xmas'], [], 'shop-paid'],
@@ -673,7 +682,7 @@ async function shopAndOrders(t) {
     ];
     const tokens = {};
     const participants = {};
-    for (const [i, [b, who, types, products, how]] of plan.entries()) {
+    for (const [i, [b, who, types, products, how, code]] of plan.entries()) {
         const p = BUYERS[b];
         if (!tokens[b]) {
             tokens[b] = await shopLogin(p);
@@ -689,7 +698,7 @@ async function shopAndOrders(t) {
         if (how === 'admin') {
             order = await api('POST', '/orders', { token: t, body: { user_uuid: state.users[p.email].uuid, paid: true, items } });
         } else {
-            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', referral: referralOf(types, i) ?? undefined, contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
+            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', referral: referralOf(types, i) ?? undefined, discount_code: code, contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
             if (how === 'shop-paid' && order.status !== 'paid') await api('POST', `/orders/${order.order_uuid}/pay`, { token: t });
         }
         state.orders.push({ uuid: order.order_uuid, buyer: p.email, how });
