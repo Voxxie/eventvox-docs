@@ -70,6 +70,13 @@ MSYS_NO_PATHCONV=1 wsl -e sh /mnt/c/Git/eventvox-v2/eventvox-docs/tools/screensh
 `fysieke-tickets-bon` zijn de PDF en de bon van de backend met de gegevens van deze demo, als afbeelding;
 `fysieke-tickets-bonprinter` is het venster met een nagebootste printer (de demo heeft geen bonprinter).
 
+## Bonprinters
+
+`bonprinters*`, `bonprinter-instellen` en `kassa-bonprinter`, `kassa-bon-wacht`, `kassa-naar-andere-printer` komen
+niet uit `capture.js`: de demo heeft geen Raspberry Pi of bonprinter. Ze zijn gemaakt met de browsertest-hulp van
+eventvox-frontend (`tests/browser/harness.mjs`: de echte pagina's met een nagebootste API) en de namen van deze demo
+(*Bonprinter kantine*, *Bonprinter ingang*, *Pi kantine*, *Pi ingang*, kassa's *Kantine* en *Ingang*).
+
 ## WordPress-plugin
 
 De afbeeldingen `wordpress-*.png` komen niet uit `capture.js`. Ze zijn gemaakt met een WordPress-testsite (WP-CLI,

@@ -435,6 +435,74 @@ heet de kaart **EventVOX-Pi (Raspberry Pi)**, met het model, de temperatuur en d
 
 Op afstand meekijken op het scherm van de Pi kan met Raspberry Pi Connect; zie de handleiding van EventVOX-Pi.
 
+### Bonprinters
+{: #bonprinters }
+
+Een Raspberry Pi met EventVOX-Pi kan ook bonnen printen voor de [kassa]({{ '/deelnemers-en-bestellingen/#printen-op-een-bonprinter' | relative_url }}):
+op een bonprinter met een USB-kabel aan de Pi, of op een bonprinter in hetzelfde netwerk. Star- en Epson-bonprinters
+(en andere die ESC/POS spreken) werken. De Pi vindt de printers zelf; netwerkprinters alleen als
+*Netwerkprinters zoeken* aanstaat bij de kiosk-instellingen. Ga naar **Terminals**: onder de lijst staat de kaart
+**Bonprinters**.
+
+![Bonprinters]({{ '/assets/images/bonprinters.png' | relative_url }})
+
+{: .rechten }
+**Rechten:** `terminals:read`{: .recht } om de printers en de wachtrij te zien; `terminals:update`{: .recht } om ze in te stellen en te testen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+**Een printer aanzetten.** Een printer die een Pi net gevonden heeft staat er als *Nieuw* en uit: de kassa's zien hem
+nog niet. Klik op **Instellen en aanzetten** en vul in:
+
+| | |
+|:--|:--|
+| **Naam** | Zo zien de kassa's hem, bijvoorbeeld *Bonprinter kantine*. Verplicht, en elke printer een eigen naam. |
+| **Aan** | Pas dan kunnen de kassa's erop printen. |
+| **Printertaal** | Laat op *Vanzelf* staan. Komt er onzin of niets uit, kies dan zelf *Star* of *ESC/POS* (bijna alle andere merken). |
+| **Snijden na elke bon** | Bijna helemaal (een strookje blijft vast), helemaal, of niet snijden. |
+| **Kassalade aan deze printer** | Zit er een geldla aan de printer, dan opent de kassa hem bij contant betalen en met de knop **Lade**. |
+| **Vaste printer voor deze kassa's** | Vink de kassa's aan (op hun naam bij de kassa-instellingen) die hier printen zonder zelf te kiezen. Een kassa hoort bij hoogstens één printer. |
+
+![Bonprinter instellen]({{ '/assets/images/bonprinter-instellen.png' | relative_url }}){: style="max-width: 500px" }
+
+Zien meer Pi's dezelfde netwerkprinter, dan is het één printer en kan elke Pi die hem ziet de bonnen printen. Valt er
+een uit, dan neemt een andere het vanzelf over. Met **Vergeten** haal je een printer weg die er niet meer is; ziet een
+Pi hem later weer, dan komt hij terug, uit en zonder naam.
+
+**De status.** In de kolom *Status* zie je per printer:
+
+- **Klaar**, of wat er mis is: *Papier op*, *Klep open*, *Niet bereikbaar*. Dat meldt de printer zelf, via de Pi.
+- **Vandaag**: hoeveel bonnen er vandaag geprint zijn, hoe lang een bon gemiddeld duurde, en hoeveel er niet geprint
+  zijn. Staat er *zonder wekker*, dan kreeg de Pi geen seintje van de kassa en haalde hij die bon pas bij zijn eigen
+  ronde op (tot 30 seconden later). Zijn dat er veel, kijk dan of de kassa's toestemming hebben voor het lokale netwerk
+  (zie [Printen op een bonprinter]({{ '/deelnemers-en-bestellingen/#printen-op-een-bonprinter' | relative_url }})).
+- *Vast voor …*: de kassa's die hier zonder kiezen printen.
+
+**Testen.** Bij een printer die aan staat:
+
+- **Proefseintje**: stuurt de Pi alleen een seintje, zoals een kassa na een bon doet. Er wordt niets geprint. Je ziet
+  of het aankwam en hoe snel, bijvoorbeeld *gewekt via de directe lijn (Pi kantine) in 0,3 s*.
+- **Proefbon**: print een korte bon met de naam van de printer, via welke Pi, en de tijd.
+- **Lade openen**: alleen met een kassalade.
+
+Met **Alles testen** rechtsboven op de kaart krijgen alle printers die aan staan tegelijk een proefseintje. Handig vlak
+voor een event: in één keer zie je of alles klaarstaat.
+
+![Alles testen]({{ '/assets/images/bonprinters-alles-testen.png' | relative_url }}){: style="max-width: 500px" }
+
+**De wachtrij.** Met **Wachtrij** zie je de bonnen van de laatste 24 uur: wanneer, op welke printer (en via welke
+Pi), van welke kassa en wie, en wat er van werd.
+
+![Wachtrij van de bonprinters]({{ '/assets/images/bonprinters-wachtrij.png' | relative_url }})
+
+| Status | Betekent |
+|:--|:--|
+| **Wacht** | Nog geen Pi heeft hem opgehaald. Met **Weggooien** gaat hij niet meer naar de printer. |
+| **Wordt geprint** | Een Pi heeft hem opgehaald. |
+| **Geprint** | Met hoe lang het duurde van de kassa tot de printer, en hoe de Pi gewekt werd. |
+| **Mislukt** | Met de reden, bijvoorbeeld *Papier op*, *de scanterminal haalde hem niet op* of *naar een andere printer gestuurd*. |
+
+Een bon die niet binnen 10 minuten is opgehaald, mislukt: zo komt er nooit uren later of dubbel een bon uit. Met
+**Opnieuw** stuur je dezelfde bon nog een keer, ook naar een andere printer (kies hem bovenaan bij *Opnieuw printen op*).
+
 ### Terminal-tags
 
 Met een **terminal-tag** wissel je een terminal ter plekke van checkpoint of van soort, zonder EventVOX te openen: scan
