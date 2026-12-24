@@ -174,6 +174,7 @@ async function main() {
     await communication(sanne);
     await sponsoring(sanne);
     await organisation(sanne);
+    await kassaExtras(sanne);
 
     // 3. History in the past, a mailbox without a real server (database)
     const finished = seedDb('finish', {
@@ -183,6 +184,26 @@ async function main() {
     log('database:', JSON.stringify(finished));
     fs.writeFileSync(OUT, JSON.stringify(state, null, 2));
     log(`klaar; ${path.basename(OUT)} bewaard (capture.js gebruikt het)`);
+}
+
+// Kassa: combinaties (Kerstavond: entree + parkeerkaart; Kerstmarkt voor twee), an automatische korting (after the orders, so those stay as
+// they were), and a losse verkoop at the Ingang with a parkeerkaart taken back (retour)
+async function kassaExtras(t) {
+    const bundle = await api('POST', '/pos/bundles', { token: t, body: { name: 'Kerstavond', price_cents: 750,
+        items: [{ ticket_type_uuid: state.types.xmas, quantity: 1 }, { product_uuid: state.products.parking, quantity: 1 }] } });
+    const duo = await api('POST', '/pos/bundles', { token: t, body: { name: 'Kerstmarkt voor twee', price_cents: 1000,
+        items: [{ ticket_type_uuid: state.types.xmas, quantity: 2 }, { product_uuid: state.products.parking, quantity: 1 }] } });
+    state.bundles = { evening: bundle.bundle_uuid, duo: duo.bundle_uuid };
+    const sale = await api('POST', '/pos/sale', { token: t, body: { sale_uuid: crypto.randomUUID(), anonymous: true, register: 'Ingang',
+        items: [{ ticket_type_uuid: state.types.xmas, quantity: 2 }], products: [{ product_uuid: state.products.parking, quantity: 2 }],
+        bundles: [{ bundle_uuid: bundle.bundle_uuid, quantity: 1 }], payment_method: 'cash' } });
+    await api('POST', `/pos/sale/${sale.order_uuid}/return`, { token: t, body: { products: [{ product_uuid: state.products.parking, quantity: 1 }],
+        refund_method: 'cash', register: 'Ingang' } });
+    state.posSale = sale.order_uuid;
+    const auto = await api('POST', '/discount-codes', { token: t, body: { code: 'KERSTKORTING', description: 'Kerstkorting vanaf € 20', percent: 10,
+        on_tickets: true, on_products: true, event_uuids: [state.events.xmas], min_cents: 2000, automatic: true } });
+    state.discountCodes.automatic = auto.discount_code_uuid;
+    log('kassa: combinaties, verkoop met retour, automatische korting');
 }
 
 // The ticket codes and participants of an event: [{ ticket_uuid, code, type, participant_uuid, name }]

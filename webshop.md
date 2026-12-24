@@ -430,6 +430,44 @@ link naar de bestelling. Een gebruikte code werkt niet nog een keer; verloopt of
 weer. **Unieke codes** aan- of uitzetten kan alleen zolang de code nog niet gebruikt is; uitzetten gooit de gemaakte
 codes weg.
 
+### Unieke codes mailen
+
+Je kunt de unieke codes ook meteen laten mailen, bijvoorbeeld aan je sponsors. Iedereen krijgt een **eigen code** met
+een link naar de webshop die de code in het mandje zet.
+
+1. Open het venster *Unieke codes* met het lijstje-knopje.
+2. Klap **Mailen** open.
+3. Zet bij **Aan** de e-mailadressen, één per regel, eventueel met een naam erachter (*bakkerij@voorbeeld.nl Jan
+   Bakker*). Met **Alle sponsors met een e-mailadres** zet je de adressen van je sponsors erbij.
+4. Schrijf eventueel een eigen **Bericht** en klik op **Versturen**.
+
+![Unieke codes mailen]({{ '/assets/images/kortingscode-mailen.png' | relative_url }})
+
+De mail gaat uit de mailbox van de webshop (Webshop → Instellingen). Zijn er te weinig codes, dan maakt EventVOX er
+vanzelf bij. Wie al eerder een code van deze kortingscode kreeg, wordt overgeslagen, dus per ongeluk twee keer versturen
+geeft niemand twee codes. In de lijst en in de Excel staat per code aan wie hij gemaild is.
+
+{: .let_op }
+Een mailbox mag per uur maar een beperkt aantal mails versturen. Staat er *niet verstuurd*, probeer het dan later nog
+eens met dezelfde adressen: wie al een code heeft, wordt overgeslagen.
+
+### Automatische korting
+
+Een korting zonder code: zet **Automatisch, zonder code** aan. De korting gaat er dan vanzelf af zodra de bestelling aan
+de voorwaarden voldoet, in de webshop én op de kassa. Bijvoorbeeld *10% vanaf 4 tickets* of *€ 5 korting vanaf € 50*.
+De code die je invult is dan alleen de naam; niemand hoeft hem te typen.
+
+![Een automatische korting maken]({{ '/assets/images/kortingscode-automatisch.png' | relative_url }})
+
+In het mandje staat de korting met de omschrijving als eigen regel. Zit het mandje er nog net onder, dan staat er wat er
+nodig is (*Geldt vanaf 4 tickets*), zodat de koper weet dat er korting te halen valt.
+
+![Automatische korting in het mandje]({{ '/assets/images/shop-automatisch.png' | relative_url }})
+
+Een bestelling krijgt maar **één korting**: typt de koper ook een code, dan telt de hoogste van de twee. Een
+automatische korting heeft geen unieke codes en geen link. Hij telt mee voor *Hoogstens zo vaak* en *Per account*, en in
+de lijst staat hij met het label *automatisch*.
+
 ### De code in een link
 
 Met het link-knopje (**Link kopiëren**) in de lijst krijg je een link naar de webshop met de code erin, bijvoorbeeld
