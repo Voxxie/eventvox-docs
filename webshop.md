@@ -389,6 +389,12 @@ Hoort een product bij één evenement (bijvoorbeeld muntjes voor de markt), kies
 het dan bij dat evenement: kiest de koper een evenement, dan ziet die de producten van dat evenement en de algemene. Laat
 je het leeg (**Algemeen**), dan hoort het bij elk evenement, zoals een tas of een lidmaatschapspas.
 
+Met **Categorie** deel je de producten in, bijvoorbeeld *Drinken*, *Eten* of *Bonnen*. In de kassa staat dan boven
+de producten een knop per categorie, zodat een lange lijst overzichtelijk blijft (zie
+[Productcategorieën]({{ '/deelnemers-en-bestellingen/#productcategorieen' | relative_url }})). Typ een nieuwe naam of kies
+er een die je al gebruikt. In de lijst met producten staat de categorie bij de naam, en met zoeken vind je alle
+producten van een categorie.
+
 Met **Barcode** geef je een product een barcode, zodat je het in de kassa kunt scannen (zie
 [Producten scannen]({{ '/deelnemers-en-bestellingen/#producten-scannen' | relative_url }})):
 
