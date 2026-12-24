@@ -101,7 +101,7 @@ e-mailadres, met een zoekveld), en wie hem niet krijgt omdat er geen e-mailadres
 
 Met **Invoegen** zet je ook `{kortingscode}` en `{kortingslink}` in het onderwerp of de tekst. `{kortingslink}` is een
 link naar de webshop die de code meteen in het mandje zet; die kun je ook achter een knop zetten. Bij **Versturen** kies
-je dan welke [kortingscode](webshop.html#kortingscodes):
+je dan welke [kortingscode]({{ '/webshop/#kortingscodes' | relative_url }}):
 
 - een **gewone code**: iedereen krijgt dezelfde code;
 - een code met **unieke codes**: iedereen krijgt een **eigen code** die één keer werkt. Zijn er te weinig, dan maakt

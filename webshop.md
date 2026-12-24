@@ -435,7 +435,7 @@ codes weg.
 Een kortingscode mail je met een gewone **mailing** (Communicatie → Mailings). Zet `{kortingscode}` of `{kortingslink}`
 in de tekst en kies bij **Versturen** welke kortingscode. Bij een code met **unieke codes** krijgt iedereen een eigen
 code, die maar één keer werkt. Zo stuur je bijvoorbeeld al je sponsors in één keer hun eigen kaartkorting. Hoe dat
-precies gaat, staat bij [Een kortingscode in een mailing](communicatie.html#kortingscode-in-een-mailing).
+precies gaat, staat bij [Een kortingscode in een mailing]({{ '/communicatie/#kortingscode-in-een-mailing' | relative_url }}).
 
 In het venster *Unieke codes* (het lijstje-knopje) en in de Excel staat daarna per code aan wie hij gemaild is.
 
