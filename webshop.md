@@ -116,6 +116,10 @@ link niet meer.
   ook. Een leeg veld invullen, zoals een telefoonnummer dat de webshop vraagt voor de bestelling, kan wel.
 - **Wachtwoord vergeten** of een nieuwe bevestigingsmail: hoogstens 3 mails per adres per kwartier.
 - Een account heeft hoogstens **200 deelnemers**.
+- **Nieuws ontvangen**: bij het afrekenen staat een vinkje *Ik wil nieuws van de organisatie ontvangen*, zolang de
+  koper nog geen ja zei. Op **Mijn gegevens** zet hij het zelf aan of uit. Een
+  [mailing]({{ '/communicatie/#versturen' | relative_url }}) kan dan alleen naar wie ja zei, bijvoorbeeld een mailing met
+  een kortingscode of een nieuw event. Berichten over zijn eigen tickets en bestellingen krijgt hij hoe dan ook.
 
 ### Aanbod zonder inloggen
 

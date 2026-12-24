@@ -207,6 +207,22 @@ const SHOTS = [
         await p.evaluate(() => document.querySelector('#ms-discount').dispatchEvent(new Event('change', { bubbles: true })));
         await wait(1200);
     } },
+    { name: 'mailing-filters', url: () => `mailing?uuid=${D.mailings.news}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-send]');
+        await p.waitForSelector('#ms-audience', { visible: true });
+        const pick = async (sel, value) => {
+            await p.select(sel, value);
+            await p.evaluate((s) => document.querySelector(s).dispatchEvent(new Event('change', { bubbles: true })), sel);
+        };
+        await pick('#ms-audience', 'event');
+        await p.waitForSelector('[data-event-filters]:not(.d-none)', { visible: true });
+        await pick('#ms-event', D.events.walk);
+        await pick('#ms-presence', 'present');
+        await p.waitForSelector(`#ms-type-${D.types.w10}`, { visible: true });
+        await p.click(`#ms-type-${D.types.w10}`);
+        await pick('#ms-without', D.events.summer);
+        await wait(1500);
+    } },
     { name: 'combinaties', url: 'combinaties' },
     { name: 'combinatie-nieuw', url: 'combinaties', element: '.modal.show .modal-content', before: async (p) => {
         await click(p, `[data-bundle="${D.bundles.evening}"] [data-edit]`);

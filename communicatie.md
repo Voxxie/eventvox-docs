@@ -92,6 +92,23 @@ Klik op **Versturen** en kies wie hem krijgen:
 - wie een **vragenlijst nog niet heeft ingevuld**;
 - de **sponsoren** van een jaar (eventueel per status en pakket), met het vinkje *dit is de sponsorbrief*.
 
+Bij de **ticketkopers van een event** kies je verder:
+
+- **Aanwezig**: iedereen met een ticket, alleen **wie er was** (een ticket is gescand) of alleen **wie niet kwam**
+  (geen van zijn tickets is gescand). Zo bedank je de bezoekers, of stuur je wie niet kwam een kortingscode voor de
+  volgende keer;
+- **Tickettypes**: vink een of meer types aan, bijvoorbeeld alleen de VIP's. Niets aangevinkt: alle types;
+- **Nog geen ticket voor**: een ander event, bijvoorbeeld de editie van dit jaar. Kies je bij *Event* de editie van
+  vorig jaar en hier die van dit jaar, dan krijgen alleen de oud-kopers die nog geen ticket hebben de mailing.
+
+Bij elke keuze behalve *één persoon* en de *sponsoren* staat ook **Alleen wie nieuws wil ontvangen**: dan krijgen
+alleen de accounts de mailing die in de webshop het vinkje *Ik wil nieuws van de organisatie ontvangen* aanzetten
+(zie [Een account in de webshop]({{ '/webshop/#een-account-in-de-webshop' | relative_url }})). Gebruik dit voor
+reclame, zoals een kortingscode of een nieuw event; een praktisch bericht over een event waar iemand een ticket voor
+heeft, mag naar iedereen.
+
+![Mailing versturen aan de wandelaars van de 10 km die er waren en nog geen ticket hebben voor het Zomerfeest]({{ '/assets/images/mailing-filters.png' | relative_url }})
+
 EventVOX telt de ontvangers vooraf en waarschuwt als een placeholder voor deze ontvangers leeg blijft (bijvoorbeeld
 `{event}` in een mailing aan een rol). Met **Bekijk wie** zie je precies wie de mailing krijgt (naam en
 e-mailadres, met een zoekveld), en wie hem niet krijgt omdat er geen e-mailadres bekend is. Met **Versturen vanaf** plan je de verzending voor later.
