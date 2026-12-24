@@ -269,6 +269,43 @@ deel mee, en in het dagoverzicht staat de verkoop als *Contant + pin*.
 Zie je de knop **Rest € … pinnen** niet? Dan heeft de kassa geen Pin of Pin op terminal, of is de klant genoeg contant
 gegeven.
 
+#### Aantal per tik
+{: #aantal-per-tik }
+
+Verkoop je meer van hetzelfde, bijvoorbeeld een rondje van 6 bier? Tik boven de tegels bij *Aantal per tik* op **6×** en
+dan op de tegel: er komen er 6 in de verkoop. Daarna staat het weer op één. Het werkt ook voor een gescande barcode en
+voor Enter in [Zoek een product](#zoek-een-product). Tik je per ongeluk op een aantal, tik er dan nog een keer op.
+
+#### Korting
+{: #korting }
+
+Met het recht `pos:update`{: .recht } (Kassa wijzigen) geef je korting op een hele verkoop:
+
+1. Tik boven het totaal op **Korting**.
+2. Vul eventueel een reden in, bijvoorbeeld *vrijwilliger* of *beschadigd*.
+3. Tik op **10%**, **15%**, **25%**, **50%** of **100%**, of typ een bedrag (*2,50*) of een percentage (*12,5%*) en tik
+   op **Toepassen**.
+
+Boven het totaal staan dan *Subtotaal* en *Korting*; met het kruisje haal je de korting weer weg. Op de kassabon staan
+de gewone prijzen, het subtotaal, de korting met de reden en het totaal. De korting wordt over de regels van de verkoop
+verdeeld, zodat de btw, terugbetalen per regel en de factuur kloppen. Bij [Kassaverkopen](#kassaverkopen) zie je de
+korting per verkoop en hoeveel korting er die dag is gegeven.
+
+{: .info }
+Zie je de knop **Korting** niet? Dan heb je het recht Kassa wijzigen niet. Een kassamedewerker met alleen Kassa
+gebruiken kan geen korting geven.
+
+#### In de wacht
+{: #in-de-wacht }
+
+Zoekt een klant nog zijn pas, of wil hij nog iets bestellen? Tik onder **Afrekenen** op **In de wacht zetten**. De
+verkoop gaat opzij en je helpt intussen de volgende klant. Bovenaan de verkoop staat *In de wacht*, met per verkoop de
+klant, de tijd, het aantal en het bedrag. Tik erop om hem terug te halen. Staat er op dat moment al een verkoop op het
+scherm, dan gaat die in de wacht.
+
+Het apparaat onthoudt de verkopen in de wacht, ook als je de pagina herlaadt. Er kunnen er hoogstens 10 in de wacht
+staan. Ze staan alleen op dit apparaat, niet op een andere kassa.
+
 ### Kassa op een tablet of telefoon
 
 De kassa werkt goed met je vinger: alle knoppen zijn groot genoeg om op te tikken.
@@ -286,6 +323,8 @@ Verkoop je veel producten, deel ze dan in met een **Categorie** in het product, 
 per categorie:
 
 - **Alles**: alle producten (zo opent de kassa);
+- **Populair**: de producten die de afgelopen 7 dagen het meest aan de kassa verkocht zijn, het meest verkochte eerst
+  (hoogstens 12). Deze knop staat er ook als je geen categorieën gebruikt;
 - een **categorie**: alleen de producten daarin (een product in twee categorieën staat onder beide);
 - **Overig**: de producten zonder categorie (alleen als die er zijn).
 
