@@ -391,7 +391,8 @@ je het leeg (**Algemeen**), dan hoort het bij elk evenement, zoals een tas of ee
 
 Met **Categorie** deel je de producten in, bijvoorbeeld *Drinken*, *Eten* of *Bonnen*. In de kassa staat dan boven
 de producten een knop per categorie, zodat een lange lijst overzichtelijk blijft (zie
-[Productcategorieën]({{ '/deelnemers-en-bestellingen/#productcategorieen' | relative_url }})). Typ een nieuwe naam of kies
+[Productcategorieën]({{ '/deelnemers-en-bestellingen/#productcategorieen' | relative_url }})). Ook in de webshop staan de
+producten dan onder een kopje per categorie, en die zonder categorie onder *Overig*. Typ een nieuwe naam of kies
 er een die je al gebruikt. In de lijst met producten staat de categorie bij de naam, en met zoeken vind je alle
 producten van een categorie.
 
