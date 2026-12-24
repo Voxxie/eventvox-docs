@@ -90,6 +90,12 @@ Klik op **Versturen** en kies wie hem krijgen:
   `{event_locatie}` worden dan ook ingevuld;
 - **één persoon**;
 - wie een **vragenlijst nog niet heeft ingevuld**;
+- de kopers met een **openstaande bestelling**: een bestelling in de webshop die nog betaald moet worden, van alle
+  events of van één event. Handig als herinnering om te betalen;
+- de **kopers van een product**, bijvoorbeeld iedereen met een parkeerkaart (betaald, in de webshop of op de kassa
+  met een account);
+- de **leden van een abonnement**: de accounts van de deelnemers met dat abonnement. Bij *Lidmaatschap* kies je wie
+  het nu heeft, of wie het had en niet verlengde;
 - de **sponsoren** van een jaar (eventueel per status en pakket), met het vinkje *dit is de sponsorbrief*.
 
 Bij de **ticketkopers van een event** kies je verder:
@@ -98,7 +104,7 @@ Bij de **ticketkopers van een event** kies je verder:
   (geen van zijn tickets is gescand). Zo bedank je de bezoekers, of stuur je wie niet kwam een kortingscode voor de
   volgende keer;
 - **Tickettypes**: vink een of meer types aan, bijvoorbeeld alleen de VIP's. Niets aangevinkt: alle types;
-- **Nog geen ticket voor**: een ander event, bijvoorbeeld de editie van dit jaar. Kies je bij *Event* de editie van
+- **Nog geen ticket voor**: een ander event (het event dat je al koos staat er niet bij), bijvoorbeeld de editie van dit jaar. Kies je bij *Event* de editie van
   vorig jaar en hier die van dit jaar, dan krijgen alleen de oud-kopers die nog geen ticket hebben de mailing.
 
 Bij elke keuze behalve *één persoon* en de *sponsoren* staat ook **Alleen wie nieuws wil ontvangen**: dan krijgen
@@ -106,6 +112,11 @@ alleen de accounts de mailing die in de webshop het vinkje *Ik wil nieuws van de
 (zie [Een account in de webshop]({{ '/webshop/#een-account-in-de-webshop' | relative_url }})). Gebruik dit voor
 reclame, zoals een kortingscode of een nieuw event; een praktisch bericht over een event waar iemand een ticket voor
 heeft, mag naar iedereen.
+
+Met *Alleen wie nieuws wil ontvangen* komt onderaan de mail vanzelf een regel met een link **Geen nieuws meer
+ontvangen**. Wie daarop klikt, zet het vinkje uit zonder in te loggen. Wil je de link zelf ergens in de tekst? Zet dan
+`{afmeldlink}` in de mailing (via **Invoegen**); dan komt de regel onderaan niet. Mailprogramma's zoals Gmail tonen bij
+zo'n mailing ook hun eigen knop om je af te melden; die doet hetzelfde.
 
 ![Mailing versturen aan de wandelaars van de 10 km die er waren en nog geen ticket hebben voor het Zomerfeest]({{ '/assets/images/mailing-filters.png' | relative_url }})
 
