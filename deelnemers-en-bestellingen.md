@@ -234,7 +234,8 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
 2. **Tickets en producten**: links staan de tickettypes van de gepubliceerde events die nog niet voorbij zijn en de
    actieve producten, als tegels met hun foto (of een klein icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
    tegel om hem toe te voegen. Heeft een product een barcode, dan kun je hem ook scannen (zie
-   [Producten scannen](#producten-scannen)). Kies per ticket voor wie het is: de
+   [Producten scannen](#producten-scannen)). Hebben de producten een categorie, dan kies je eerst de categorie (zie
+   [Productcategorieën](#productcategorieen)). Kies per ticket voor wie het is: de
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
@@ -275,6 +276,20 @@ De kassa werkt goed met je vinger: alle knoppen zijn groot genoeg om op te tikke
   kraam. Met **Kassamodus uit** krijg je het menu terug. Het apparaat onthoudt je keuze.
 - Op een **telefoon** staat de verkoop onder de tegels. Onderin staat een balk (bijvoorbeeld *3 items · € 50,00 ·
   Afrekenen*): tik erop en je springt naar de verkoop.
+
+### Productcategorieën
+{: #productcategorieen }
+
+Verkoop je veel producten, deel ze dan in met een **Categorie** in het product, bijvoorbeeld *Drinken*, *Eten* en
+*Bonnen* (zie [Producten]({{ '/webshop/#producten' | relative_url }})). Boven de producten in de kassa staat dan een knop
+per categorie:
+
+- **Alles**: alle producten (zo opent de kassa);
+- een **categorie**: alleen de producten daarvan;
+- **Overig**: de producten zonder categorie (alleen als die er zijn).
+
+Een product dat al in de verkoop zit, blijft erin als je van categorie wisselt. Een gescande barcode werkt altijd, welke
+categorie er ook gekozen is.
 
 ### Producten scannen
 {: #producten-scannen }
