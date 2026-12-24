@@ -312,6 +312,12 @@ klikte; opent iemand anders de link van Mollie, dan wordt er niets gekoppeld. Da
 **Beheren** het **websiteprofiel**; daar zet je ook de testmodus en ontkoppel je. Een nieuwe koppeling begint in **testmodus**: dan zien alleen beheerders de methode in de
 webshop. Zet de testmodus uit als je echt geld wilt ontvangen.
 
+{: .info }
+**Nog geen Mollie-account?** Klik gewoon op **Koppelen met Mollie** en kies op de inlogpagina van Mollie voor een nieuw
+account. Vul de gegevens van je organisatie in (naam, KvK-nummer, adres); na het aanmelden geef je meteen toestemming
+en kom je terug in EventVOX, gekoppeld. Mollie controleert daarna je organisatie en bankrekening. Tot die controle klaar is,
+kun je alleen in testmodus betalen: begin er dus ruim voor je eerste verkoop aan.
+
 **Rabo Smart Pay koppelen:** heb je een webkassa bij de Rabobank (Rabo Smart Pay, vroeger Rabo OmniKassa), dan koppel je
 die met twee sleutels uit het Rabo Smart Pay-dashboard. Het geld komt rechtstreeks op je eigen rekening. Elke
 organisatie heeft een eigen webkassa nodig: een webkassa die al aan een andere organisatie in EventVOX gekoppeld is,
