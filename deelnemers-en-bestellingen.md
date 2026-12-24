@@ -269,12 +269,15 @@ deel mee, en in het dagoverzicht staat de verkoop als *Contant + pin*.
 Zie je de knop **Rest € … pinnen** niet? Dan heeft de kassa geen Pin of Pin op terminal, of is de klant genoeg contant
 gegeven.
 
-#### Aantal per tik
-{: #aantal-per-tik }
+#### Aantal
+{: #aantal }
 
-Verkoop je meer van hetzelfde, bijvoorbeeld een rondje van 6 bier? Tik boven de tegels bij *Aantal per tik* op **6×** en
-dan op de tegel: er komen er 6 in de verkoop. Daarna staat het weer op één. Het werkt ook voor een gescande barcode en
-voor Enter in [Zoek een product](#zoek-een-product). Tik je per ongeluk op een aantal, tik er dan nog een keer op.
+Verkoop je meer van hetzelfde, bijvoorbeeld een rondje van 6 bier? Tik op het product en dan in de verkoop op de naam of
+het aantal. Er komt een numpad: tik **6** en **OK**. Met **C** wis je het aantal, met het pijltje haal je het laatste
+cijfer weg. Een toetsenbord werkt ook: typ het aantal en druk op Enter. Met **0** haal je de regel weg.
+
+Voor tickets werkt het net zo: tik op het ticket in de verkoop en kies het aantal. Er komen dan tickets van dat soort bij,
+of de laatste gaan eraf. Er kunnen er nooit meer in de verkoop dan er nog te koop zijn.
 
 #### Korting
 {: #korting }
@@ -299,12 +302,14 @@ gebruiken kan geen korting geven.
 {: #in-de-wacht }
 
 Zoekt een klant nog zijn pas, of wil hij nog iets bestellen? Tik onder **Afrekenen** op **In de wacht zetten**. De
-verkoop gaat opzij en je helpt intussen de volgende klant. Bovenaan de verkoop staat *In de wacht*, met per verkoop de
-klant, de tijd, het aantal en het bedrag. Tik erop om hem terug te halen. Staat er op dat moment al een verkoop op het
+verkoop gaat opzij en je helpt intussen de volgende klant. Bovenaan de verkoop staat dan de knop **In de wacht** met het
+aantal verkopen. Tik erop: in het venster staat per verkoop de klant, de kassa, de tijd, het aantal, wie hem het laatst in
+de wacht zette en het bedrag. Tik op een verkoop om hem terug te halen. Staat er op dat moment al een verkoop op het
 scherm, dan gaat die in de wacht.
 
-Het apparaat onthoudt de verkopen in de wacht, ook als je de pagina herlaadt. Er kunnen er hoogstens 10 in de wacht
-staan. Ze staan alleen op dit apparaat, niet op een andere kassa.
+Een verkoop in de wacht staat op **elke kassa** van je organisatie. Zet je hem aan de bar in de wacht, dan kan de kassa
+bij de ingang hem afrekenen. Terughalen kan maar één keer: haalt een andere kassa hem net eerder terug, dan zie je
+*Deze verkoop is al teruggehaald, op een andere kassa*. Na 24 uur verdwijnt een verkoop uit de wacht vanzelf.
 
 ### Kassa op een tablet of telefoon
 
