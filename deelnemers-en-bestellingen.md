@@ -346,6 +346,9 @@ Met **Instellingen** rechtsboven op de kassa stel je in hoe deze kassa werkt:
   bonprinter na elke pagina af, dan krijgt ieder zijn eigen ticket.
 - **Pinnen**: op welke Mollie-terminal deze kassa pint (**Pin op terminal**), of **Eigen pinapparaat (Pin)** als deze
   kassa een eigen pinapparaat heeft. Alleen als je organisatie Mollie-terminals heeft; anders heeft de kassa altijd **Pin**.
+- **Bonprinter**: alleen als je organisatie een [bonprinter aan een Raspberry Pi]({{ '/toegang-en-scannen/#bonprinters' | relative_url }})
+  heeft. Kies de printer, of **Printvenster van dit apparaat** om te printen zoals hieronder. Zie
+  [Printen op een bonprinter](#printen-op-een-bonprinter).
 - **Na de verkoop bandjes koppelen** en **Soort bandje** (standaard Armband): zie [Bandjes koppelen](#bandjes-koppelen).
 
 De instellingen worden op dit apparaat bewaard, voor deze organisatie. Ze blijven dus staan als iemand anders op de
@@ -355,9 +358,46 @@ Op de kassabon staan je organisatie, de datum, wat er verkocht is, het totaal en
 [btw]({{ '/webshop/#btw' | relative_url }}) aan ook de btw per tarief en je btw-nummer. Per ticket staat
 er een **QR-code**: dezelfde code als op het PDF-ticket, dus de klant kan met de bon naar binnen.
 
+Met het recht `pos:update`{: .recht } staat onderaan de instellingen **Bon van de organisatie**: het logo van je
+organisatie bovenaan de bon en een eigen tekst onderaan (bijvoorbeeld *Bedankt en tot volgend jaar!*), voor alle kassa's.
+
 {: .info }
-De bon gaat via het gewone printvenster van de browser; kies daar je bonprinter. Wil je zonder printvenster printen,
-start Chrome dan met de optie `--kiosk-printing`: de bon gaat dan meteen naar de standaardprinter.
+Zonder bonprinter gaat de bon via het gewone printvenster van de browser; kies daar je printer. Wil je zonder
+printvenster printen, start Chrome dan met de optie `--kiosk-printing`: de bon gaat dan meteen naar de standaardprinter.
+
+### Printen op een bonprinter
+{: #printen-op-een-bonprinter }
+
+Hangt er een bonprinter aan een [Raspberry Pi met EventVOX-Pi]({{ '/toegang-en-scannen/#bonprinters' | relative_url }}),
+dan print de kassa daar rechtstreeks op: geen printvenster, niets te installeren op de kassa, en meerdere kassa's
+kunnen dezelfde printer gebruiken. Kies de printer bij **Instellingen → Bonprinter**. Heeft de beheerder de printer
+*vast* gezet voor deze kassa (op de naam van de kassa), dan staat hij er al.
+
+![Bonprinter in de kassa-instellingen]({{ '/assets/images/kassa-bonprinter.png' | relative_url }}){: style="max-width: 500px" }
+
+- Na **Bon printen** zie je *Bon naar Bonprinter ingang gestuurd*. Meestal komt hij binnen een seconde uit de printer.
+  Ging er iets mis (bijvoorbeeld *Papier op*), dan zegt de kassa dat.
+- Heeft de printer een probleem, zoals *Papier op* of *Klep open*, dan staat dat boven **Afrekenen** tot het is
+  opgelost. Verkopen gaat gewoon door; de bon wordt geprint zodra het probleem weg is.
+- Met een **kassalade** aan de printer staat bovenaan de knop **Lade**, en gaat de lade vanzelf open bij contant
+  betalen. Bij pin blijft hij dicht.
+
+**De bon blijft hangen.** Haalt na 20 seconden nog geen Raspberry Pi de bon op (de Pi staat uit of heeft geen
+netwerk), dan zegt de kassa *De bon wacht nog op …* met de knop **Naar andere printer**.
+
+![De bon wacht nog]({{ '/assets/images/kassa-bon-wacht.png' | relative_url }}){: style="max-width: 400px" }
+
+Kies een andere printer en dezelfde bon gaat daarheen, en niet meer naar de eerste. Dat kan alleen zolang de bon nog
+wacht, dus hij komt nooit twee keer uit een printer. Heeft een Pi hem net op dat moment toch opgehaald, dan zegt de
+kassa dat hij alsnog uit de eerste printer komt.
+
+![Naar andere printer]({{ '/assets/images/kassa-naar-andere-printer.png' | relative_url }}){: style="max-width: 500px" }
+
+**Toestemming in Chrome en Edge.** De eerste keer dat de kassa op een bonprinter print, vragen Chrome en Edge of de
+site **apparaten op je lokale netwerk** mag zoeken en ermee verbinden. Kies **Toestaan**: dan geeft de kassa de Pi na
+elke bon een seintje en komt de bon meteen. Klik je op Blokkeren, dan werkt printen nog steeds, maar duurt een bon tot
+30 seconden. Per ongeluk geblokkeerd? Klik links in de adresbalk op het icoon voor de site-instellingen, zet de
+toestemming voor het lokale netwerk op **Toestaan** en laad de pagina opnieuw.
 
 ### Bandjes koppelen
 {: #bandjes-koppelen }
