@@ -309,7 +309,26 @@ verkoop, dan gaat die af van wat er na de korting per regel over is.
 
 {: .info }
 Zie je de knop **Korting** niet, of de kortingsknoppen in het numpad niet? Dan heb je het recht Kassa wijzigen niet. Een
-kassamedewerker met alleen Kassa gebruiken kan geen korting geven.
+kassamedewerker met alleen Kassa gebruiken kan geen korting geven, wel een kortingscode invullen.
+
+#### Kortingscode op de kassa
+{: #kortingscode-op-de-kassa }
+
+Heeft de klant een [kortingscode]({{ '/webshop/#kortingscodes' | relative_url }}), bijvoorbeeld op een flyer of een
+sponsorkaart? Elke kassamedewerker kan hem invullen, ook zonder Kassa wijzigen:
+
+1. Tik boven het totaal op **Kortingscode**.
+2. Typ de code en tik op **Toepassen** (of Enter).
+
+![Een kortingscode op de kassa]({{ '/assets/images/kassa-kortingscode.png' | relative_url }})
+
+De code werkt hetzelfde als in de webshop: dezelfde korting, dezelfde voorwaarden en hij telt mee voor *Hoogstens zo
+vaak*. Een unieke code werkt ook op de kassa maar één keer. *Per account* telt alleen als er een klant gekozen is. Is de
+verkoop nog te klein, dan staat er *Geldt vanaf …*; klopt de code niet, dan staat er waarom.
+
+De kortingscode gaat eerst van de prijzen af. Daarna komen de korting per regel en de korting op de hele verkoop, over
+wat er dan over is. Op de kassabon staat *Kortingscode VRIENDEN10* met het bedrag onder het subtotaal, en bij
+[Kassaverkopen](#kassaverkopen) zie je de code per verkoop en hoeveel er die dag met codes af ging.
 
 #### In de wacht
 {: #in-de-wacht }

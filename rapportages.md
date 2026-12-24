@@ -44,6 +44,13 @@ btw-aangifte.
 
 ![Verkoop]({{ '/assets/images/report-sales.png' | relative_url }})
 
+Zijn er [kortingscodes]({{ '/webshop/#kortingscodes' | relative_url }}) gebruikt, of is er op de kassa korting met de
+hand gegeven, dan staat onderaan het blok **Korting**: per kortingscode het aantal bestellingen, de korting en wat die
+bestellingen betaalden. Unieke codes tellen mee bij hun kortingscode. Met een klik op de code zie je de bestellingen.
+De korting zit al in de bedragen erboven: er gaat niets meer af.
+
+![Korting per kortingscode]({{ '/assets/images/report-sales-korting.png' | relative_url }})
+
 ## Herkomst
 
 {: .rechten }

@@ -156,6 +156,35 @@ const SHOTS = [
         await p.type('#dc-per-account', '1');
         await wait(300);
     } },
+    // Voorwaarden and unieke codes in the form (scrolled down), and the sponsors' unique codes
+    { name: 'kortingscode-voorwaarden', url: 'discount-codes', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-new]');
+        await p.waitForSelector('#dc-min-cents', { visible: true });
+        await wait(400);
+        await p.type('#dc-code', 'GEZIN');
+        await p.type('#dc-value', '10');
+        await p.type('#dc-min-cents', '25');
+        await p.type('#dc-min-tickets', '3');
+        await p.evaluate(() => document.querySelector('.modal.show .modal-body').scrollTo(0, 99999));
+        await wait(300);
+    } },
+    { name: 'kortingscode-unieke-codes', url: 'discount-codes', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, `[data-code="${D.discountCodes.sponsor}"] [data-keys]`);
+        await p.waitForSelector('[data-key]', { visible: true });
+        await wait(500);
+    } },
+    // Kortingscode at the kassa: four medals and VRIENDEN10
+    { name: 'kassa-kortingscode', url: 'pos', element: '[data-sale]', before: async (p) => {
+        await clickText(p, 'button', 'Losse verkoop');
+        await click(p, `[data-catalog] [data-add-product="${D.products.medal}"]`);
+        await click(p, `[data-catalog] [data-add-ticket="${D.types.xmas}"]`);
+        await click(p, '[data-code-open]');
+        await p.type('[data-code-input]', 'vrienden10');
+        await click(p, '[data-code-apply]');
+        await p.waitForSelector('[data-code-line]', { visible: true });
+        await wait(500);
+        await p.evaluate(() => window.scrollTo(0, 0));
+    } },
     // Toegang en scannen
     { name: 'checkpoints', url: 'checkpoints' },
     // Scrolled so the progress per day (Voortgang) is in the picture
@@ -253,6 +282,8 @@ const SHOTS = [
     { name: 'screens', url: 'screens' },
     // Rapportages
     { name: 'report-sales', url: 'reports-sales?event_uuid=all' },
+    // Korting per kortingscode (unique codes under their code)
+    { name: 'report-sales-korting', url: 'reports-sales?event_uuid=all', element: '[data-discounts]' },
     { name: 'report-referrals', url: 'reports-referrals?event_uuid=all' },
     { name: 'report-activity', url: 'reports-activity' },
     { name: 'report-scans', url: () => `reports-scans?checkpoint_uuid=${D.checkpoints.start}` },

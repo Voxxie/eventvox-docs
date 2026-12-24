@@ -645,6 +645,13 @@ async function shopAndOrders(t) {
         event_uuids: [state.events.xmas], valid_until: `${day(30)} 23:59:00`, max_uses: 50 } });
     await api('POST', '/discount-codes', { token: t, body: { code: 'ZOMER2026', description: null, percent: 15, on_tickets: true, on_products: false,
         valid_from: `${day(-200)} 00:00:00`, valid_until: `${day(-120)} 23:59:00`, is_active: false } });
+    // From 4 tickets 20% off, and the sponsors' unique codes (each once, half price)
+    await api('POST', '/discount-codes', { token: t, body: { code: 'GROEP4', description: 'Groepskorting', percent: 20, on_tickets: true, on_products: false,
+        min_tickets: 4 } });
+    const sponsorCode = await api('POST', '/discount-codes', { token: t, body: { code: 'SPONSOR', description: 'Sponsorkaart', percent: 50, on_tickets: true,
+        on_products: false, unique_codes: true } });
+    state.discountCodes = { sponsor: sponsorCode.discount_code_uuid };
+    const sponsorKeys = (await api('POST', `/discount-codes/${sponsorCode.discount_code_uuid}/keys`, { token: t, body: { count: 20 } })).keys;
 
     state.orders = [];
     const shopLogin = async (p) => (await api('POST', '/login', { body: { username: p.email, password: PASSWORD, audience: 'shop' }, tenant: null })).token;
@@ -658,7 +665,7 @@ async function shopAndOrders(t) {
         [4, [null], ['w10'], [['medal', 1]], 'shop-paid'],
         [5, [null], ['w5'], [], 'admin'],
         [6, [null], ['w5'], [], 'shop-paid'],
-        [7, [null], ['w10'], [], 'shop-paid'],
+        [7, [null], ['w10'], [], 'shop-paid', 'SPONSOR-KEY-0'],
         [8, [null], ['w5'], [['shirt', 2]], 'shop-paid', 'VRIENDEN10'],
         [9, [null], ['w10'], [], 'admin'],
         [10, [null], ['w5'], [], 'shop-paid'],
@@ -675,7 +682,7 @@ async function shopAndOrders(t) {
         [4, [null], ['xmas'], [], 'shop-paid', 'KERST5'],
         [6, [null], ['xmas'], [], 'shop-paid'],
         [9, [null], ['xmas'], [], 'shop-paid'],
-        [13, [null], ['xmas'], [], 'shop-paid'],
+        [13, [null], ['xmas'], [], 'shop-paid', 'SPONSOR-KEY-1'],
         [16, [null], ['xmas'], [['parking', 1]], 'shop-pending'],
         [18, [null], ['xmas'], [], 'shop-paid'],
         [19, [null], ['xmas'], [], 'shop-paid'],
@@ -698,7 +705,7 @@ async function shopAndOrders(t) {
         if (how === 'admin') {
             order = await api('POST', '/orders', { token: t, body: { user_uuid: state.users[p.email].uuid, paid: true, items } });
         } else {
-            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', referral: referralOf(types, i) ?? undefined, discount_code: code, contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
+            order = await api('POST', '/shop/orders', { token: tokens[b], body: { items, products: prods, payment_method: 'transfer', referral: referralOf(types, i) ?? undefined, discount_code: code?.startsWith('SPONSOR-KEY-') ? sponsorKeys[Number(code.slice(12))] : code, contact: { phone: p.phone || `06-${String(30000000 + b * 1234567).slice(0, 8)}` } } });
             if (how === 'shop-paid' && order.status !== 'paid') await api('POST', `/orders/${order.order_uuid}/pay`, { token: t });
         }
         state.orders.push({ uuid: order.order_uuid, buyer: p.email, how });
