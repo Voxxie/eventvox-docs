@@ -198,14 +198,14 @@ const SHOTS = [
         await p.evaluate(() => document.querySelector('.modal.show .modal-body').scrollTo(0, 99999));
         await wait(300);
     } },
-    { name: 'kortingscode-mailen', url: 'discount-codes', element: '.modal.show .modal-content', before: async (p) => {
-        await click(p, `[data-code="${D.discountCodes.sponsor}"] [data-keys]`);
-        await p.waitForSelector('[data-keys-mail-box] summary', { visible: true });
-        await p.click('[data-keys-mail-box] summary');
-        await click(p, '[data-keys-sponsors]');
-        await wait(600);
-        await p.type('#dc-mail-message', 'Bedankt voor je steun! Met deze code krijg je de halve prijs op je kaarten.');
-        await wait(300);
+    { name: 'mailing-kortingscode', url: () => `mailing?uuid=${D.mailings.sponsorCode}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-send]');
+        await p.waitForSelector('#ms-discount', { visible: true });
+        await p.select('#ms-audience', 'sponsors');
+        await p.evaluate(() => document.querySelector('#ms-audience').dispatchEvent(new Event('change', { bubbles: true })));
+        await p.select('#ms-discount', D.discountCodes.sponsor);
+        await p.evaluate(() => document.querySelector('#ms-discount').dispatchEvent(new Event('change', { bubbles: true })));
+        await wait(1200);
     } },
     { name: 'combinaties', url: 'combinaties' },
     { name: 'combinatie-nieuw', url: 'combinaties', element: '.modal.show .modal-content', before: async (p) => {

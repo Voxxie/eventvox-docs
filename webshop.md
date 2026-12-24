@@ -430,26 +430,14 @@ link naar de bestelling. Een gebruikte code werkt niet nog een keer; verloopt of
 weer. **Unieke codes** aan- of uitzetten kan alleen zolang de code nog niet gebruikt is; uitzetten gooit de gemaakte
 codes weg.
 
-### Unieke codes mailen
+### Kortingscodes mailen
 
-Je kunt de unieke codes ook meteen laten mailen, bijvoorbeeld aan je sponsors. Iedereen krijgt een **eigen code** met
-een link naar de webshop die de code in het mandje zet.
+Een kortingscode mail je met een gewone **mailing** (Communicatie → Mailings). Zet `{kortingscode}` of `{kortingslink}`
+in de tekst en kies bij **Versturen** welke kortingscode. Bij een code met **unieke codes** krijgt iedereen een eigen
+code, die maar één keer werkt. Zo stuur je bijvoorbeeld al je sponsors in één keer hun eigen kaartkorting. Hoe dat
+precies gaat, staat bij [Een kortingscode in een mailing](communicatie.html#kortingscode-in-een-mailing).
 
-1. Open het venster *Unieke codes* met het lijstje-knopje.
-2. Klap **Mailen** open.
-3. Zet bij **Aan** de e-mailadressen, één per regel, eventueel met een naam erachter (*bakkerij@voorbeeld.nl Jan
-   Bakker*). Met **Alle sponsors met een e-mailadres** zet je de adressen van je sponsors erbij.
-4. Schrijf eventueel een eigen **Bericht** en klik op **Versturen**.
-
-![Unieke codes mailen]({{ '/assets/images/kortingscode-mailen.png' | relative_url }})
-
-De mail gaat uit de mailbox van de webshop (Webshop → Instellingen). Zijn er te weinig codes, dan maakt EventVOX er
-vanzelf bij. Wie al eerder een code van deze kortingscode kreeg, wordt overgeslagen, dus per ongeluk twee keer versturen
-geeft niemand twee codes. In de lijst en in de Excel staat per code aan wie hij gemaild is.
-
-{: .let_op }
-Een mailbox mag per uur maar een beperkt aantal mails versturen. Staat er *niet verstuurd*, probeer het dan later nog
-eens met dezelfde adressen: wie al een code heeft, wordt overgeslagen.
+In het venster *Unieke codes* (het lijstje-knopje) en in de Excel staat daarna per code aan wie hij gemaild is.
 
 ### Automatische korting
 

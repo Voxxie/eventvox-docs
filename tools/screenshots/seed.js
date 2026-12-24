@@ -436,6 +436,7 @@ async function communication(t) {
     state.mailings = {
         thanks: await mailing('Bedankt vrijwilligers', 'Bedankt voor je hulp bij de wandelvierdaagse!', '<p>Beste {voornaam},</p><p>Dankzij jou was de wandelvierdaagse weer een feest. Op vrijdag {datum} is de bedankborrel in Café De Vliet.</p><p>Groet, Sanne</p>', state.mailboxes.volunteers),
         xmas: await mailing('Kerstmarkt: praktische info', 'Praktische informatie over de Kerstmarkt', '<p>Beste {voornaam},</p><p>Over een paar weken is de Kerstmarkt. Parkeren kan op het terrein van De Vliet.</p>', state.mailboxes.info),
+        sponsorCode: await mailing('Sponsorkorting', 'Jouw kortingscode {kortingscode}', '<p>Beste {voornaam},</p><p>Bedankt voor je steun! Met jouw eigen code <strong>{kortingscode}</strong> krijg je de halve prijs op je kaarten.</p><p><a href="{kortingslink}">Bestel je kaarten</a></p>', state.mailboxes.info),
         news: await mailing('Nieuwsbrief', 'Nieuws van Stichting Vlietdorp Evenementen', '<p>Beste {voornaam},</p><p>Hier is het laatste nieuws van de stichting.</p>', state.mailboxes.info),
     };
 

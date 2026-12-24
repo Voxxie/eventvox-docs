@@ -96,6 +96,26 @@ EventVOX telt de ontvangers vooraf en waarschuwt als een placeholder voor deze o
 `{event}` in een mailing aan een rol). Met **Bekijk wie** zie je precies wie de mailing krijgt (naam en
 e-mailadres, met een zoekveld), en wie hem niet krijgt omdat er geen e-mailadres bekend is. Met **Versturen vanaf** plan je de verzending voor later.
 
+### Een kortingscode in een mailing
+{: #kortingscode-in-een-mailing }
+
+Met **Invoegen** zet je ook `{kortingscode}` en `{kortingslink}` in het onderwerp of de tekst. `{kortingslink}` is een
+link naar de webshop die de code meteen in het mandje zet; die kun je ook achter een knop zetten. Bij **Versturen** kies
+je dan welke [kortingscode](webshop.html#kortingscodes):
+
+- een **gewone code**: iedereen krijgt dezelfde code;
+- een code met **unieke codes**: iedereen krijgt een **eigen code** die één keer werkt. Zijn er te weinig, dan maakt
+  EventVOX er vanzelf bij. Wie al eerder een code van deze kortingscode kreeg, krijgt dezelfde opnieuw, dus een mailing
+  nog een keer sturen geeft niemand een tweede code.
+
+![Een mailing met een kortingscode versturen]({{ '/assets/images/mailing-kortingscode.png' | relative_url }})
+
+Bij Kortingscodes zie je in het venster *Unieke codes* wie welke code kreeg en of hij al gebruikt is.
+
+{: .tip }
+Met **Test naar mij** zie je `{kortingscode}` en `{kortingslink}` nog als tekst staan: de echte code wordt pas bij het
+versturen gekozen.
+
 ### Wat er verstuurd is
 
 Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke 5 minuten een deel. Open een
