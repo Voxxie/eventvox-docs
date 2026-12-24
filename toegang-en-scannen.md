@@ -229,6 +229,28 @@ wachtrij, en bij een apparaat met een batterij (zoals een Zebra) het **batterijn
 hij bijna leeg is). Steek je de lader erin of eruit, dan zie je dat binnen een paar seconden. Op de pagina van een terminal wijzig je hem, of trek je hem in (het apparaat stopt meteen en wist zijn
 gegevens).
 
+### Een toestel vervangen {: #toestel-vervangen }
+
+Is de SD-kaart van een Pi kapot, heeft een Zebra een fabrieksreset gehad of zet je een ander toestel neer? Dan toont het
+nieuwe toestel een nieuwe koppelcode. Koppel het dan niet als nieuwe terminal, maar laat het de oude terminal
+**overnemen**:
+
+1. Open de pagina van de oude terminal en klik op **Vervangen**. Of klik op **Terminal koppelen**, typ de code en kies
+   onder de code **Vervang die terminal**; kies dan welke terminal het nieuwe toestel overneemt (offline en ingetrokken
+   terminals staan bovenaan).
+2. Typ de code van het scherm van het nieuwe toestel en klik op **Vervangen**.
+
+De terminal houdt zijn naam, soort, checkpoints, groep, kiosk-instellingen en geschiedenis; het nieuwe toestel haalt ze
+binnen een minuut op. Een ingetrokken terminal wordt weer actief. Het oude toestel werkt daarna niet meer.
+[Bonprinters](#bonprinters) blijven met hun instellingen staan: de nieuwe Pi meldt ze vanzelf.
+
+{: .info }
+Had het oude toestel nog scans die niet verstuurd waren (de **wachtrij** in de lijst), dan zijn die weg met het oude
+toestel. EventVOX zegt dat bij het vervangen.
+
+Voor een Pi met een nieuwe SD-kaart: zet eerst EventVOX-Pi op de kaart (zie hieronder) en geef hem internet, bijvoorbeeld
+met een netwerkkabel of de wifi-instelling in Raspberry Pi Imager.
+
 ### Scannen met de camera
 
 Heeft een handscanner of tablet (Zebra, Sunmi) geen eigen barcodescanner, dan scant de terminal met de achtercamera.
