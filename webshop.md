@@ -391,9 +391,22 @@ je het leeg (**Algemeen**), dan hoort het bij elk evenement, zoals een tas of ee
 
 Met **Categorie** deel je de producten in, bijvoorbeeld *Drinken*, *Eten* of *Bonnen*. In de kassa staat dan boven
 de producten een knop per categorie, zodat een lange lijst overzichtelijk blijft (zie
-[Productcategorieën]({{ '/deelnemers-en-bestellingen/#productcategorieen' | relative_url }})). Typ een nieuwe naam of kies
-er een die je al gebruikt. In de lijst met producten staat de categorie bij de naam, en met zoeken vind je alle
-producten van een categorie.
+[Productcategorieën]({{ '/deelnemers-en-bestellingen/#productcategorieen' | relative_url }})). Ook in de webshop staan de
+producten dan onder een kopje per categorie, en die zonder categorie onder *Overig*. In de lijst met producten staat de
+categorie bij de naam, en met zoeken vind je alle producten van een categorie.
+
+Een product kan in meer dan één categorie staan, bijvoorbeeld *Bier* onder *Drinken* en onder *Actie*: vink ze allebei
+aan. Het staat dan in de kassa onder beide knoppen en in de webshop onder beide kopjes.
+
+Je kiest de categorieën uit een vaste lijst die je zelf beheert. Klik bovenaan bij Producten op **Categorieën**:
+
+- **Toevoegen**: typ de naam en klik op *Toevoegen*. Elke naam kan maar één keer.
+- **Volgorde**: met de pijltjes omhoog en omlaag. In deze volgorde staan de knoppen in de kassa en de kopjes in de webshop.
+- **Hernoemen**: met het potlood. De producten houden hun categorie.
+- **Verwijderen**: met de prullenbak, en nog een keer klikken om het te bevestigen. De producten staan er daarna niet
+  meer in; hebben ze geen andere categorie, dan staan ze onder *Overig*.
+
+Bij elke categorie zie je hoeveel producten erin zitten.
 
 Met **Barcode** geef je een product een barcode, zodat je het in de kassa kunt scannen (zie
 [Producten scannen]({{ '/deelnemers-en-bestellingen/#producten-scannen' | relative_url }})):

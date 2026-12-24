@@ -285,8 +285,11 @@ Verkoop je veel producten, deel ze dan in met een **Categorie** in het product, 
 per categorie:
 
 - **Alles**: alle producten (zo opent de kassa);
-- een **categorie**: alleen de producten daarvan;
+- een **categorie**: alleen de producten daarin (een product in twee categorieën staat onder beide);
 - **Overig**: de producten zonder categorie (alleen als die er zijn).
+
+De knoppen staan in de volgorde die je bij **Categorieën** instelt (zie
+[Producten]({{ '/webshop/#producten' | relative_url }})); een categorie zonder producten krijgt geen knop.
 
 Een product dat al in de verkoop zit, blijft erin als je van categorie wisselt. Een gescande barcode werkt altijd, welke
 categorie er ook gekozen is.
