@@ -91,7 +91,8 @@ Klik op **Versturen** en kies wie hem krijgen:
 - **één persoon**;
 - wie een **vragenlijst nog niet heeft ingevuld**;
 - de kopers met een **openstaande bestelling**: een bestelling in de webshop die nog betaald moet worden, van alle
-  events of van één event. Handig als herinnering om te betalen;
+  events of van één event. Handig als herinnering om te betalen. Wil je dat vanzelf, één keer per bestelling? Zet dan
+  de notificatie *Betaalherinnering* aan (zie [Notificaties]({{ '/communicatie/#notificaties' | relative_url }}));
 - de **kopers van een product**, bijvoorbeeld iedereen met een parkeerkaart (betaald, in de webshop of op de kassa
   met een account);
 - de **leden van een abonnement**: de accounts van de deelnemers met dat abonnement. Bij *Lidmaatschap* kies je wie
@@ -150,6 +151,27 @@ versturen gekozen.
 Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke 5 minuten een deel. Open een
 verzending voor de berichten met hun status, en gebruik **Mislukte opnieuw** of **Wachtende annuleren**. Een geplande
 verzending kun je naar een **ander moment** zetten of **nu versturen**.
+
+### Teruggekomen mail
+
+Komt een mailing niet aan, dan houdt EventVOX dat bij. Dat gebeurt op twee manieren:
+
+- de mailserver **weigert het adres meteen**, bijvoorbeeld omdat het niet bestaat;
+- er komt later een **bounce-melding** binnen in de mailbox waarvan de mailing verstuurd is ("Undelivered Mail
+  Returned to Sender"). EventVOX leest die meldingen alleen als de mailbox gecontroleerd wordt (zie
+  [Mailboxen]({{ '/communicatie/#mailboxen' | relative_url }})). Het bericht krijgt dan de status **Teruggekomen**.
+
+Bestaat een adres niet, dan slaan volgende mailings het meteen over. Werkte het tijdelijk niet (bijvoorbeeld een volle
+mailbox), dan pas na drie keer op verschillende dagen. Bij **Versturen** zie je hoeveel mensen daardoor worden
+overgeslagen, en bij *Bekijk wie* hun namen.
+
+Het tabblad **Teruggekomen** toont alle adressen met wat er gebeurde. Heeft iemand zijn adres hersteld of een nieuw
+adres opgegeven? Klik op **Vrijgeven**, dan proberen mailings het weer. Berichten over tickets en bestellingen gaan
+altijd gewoon uit.
+
+{: .tip }
+Een adres dat steeds terugkomt, schaadt de naam van je mailbox bij spamfilters. Door het over te slaan komen je andere
+mails beter aan.
 
 ## Nieuws
 
