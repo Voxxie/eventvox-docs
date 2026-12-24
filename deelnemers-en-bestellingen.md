@@ -243,10 +243,29 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
    100 euro), of je typt het bij *Ontvangen*. Het **wisselgeld** staat groot in groen; is er te weinig gegeven, dan
    staat er in rood *Nog …*. **Pin** betekent dat de klant op een eigen pinapparaat heeft betaald; EventVOX ziet die
    betaling niet zelf.
+   Heeft de klant niet genoeg contant? Zie [Contant + pin](#contant-en-pin).
 4. **Afrekenen** (bij Pin op terminal: **Pinnen op terminal**). Daarna print je de **kassabon** of de tickets, zoals
    ingesteld bij [Kassa-instellingen](#kassa-instellingen).
 
 De verkoop staat daarna als gewone, betaalde bestelling bij **Bestellingen**, met als bron *Kassa*.
+
+#### Contant + pin
+{: #contant-en-pin }
+
+Betaalt de klant een deel contant en de rest met de pin, dan reken je dat af als één verkoop:
+
+1. Kies **Contant** en vul bij *Ontvangen* in wat de klant contant geeft. Er staat in rood *Nog …*.
+2. Tik op **Rest € … pinnen**. Werk je met een Mollie-terminal, dan heet de knop **Rest € … op de terminal**.
+3. Je ziet hoeveel er contant ontvangen is en hoeveel er met de pin moet. Met *Toch niet splitsen* ga je terug.
+4. Bij **Pin**: pin de rest op je eigen pinapparaat en tik op **Afrekenen** als het betaald is. Bij **Pin op terminal**:
+   tik op **€ … pinnen op terminal**. Alleen de rest komt op de terminal.
+
+Op de kassabon staan *Contant* en *Pin* elk met hun eigen bedrag. Bij [Kas tellen](#kas-tellen) telt alleen het contante
+deel mee, en in het dagoverzicht staat de verkoop als *Contant + pin*.
+
+{: .info }
+Zie je de knop **Rest € … pinnen** niet? Dan heeft de kassa geen Pin of Pin op terminal, of is de klant genoeg contant
+gegeven.
 
 ### Kassa op een tablet of telefoon
 
@@ -278,7 +297,8 @@ kas klopt.
 
 1. **Bij het openen**: tik op **Kas** en vul het **wisselgeld** in dat in de la zit.
 2. Verkoop zoals altijd. Bij **Kas** zie je hoeveel er **contant verkocht** is en hoeveel er dus **in de la** hoort te
-   zitten (wisselgeld + contante verkopen; teruggedraaide verkopen tellen niet mee).
+   zitten (wisselgeld + contante verkopen; teruggedraaide verkopen tellen niet mee; bij
+   [Contant + pin](#contant-en-pin) alleen het contante deel).
 3. **Bij het sluiten**: tik op **Kas**, vul in wat je **geteld** hebt en eventueel een notitie, en sla op.
 4. Je ziet *De kas klopt*, *€ … te veel* of *€ … te weinig*.
 
@@ -434,7 +454,9 @@ verschil, zie [Kas openen en tellen](#kas-tellen)), en de omzet per betaalwijze 
   EventVOX zegt hoe het geld terug moet:
   - **Contant**: geef het bedrag contant terug;
   - **Pin**: betaal terug via je eigen pinapparaat;
-  - **Pin op terminal**: EventVOX stort het via Mollie terug op de kaart van de klant.
+  - **Pin op terminal**: EventVOX stort het via Mollie terug op de kaart van de klant;
+  - **Contant + pin**: geef het contante deel contant terug; het pindeel betaal je terug via je pinapparaat, of het gaat
+    vanzelf via Mollie terug als het op de terminal betaald is.
 
 Terugdraaien kan alleen met het recht `pos:update`{: .recht } (Kassa wijzigen), en niet als een ticket van de verkoop al
 gescand is (*Gescand*). Een teruggedraaide verkoop blijft in de lijst staan als *Teruggedraaid*.
