@@ -371,6 +371,59 @@ terwijl de bestelling na de tijd bij *Bij online betalen* al vervallen is. Dat g
 Betaalmethodes wijzigen vraagt naast het recht op de webshop ook het recht **Betaalinstellingen**. Iedereen met dat
 recht krijgt een mail bij elke wijziging.
 
+## Kortingscodes
+
+{: .rechten }
+**Rechten:** `discount_codes:read`{: .recht } om ze te zien; `discount_codes:create`{: .recht } `discount_codes:update`{: .recht } `discount_codes:delete`{: .recht } om ze te beheren. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Met een **kortingscode** geef je kopers in de webshop korting, bijvoorbeeld *VRIENDEN10* voor de vrienden van je
+vereniging of een vroegboekkorting voor één evenement. Ga naar **Verkoop → Kortingscodes**.
+
+![Kortingscodes]({{ '/assets/images/kortingscodes.png' | relative_url }})
+
+De lijst toont per code de korting, waarvoor hij geldt, hoe lang, hoe vaak hij is gebruikt en hoeveel korting dat bij
+betaalde bestellingen heeft gegeven. Met het mandje-knopje zie je de bestellingen met die code.
+
+### Een kortingscode maken
+
+1. Klik op **Nieuwe code**.
+2. Vul de **Code** in die kopers intypen: letters, cijfers, `-` en `_`. Hoofdletters maken niet uit.
+3. Vul eventueel een **Omschrijving** in. De koper ziet die in het mandje.
+4. Kies bij **Korting** een **Percentage** (bijvoorbeeld *10*) of een **Bedrag** (bijvoorbeeld *5,00*). Een bedrag gaat
+   één keer van de hele bestelling af, niet per ticket.
+5. Kies bij **Geldt voor** of de code geldt voor **Tickets** en/of **Producten**. Bij tickets kies je alle evenementen
+   of één evenement; haal daar de vinkjes weg bij tickettypes die geen korting krijgen.
+6. Vul eventueel **Geldig vanaf** en **Geldig tot en met** in, en hoe vaak de code mag worden gebruikt: **Hoogstens zo
+   vaak** (in totaal) en **Per account**. Leeg is onbeperkt.
+7. Klik op **Maken**.
+
+![Een kortingscode maken]({{ '/assets/images/kortingscode-nieuw.png' | relative_url }})
+
+### Wat de koper ziet
+
+Staat er minstens één code aan, dan staat in het mandje van de webshop **Heb je een kortingscode?**. De koper typt de
+code in en tikt op **Toepassen**. De korting staat dan meteen in het mandje, en het totaal is lager.
+
+![Een kortingscode in het mandje]({{ '/assets/images/shop-kortingscode.png' | relative_url }})
+
+Klopt de code niet, dan zegt de webshop waarom: de code bestaat niet, is nog niet geldig, is verlopen, is op, of de
+koper heeft hem al gebruikt. Geldt de code niet voor wat in het mandje zit, dan staat dat er ook. Wie vaak een
+verkeerde code probeert, moet een uur wachten.
+
+### Goed om te weten
+
+- De korting gaat af van de tickets en producten waarvoor de code geldt, **nooit van de administratiekosten**.
+- Op de bestelling staat de code met de korting. De prijzen van de tickets en producten zijn na korting, dus de btw,
+  de factuur en terugbetalen kloppen vanzelf.
+- **Hoe vaak** telt bestellingen die wachten op betaling en betaalde bestellingen. Verloopt een bestelling of wordt hij
+  geannuleerd, dan telt hij niet meer mee.
+- Een code die al is gebruikt, kun je niet weggooien en de code zelf niet meer wijzigen. Zet hem uit met **Aan** als hij
+  niet meer mag; de korting en de geldigheid kun je wel aanpassen.
+
+{: .tip }
+Een kortingscode werkt voor iedereen die hem kent. Wil je dat alleen leden korting krijgen? Gebruik dan een tickettype
+*Alleen voor leden van* (zie [Abonnementen](#abonnementen)).
+
 ## Producten
 
 {: .rechten }

@@ -97,7 +97,8 @@ per bestelling het aantal tickets en producten, het kanaal en de herkomst; die g
 met [btw]({{ '/webshop/#btw' | relative_url }}), dan krijgt de Excel per bestelling ook de btw: excl. btw en btw voor 21%
 en 9%, de bedragen tegen 0%, vrijgesteld en zonder tarief (verkocht voordat btw aan stond), en de btw totaal. Dat is de btw
 na wat er is terugbetaald, zoals bij de bestelling zelf. Het filter staat in het adres, dus een gefilterde lijst kun je
-delen.
+delen. Is er met een [kortingscode]({{ '/webshop/#kortingscodes' | relative_url }}) besteld, dan staan de code en de
+korting in de kolom *Kortingscode* (ook in de Excel); vanuit **Kortingscodes** zie je alle bestellingen met één code.
 
 ![Bestellingen]({{ '/assets/images/orders.png' | relative_url }})
 
@@ -108,6 +109,7 @@ Open een bestelling voor de details:
 - de **koper**, met zijn **adres en telefoonnummers** zoals ze waren bij het bestellen (ook bij de kassa en bij
   uitgeven), het totaal, het **kanaal** (webshop, kassa of beheer) en, als de koper via een link met een bron kwam, de
   **herkomst** met de naam van de bron (zie [Bronnen]({{ '/evenementen-en-tickets/#bronnen-waar-komen-de-bestellingen-vandaan' | relative_url }})); klik erop voor alle bestellingen via die bron;
+- de **kortingscode** met de korting, als de koper er een gebruikte; klik erop voor alle bestellingen met die code;
 - de **betalingen** (handmatig of online, met de status);
 - de **tickets** en producten, met de PDF van de hele bestelling; af te halen producten geef je hier ook af (zie
   [Productuitgifte]({{ '/webshop/#productuitgifte' | relative_url }}));
@@ -294,9 +296,20 @@ de gewone prijzen, het subtotaal, de korting met de reden en het totaal. De kort
 verdeeld, zodat de btw, terugbetalen per regel en de factuur kloppen. Bij [Kassaverkopen](#kassaverkopen) zie je de
 korting per verkoop en hoeveel korting er die dag is gegeven.
 
+**Korting op één regel**: tik in de verkoop op de regel, net als voor het [aantal](#aantal). Onder het numpad staat
+*Korting op deze regel*: kies **10%**, **15%**, **25%**, **50%** of **100%** en tik op **OK**. Met **Geen** haal je de
+korting weer weg. Bij tickets geldt de korting voor alle tickets van dat soort in de verkoop.
+
+![Korting op één regel]({{ '/assets/images/kassa-korting-regel.png' | relative_url }})
+
+De regel toont de oude prijs doorgestreept, de nieuwe prijs en *Korting 25%*. Geef je daarna ook korting op de hele
+verkoop, dan gaat die af van wat er na de korting per regel over is.
+
+![Een regel met korting]({{ '/assets/images/kassa-korting-regel-verkoop.png' | relative_url }})
+
 {: .info }
-Zie je de knop **Korting** niet? Dan heb je het recht Kassa wijzigen niet. Een kassamedewerker met alleen Kassa
-gebruiken kan geen korting geven.
+Zie je de knop **Korting** niet, of de kortingsknoppen in het numpad niet? Dan heb je het recht Kassa wijzigen niet. Een
+kassamedewerker met alleen Kassa gebruiken kan geen korting geven.
 
 #### In de wacht
 {: #in-de-wacht }

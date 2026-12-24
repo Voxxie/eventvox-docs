@@ -120,6 +120,42 @@ const SHOTS = [
         await p.type('[data-received]', '20');
         await p.evaluate(() => { document.activeElement.blur(); window.scrollTo(0, 0); });
     } },
+    // Korting per regel: a rondje medailles with 25% off on that line, then the whole sale
+    { name: 'kassa-korting-regel', url: 'pos', element: '.modal.show .modal-content', before: async (p) => {
+        await clickText(p, 'button', 'Losse verkoop');
+        await click(p, `[data-catalog] [data-add-product="${D.products.medal}"]`);
+        await click(p, `[data-sale] .pos-line-tap[data-qty-product="${D.products.medal}"]`);
+        await click(p, '[data-numpad-key="4"]');
+        await click(p, '[data-numpad-discount="25"]');
+        await wait(400);
+    } },
+    { name: 'kassa-korting-regel-verkoop', url: 'pos', element: '[data-sale]', before: async (p) => {
+        await clickText(p, 'button', 'Losse verkoop');
+        await click(p, `[data-catalog] [data-add-product="${D.products.medal}"]`);
+        await click(p, `[data-catalog] [data-add-ticket="${D.types.xmas}"]`);
+        await click(p, `[data-sale] .pos-line-tap[data-qty-product="${D.products.medal}"]`);
+        await click(p, '[data-numpad-key="4"]');
+        await click(p, '[data-numpad-discount="25"]');
+        await wait(400);
+        await click(p, '[data-numpad-ok]');
+        await wait(1200);
+        await p.evaluate(() => window.scrollTo(0, 0));
+    } },
+    // Kortingscodes: the list, and a new code for the Kerstmarkt's tickets
+    { name: 'kortingscodes', url: 'discount-codes' },
+    { name: 'kortingscode-nieuw', url: 'discount-codes', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-new]');
+        await p.waitForSelector('#dc-code', { visible: true });
+        await wait(400);
+        await p.type('#dc-code', 'LEDEN15');
+        await p.type('#dc-description', 'Ledenkorting');
+        await p.type('#dc-value', '15');
+        await p.select('#dc-event', D.events.xmas);
+        await p.waitForSelector('[data-dc-type]', { visible: true });
+        await p.click('#dc-products');
+        await p.type('#dc-per-account', '1');
+        await wait(300);
+    } },
     // Toegang en scannen
     { name: 'checkpoints', url: 'checkpoints' },
     // Scrolled so the progress per day (Voortgang) is in the picture
@@ -243,6 +279,18 @@ const SHOTS = [
     { name: 'shop-buyer-tickets', who: 'lucas', url: () => `buy?event=${D.events.xmas}`, before: async (p) => {
         await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
         await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await wait(500);
+    } },
+    // A kortingscode in the cart: two Kerstmarkt cards and KERST5
+    { name: 'shop-kortingscode', who: 'lucas', url: () => `buy?event=${D.events.xmas}`, element: '[data-cart]', viewport: { width: 420, height: 900 }, before: async (p) => {
+        await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await wait(300);
+        await p.evaluate(() => document.querySelector('[data-cart-toggle]')?.click());
+        await click(p, '[data-code-open]');
+        await p.type('[data-code-input]', 'kerst5');
+        await click(p, '[data-code-apply]');
+        await p.waitForSelector('[data-code-line]', { visible: true });
         await wait(500);
     } },
     // Aanbod: what a visitor without an account sees
