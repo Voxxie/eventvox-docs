@@ -395,9 +395,50 @@ betaalde bestellingen heeft gegeven. Met het mandje-knopje zie je de bestellinge
    of één evenement; haal daar de vinkjes weg bij tickettypes die geen korting krijgen.
 6. Vul eventueel **Geldig vanaf** en **Geldig tot en met** in, en hoe vaak de code mag worden gebruikt: **Hoogstens zo
    vaak** (in totaal) en **Per account**. Leeg is onbeperkt.
-7. Klik op **Maken**.
+7. Vul eventueel **Voorwaarden** in (zie hieronder) en zet **Unieke codes** aan als elke koper een eigen code krijgt.
+8. Klik op **Maken**.
 
 ![Een kortingscode maken]({{ '/assets/images/kortingscode-nieuw.png' | relative_url }})
+
+### Voorwaarden
+
+Met **Vanaf bedrag** en **Vanaf aantal tickets** geeft een code alleen korting als de bestelling groot genoeg is,
+bijvoorbeeld *10% vanaf € 25* of *20% vanaf 4 tickets*. Alleen wat onder de code valt telt mee: geldt de code alleen voor
+de tickets van de Kerstmarkt, dan tellen andere tickets en de administratiekosten niet. Vul je beide in, dan moet de
+bestelling aan allebei voldoen.
+
+![Voorwaarden en unieke codes]({{ '/assets/images/kortingscode-voorwaarden.png' | relative_url }})
+
+Is de bestelling nog te klein, dan staat de code wel in het mandje, met *Geldt vanaf € 25,00.* en zonder korting. Komt
+er genoeg bij, dan gaat de korting er vanzelf af. In de lijst staat onder de korting *Vanaf …*.
+
+### Unieke codes
+
+Wil je dat elke code maar **één keer** werkt, bijvoorbeeld een kaart voor elke sponsor of vrijwilliger, zet dan
+**Unieke codes** aan. De code zelf (bijvoorbeeld *SPONSOR*) is dan alleen de naam en werkt niet in de webshop.
+
+1. Maak de code met **Unieke codes** aan en klik op **Maken**. Het venster *Unieke codes* gaat meteen open.
+2. Vul bij **Erbij maken** in hoeveel codes je nodig hebt (1 tot 1000 per keer) en klik op **Maken**. Elke code is de
+   naam, een streepje en 8 tekens, zoals *SPONSOR-K7M3QX9P*. Letters en cijfers die op elkaar lijken (0 en O, 1 en I
+   en L) zitten er niet in.
+3. Klik op **Excel** voor een lijst met per code de link naar de webshop. Die kun je doorsturen of laten drukken.
+
+![Unieke codes]({{ '/assets/images/kortingscode-unieke-codes.png' | relative_url }})
+
+Later open je dit venster met het lijstje-knopje in de lijst. Je ziet welke codes gebruikt zijn, wanneer, en met een
+link naar de bestelling. Een gebruikte code werkt niet nog een keer; verloopt of annuleer je de bestelling, dan werkt hij
+weer. **Unieke codes** aan- of uitzetten kan alleen zolang de code nog niet gebruikt is; uitzetten gooit de gemaakte
+codes weg.
+
+### De code in een link
+
+Met het link-knopje (**Link kopiëren**) in de lijst krijg je een link naar de webshop met de code erin, bijvoorbeeld
+`…/shop/?t=…&code=VRIENDEN10`. Wie die link opent, heeft de code meteen in het mandje en hoeft niets over te typen. Zet
+de link in een nieuwsbrief, op een flyer (als QR-code) of in een mail aan je vrienden. In de Excel van de unieke codes
+staat zo'n link bij elke code.
+
+De webshop onthoudt de code tot de koper hem gebruikt in een bestelling of uit het mandje haalt. Werkt de code niet
+(meer), dan staat hij in het veld met de reden.
 
 ### Wat de koper ziet
 
@@ -406,8 +447,8 @@ code in en tikt op **Toepassen**. De korting staat dan meteen in het mandje, en 
 
 ![Een kortingscode in het mandje]({{ '/assets/images/shop-kortingscode.png' | relative_url }})
 
-Klopt de code niet, dan zegt de webshop waarom: de code bestaat niet, is nog niet geldig, is verlopen, is op, of de
-koper heeft hem al gebruikt. Geldt de code niet voor wat in het mandje zit, dan staat dat er ook. Wie vaak een
+Klopt de code niet, dan zegt de webshop waarom: de code bestaat niet, is nog niet geldig, is verlopen, is op, de
+bestelling is te klein, of de koper heeft hem (of die unieke code) al gebruikt. Geldt de code niet voor wat in het mandje zit, dan staat dat er ook. Wie vaak een
 verkeerde code probeert, moet een uur wachten.
 
 ### Goed om te weten
@@ -419,6 +460,9 @@ verkeerde code probeert, moet een uur wachten.
   geannuleerd, dan telt hij niet meer mee.
 - Een code die al is gebruikt, kun je niet weggooien en de code zelf niet meer wijzigen. Zet hem uit met **Aan** als hij
   niet meer mag; de korting en de geldigheid kun je wel aanpassen.
+- Dezelfde codes werken ook op de [kassa]({{ '/deelnemers-en-bestellingen/#kortingscode-op-de-kassa' | relative_url }}),
+  met dezelfde regels; ze tellen samen. Bij [Rapportages → Verkoop]({{ '/rapportages/#verkoop' | relative_url }}) zie je
+  per code hoeveel bestellingen en korting.
 
 {: .tip }
 Een kortingscode werkt voor iedereen die hem kent. Wil je dat alleen leden korting krijgen? Gebruik dan een tickettype
