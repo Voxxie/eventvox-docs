@@ -90,17 +90,88 @@ Klik op **Versturen** en kies wie hem krijgen:
   `{event_locatie}` worden dan ook ingevuld;
 - **één persoon**;
 - wie een **vragenlijst nog niet heeft ingevuld**;
+- de kopers met een **openstaande bestelling**: een bestelling in de webshop die nog betaald moet worden, van alle
+  events of van één event. Handig als herinnering om te betalen. Wil je dat vanzelf, één keer per bestelling? Zet dan
+  de notificatie *Betaalherinnering* aan (zie [Notificaties]({{ '/communicatie/#notificaties' | relative_url }}));
+- de **kopers van een product**, bijvoorbeeld iedereen met een parkeerkaart (betaald, in de webshop of op de kassa
+  met een account);
+- de **leden van een abonnement**: de accounts van de deelnemers met dat abonnement. Bij *Lidmaatschap* kies je wie
+  het nu heeft, of wie het had en niet verlengde;
 - de **sponsoren** van een jaar (eventueel per status en pakket), met het vinkje *dit is de sponsorbrief*.
+
+Bij de **ticketkopers van een event** kies je verder:
+
+- **Aanwezig**: iedereen met een ticket, alleen **wie er was** (een ticket is gescand) of alleen **wie niet kwam**
+  (geen van zijn tickets is gescand). Zo bedank je de bezoekers, of stuur je wie niet kwam een kortingscode voor de
+  volgende keer;
+- **Tickettypes**: vink een of meer types aan, bijvoorbeeld alleen de VIP's. Niets aangevinkt: alle types;
+- **Nog geen ticket voor**: een ander event (het event dat je al koos staat er niet bij), bijvoorbeeld de editie van dit jaar. Kies je bij *Event* de editie van
+  vorig jaar en hier die van dit jaar, dan krijgen alleen de oud-kopers die nog geen ticket hebben de mailing.
+
+Bij elke keuze behalve *één persoon* en de *sponsoren* staat ook **Alleen wie nieuws wil ontvangen**: dan krijgen
+alleen de accounts de mailing die in de webshop het vinkje *Ik wil nieuws van de organisatie ontvangen* aanzetten
+(zie [Een account in de webshop]({{ '/webshop/#een-account-in-de-webshop' | relative_url }})). Gebruik dit voor
+reclame, zoals een kortingscode of een nieuw event; een praktisch bericht over een event waar iemand een ticket voor
+heeft, mag naar iedereen.
+
+Met *Alleen wie nieuws wil ontvangen* komt onderaan de mail vanzelf een regel met een link **Geen nieuws meer
+ontvangen**. Wie daarop klikt, zet het vinkje uit zonder in te loggen. Wil je de link zelf ergens in de tekst? Zet dan
+`{afmeldlink}` in de mailing (via **Invoegen**); dan komt de regel onderaan niet. Mailprogramma's zoals Gmail tonen bij
+zo'n mailing ook hun eigen knop om je af te melden; die doet hetzelfde.
+
+![Mailing versturen aan de wandelaars van de 10 km die er waren en nog geen ticket hebben voor het Zomerfeest]({{ '/assets/images/mailing-filters.png' | relative_url }})
 
 EventVOX telt de ontvangers vooraf en waarschuwt als een placeholder voor deze ontvangers leeg blijft (bijvoorbeeld
 `{event}` in een mailing aan een rol). Met **Bekijk wie** zie je precies wie de mailing krijgt (naam en
 e-mailadres, met een zoekveld), en wie hem niet krijgt omdat er geen e-mailadres bekend is. Met **Versturen vanaf** plan je de verzending voor later.
+
+### Een kortingscode in een mailing
+{: #kortingscode-in-een-mailing }
+
+Met **Invoegen** zet je ook `{kortingscode}` en `{kortingslink}` in het onderwerp of de tekst. `{kortingslink}` is een
+link naar de webshop die de code meteen in het mandje zet; die kun je ook achter een knop zetten. Dat werkt bij elke keuze
+onder **Naar**: een rol, de ticketkopers van een event, de vrijwilligers, één persoon of de sponsoren. Bij **Versturen**
+kies je dan welke [kortingscode]({{ '/webshop/#kortingscodes' | relative_url }}):
+
+- een **gewone code**: iedereen krijgt dezelfde code;
+- een code met **unieke codes**: iedereen krijgt een **eigen code** die één keer werkt. Zijn er te weinig, dan maakt
+  EventVOX er vanzelf bij. Wie al eerder een code van deze kortingscode kreeg, krijgt dezelfde opnieuw, dus een mailing
+  nog een keer sturen geeft niemand een tweede code.
+
+![Een mailing met een kortingscode versturen]({{ '/assets/images/mailing-kortingscode.png' | relative_url }})
+
+Bij Kortingscodes zie je in het venster *Unieke codes* wie welke code kreeg en of hij al gebruikt is.
+
+{: .tip }
+Met **Test naar mij** zie je `{kortingscode}` en `{kortingslink}` nog als tekst staan: de echte code wordt pas bij het
+versturen gekozen.
 
 ### Wat er verstuurd is
 
 Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke 5 minuten een deel. Open een
 verzending voor de berichten met hun status, en gebruik **Mislukte opnieuw** of **Wachtende annuleren**. Een geplande
 verzending kun je naar een **ander moment** zetten of **nu versturen**.
+
+### Teruggekomen mail
+
+Komt een mailing niet aan, dan houdt EventVOX dat bij. Dat gebeurt op twee manieren:
+
+- de mailserver **weigert het adres meteen**, bijvoorbeeld omdat het niet bestaat;
+- er komt later een **bounce-melding** binnen in de mailbox waarvan de mailing verstuurd is ("Undelivered Mail
+  Returned to Sender"). EventVOX leest die meldingen alleen als de mailbox gecontroleerd wordt (zie
+  [Mailboxen]({{ '/communicatie/#mailboxen' | relative_url }})). Het bericht krijgt dan de status **Teruggekomen**.
+
+Bestaat een adres niet, dan slaan volgende mailings het meteen over. Werkte het tijdelijk niet (bijvoorbeeld een volle
+mailbox), dan pas na drie keer op verschillende dagen. Bij **Versturen** zie je hoeveel mensen daardoor worden
+overgeslagen, en bij *Bekijk wie* hun namen.
+
+Het tabblad **Teruggekomen** toont alle adressen met wat er gebeurde. Heeft iemand zijn adres hersteld of een nieuw
+adres opgegeven? Klik op **Vrijgeven**, dan proberen mailings het weer. Berichten over tickets en bestellingen gaan
+altijd gewoon uit.
+
+{: .tip }
+Een adres dat steeds terugkomt, schaadt de naam van je mailbox bij spamfilters. Door het over te slaan komen je andere
+mails beter aan.
 
 ## Nieuws
 

@@ -330,6 +330,36 @@ De kortingscode gaat eerst van de prijzen af. Daarna komen de korting per regel 
 wat er dan over is. Op de kassabon staat *Kortingscode VRIENDEN10* met het bedrag onder het subtotaal, en bij
 [Kassaverkopen](#kassaverkopen) zie je de code per verkoop en hoeveel er die dag met codes af ging.
 
+Een [automatische korting]({{ '/webshop/#automatische-korting' | relative_url }}) werkt ook op de kassa: zodra de verkoop
+aan de voorwaarden voldoet, staat hij er vanzelf bij als regel *(automatisch)*. Is de verkoop nog te klein, dan staat er
+wat er nodig is. Vult de klant ook een code in, dan telt de hoogste van de twee.
+
+#### Combinaties
+{: #combinaties }
+
+Met een **combinatie** verkoop je tickets en producten samen voor één prijs, zoals *entree + parkeerkaart voor € 7,50*.
+Op de kassa staat elke combinatie als knop bovenaan, onder **Combinaties**.
+
+![Combinaties op de kassa]({{ '/assets/images/kassa-combinaties-tegels.png' | relative_url }})
+
+Een tik zet alle onderdelen in de verkoop, met de combinatieprijs. Het verschil met de losse prijzen staat als eigen
+regel boven het totaal, met een kruisje om de combinatie (met de onderdelen) weer weg te halen. Haal je een onderdeel weg,
+dan vervalt de combinatie vanzelf.
+
+![Een combinatie in de verkoop]({{ '/assets/images/kassa-combinatie.png' | relative_url }})
+
+Een kortingscode of automatische korting gaat eerst; daarna brengt de combinatie zijn onderdelen terug naar zijn prijs,
+maar nooit duurder dan ze al waren. Korting per regel en op de hele verkoop komen er nog na. De korting wordt over de
+onderdelen verdeeld, dus de btw, de bon, retour en de factuur kloppen per regel.
+
+**Combinaties maken** doe je met het recht `pos:update`{: .recht } bij **Verkoop → Combinaties**. Geef een naam en een
+prijs, en kies de onderdelen: tickettypes en producten, elk met een aantal. EventVOX laat zien wat ze los kosten en
+hoeveel korting dat is. Zet een combinatie uit als hij (even) niet meer op de kassa mag.
+
+![Combinaties]({{ '/assets/images/combinaties.png' | relative_url }})
+
+![Een combinatie wijzigen]({{ '/assets/images/combinatie-nieuw.png' | relative_url }})
+
 #### In de wacht
 {: #in-de-wacht }
 
@@ -548,7 +578,7 @@ zie je onder *Verkocht* alle deelnemers van die verkoop:
 
 Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 
-### Verkopen: bon opnieuw printen en terugdraaien
+### Verkopen: bon opnieuw printen, terugdraaien en retour
 {: #kassaverkopen }
 
 Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag: de tijd, de klant, wat er
@@ -571,6 +601,37 @@ verschil, zie [Kas openen en tellen](#kas-tellen)), en de omzet per betaalwijze 
 
 Terugdraaien kan alleen met het recht `pos:update`{: .recht } (Kassa wijzigen), en niet als een ticket van de verkoop al
 gescand is (*Gescand*). Een teruggedraaide verkoop blijft in de lijst staan als *Teruggedraaid*.
+
+#### Retour
+{: #retour }
+
+Brengt een klant een deel terug, bijvoorbeeld één parkeerkaart van de twee? Klik dan bij die verkoop op **Retour**
+(met het recht `pos:update`{: .recht }):
+
+1. Vink de tickets aan die terugkomen, en vul bij de producten in hoeveel.
+2. Kies hoe je terugbetaalt: **Contant** of **Pin** (via je eigen pinapparaat). Is er op een Mollie-terminal betaald,
+   dan gaat het geld vanzelf via Mollie terug op de kaart.
+3. Klik op **Retour nemen**.
+
+![Retour]({{ '/assets/images/kassa-retour.png' | relative_url }})
+
+Het bedrag is wat de klant ervoor betaald heeft, met de korting die erop zat. EventVOX zegt na afloop precies hoeveel je
+teruggeeft. Teruggenomen tickets werken niet meer. Een ticket dat al gescand is, kan niet retour.
+
+Bij de verkoop staat daarna *retour € …* en op de kassabon de retour. In het dagoverzicht staat hoeveel er retour ging,
+en wat je contant teruggaf gaat bij **Per kassa** van het verwachte bedrag in de la af.
+
+![Retour in het dagoverzicht]({{ '/assets/images/kassaverkopen-retour.png' | relative_url }})
+
+#### Dagafsluiting als PDF
+{: #dagafsluiting }
+
+Met **Dagafsluiting (PDF)** onder het dagoverzicht (alleen bij één dag, met het recht `pos:update`{: .recht }) download
+je een net overzicht van de dag om te bewaren of te mailen naar de penningmeester: het totaal, per betaalwijze, de
+kastelling per kassa, de korting (per kortingscode, automatisch, combinaties, met de hand), de retouren, de btw per
+tarief en per kassamedewerker.
+
+![Dagafsluiting]({{ '/assets/images/kassa-dagafsluiting.png' | relative_url }})
 
 {: .info }
 Zegt EventVOX dat Mollie geen recht geeft om terug te betalen, koppel Mollie dan opnieuw (Webshop → Betalen → Mollie),

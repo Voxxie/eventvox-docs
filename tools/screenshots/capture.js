@@ -185,6 +185,73 @@ const SHOTS = [
         await wait(500);
         await p.evaluate(() => window.scrollTo(0, 0));
     } },
+    // Ronde 3: automatische korting, unieke codes mailen, combinaties, retour
+    { name: 'kortingscode-automatisch', url: 'discount-codes', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-new]');
+        await p.waitForSelector('#dc-automatic', { visible: true });
+        await wait(400);
+        await p.type('#dc-code', 'GEZINSDAG');
+        await p.type('#dc-description', 'Gezinskorting');
+        await p.type('#dc-value', '10');
+        await p.click('#dc-automatic');
+        await p.type('#dc-min-tickets', '4');
+        await p.evaluate(() => document.querySelector('.modal.show .modal-body').scrollTo(0, 99999));
+        await wait(300);
+    } },
+    { name: 'mailing-kortingscode', url: () => `mailing?uuid=${D.mailings.sponsorCode}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-send]');
+        await p.waitForSelector('#ms-discount', { visible: true });
+        await p.select('#ms-audience', 'sponsors');
+        await p.evaluate(() => document.querySelector('#ms-audience').dispatchEvent(new Event('change', { bubbles: true })));
+        await p.select('#ms-discount', D.discountCodes.sponsor);
+        await p.evaluate(() => document.querySelector('#ms-discount').dispatchEvent(new Event('change', { bubbles: true })));
+        await wait(1200);
+    } },
+    { name: 'mailing-filters', url: () => `mailing?uuid=${D.mailings.news}`, element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, '[data-send]');
+        await p.waitForSelector('#ms-audience', { visible: true });
+        const pick = async (sel, value) => {
+            await p.select(sel, value);
+            await p.evaluate((s) => document.querySelector(s).dispatchEvent(new Event('change', { bubbles: true })), sel);
+        };
+        await pick('#ms-audience', 'event');
+        await p.waitForSelector('[data-event-filters]:not(.d-none)', { visible: true });
+        await pick('#ms-event', D.events.walk);
+        await pick('#ms-presence', 'present');
+        await p.waitForSelector(`#ms-type-${D.types.w10}`, { visible: true });
+        await p.click(`#ms-type-${D.types.w10}`);
+        await pick('#ms-without', D.events.summer);
+        await wait(1500);
+    } },
+    { name: 'combinaties', url: 'combinaties' },
+    { name: 'combinatie-nieuw', url: 'combinaties', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, `[data-bundle="${D.bundles.evening}"] [data-edit]`);
+        await p.waitForSelector('#pb-name', { visible: true });
+        await wait(500);
+    } },
+    { name: 'kassa-combinatie', url: 'pos', element: '[data-sale]', before: async (p) => {
+        await clickText(p, 'button', 'Losse verkoop');
+        await click(p, `[data-catalog] [data-add-bundle="${D.bundles.duo}"]`);
+        for (let i = 0; i < 3; i++) await click(p, `[data-catalog] [data-add-ticket="${D.types.xmas}"]`);
+        await p.waitForSelector('[data-auto-line]', { visible: true });
+        await wait(500);
+        await p.evaluate(() => window.scrollTo(0, 0));
+    } },
+    { name: 'kassa-combinaties-tegels', url: 'pos', element: '[data-bundles]', before: async (p) => {
+        await clickText(p, 'button', 'Losse verkoop');
+        await p.waitForSelector('[data-bundles]', { visible: true });
+        await wait(300);
+    } },
+    { name: 'kassa-retour', url: 'reports-pos', element: '.modal.show .modal-content', before: async (p) => {
+        await click(p, `[data-sale-return="${D.posSale}"]`);
+        await p.waitForSelector('[data-return-ticket]', { visible: true });
+        await p.click('[data-return-ticket]');
+        await wait(300);
+    } },
+    { name: 'kassaverkopen-retour', url: 'reports-pos', element: '[data-sales-summary]', before: async (p) => {
+        await p.waitForSelector('[data-sales-returns]', { visible: true });
+        await wait(300);
+    } },
     // Toegang en scannen
     { name: 'checkpoints', url: 'checkpoints' },
     // Scrolled so the progress per day (Voortgang) is in the picture
@@ -322,6 +389,14 @@ const SHOTS = [
         await p.type('[data-code-input]', 'kerst5');
         await click(p, '[data-code-apply]');
         await p.waitForSelector('[data-code-line]', { visible: true });
+        await wait(500);
+    } },
+    // Automatische korting in the cart: six Kerstmarkt cards (from € 20, 10% off by itself)
+    { name: 'shop-automatisch', who: 'lucas', url: () => `buy?event=${D.events.xmas}`, element: '[data-cart]', viewport: { width: 420, height: 900 }, before: async (p) => {
+        for (let i = 0; i < 6; i++) await p.evaluate(() => document.querySelector('[data-buyer-qty][data-step="1"]')?.click());
+        await wait(300);
+        await p.evaluate(() => document.querySelector('[data-cart-toggle]')?.click());
+        await p.waitForSelector('[data-auto-line]', { visible: true });
         await wait(500);
     } },
     // Aanbod: what a visitor without an account sees

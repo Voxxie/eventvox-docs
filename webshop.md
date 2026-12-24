@@ -116,6 +116,11 @@ link niet meer.
   ook. Een leeg veld invullen, zoals een telefoonnummer dat de webshop vraagt voor de bestelling, kan wel.
 - **Wachtwoord vergeten** of een nieuwe bevestigingsmail: hoogstens 3 mails per adres per kwartier.
 - Een account heeft hoogstens **200 deelnemers**.
+- **Nieuws ontvangen**: bij **Account aanmaken** en bij het afrekenen staat een vinkje *Ik wil nieuws van de
+  organisatie ontvangen* (bij het afrekenen alleen zolang de koper nog geen ja zei). Op **Mijn gegevens** zet hij het
+  zelf aan of uit, en met de link *Geen nieuws meer ontvangen* onderaan zo'n mailing ook zonder in te loggen. Een
+  [mailing]({{ '/communicatie/#versturen' | relative_url }}) kan dan alleen naar wie ja zei, bijvoorbeeld een mailing met
+  een kortingscode of een nieuw event. Berichten over zijn eigen tickets en bestellingen krijgt hij hoe dan ook.
 
 ### Aanbod zonder inloggen
 
@@ -429,6 +434,32 @@ Later open je dit venster met het lijstje-knopje in de lijst. Je ziet welke code
 link naar de bestelling. Een gebruikte code werkt niet nog een keer; verloopt of annuleer je de bestelling, dan werkt hij
 weer. **Unieke codes** aan- of uitzetten kan alleen zolang de code nog niet gebruikt is; uitzetten gooit de gemaakte
 codes weg.
+
+### Kortingscodes mailen
+
+Een kortingscode mail je met een gewone **mailing** (Communicatie → Mailings). Zet `{kortingscode}` of `{kortingslink}`
+in de tekst en kies bij **Versturen** welke kortingscode. Bij een code met **unieke codes** krijgt iedereen een eigen
+code, die maar één keer werkt. Zo stuur je bijvoorbeeld al je sponsors in één keer hun eigen kaartkorting. Hoe dat
+precies gaat, staat bij [Een kortingscode in een mailing]({{ '/communicatie/#kortingscode-in-een-mailing' | relative_url }}).
+
+In het venster *Unieke codes* (het lijstje-knopje) en in de Excel staat daarna per code aan wie hij gemaild is.
+
+### Automatische korting
+
+Een korting zonder code: zet **Automatisch, zonder code** aan. De korting gaat er dan vanzelf af zodra de bestelling aan
+de voorwaarden voldoet, in de webshop én op de kassa. Bijvoorbeeld *10% vanaf 4 tickets* of *€ 5 korting vanaf € 50*.
+De code die je invult is dan alleen de naam; niemand hoeft hem te typen.
+
+![Een automatische korting maken]({{ '/assets/images/kortingscode-automatisch.png' | relative_url }})
+
+In het mandje staat de korting met de omschrijving als eigen regel. Zit het mandje er nog net onder, dan staat er wat er
+nodig is (*Geldt vanaf 4 tickets*), zodat de koper weet dat er korting te halen valt.
+
+![Automatische korting in het mandje]({{ '/assets/images/shop-automatisch.png' | relative_url }})
+
+Een bestelling krijgt maar **één korting**: typt de koper ook een code, dan telt de hoogste van de twee. Een
+automatische korting heeft geen unieke codes en geen link. Hij telt mee voor *Hoogstens zo vaak* en *Per account*, en in
+de lijst staat hij met het label *automatisch*.
 
 ### De code in een link
 
