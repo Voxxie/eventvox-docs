@@ -235,7 +235,8 @@ kraam. Je rekent meteen af: contant, met pin, of op een Mollie-pinautomaat (zie 
    actieve producten, als tegels met hun foto (of een klein icoon), de prijs en hoeveel er nog over zijn. Tik of klik op een
    tegel om hem toe te voegen. Heeft een product een barcode, dan kun je hem ook scannen (zie
    [Producten scannen](#producten-scannen)). Hebben de producten een categorie, dan kies je eerst de categorie (zie
-   [Productcategorieën](#productcategorieen)). Kies per ticket voor wie het is: de
+   [Productcategorieën](#productcategorieen)). Zoek je één product, typ dan een deel van de naam bij
+   [Zoek een product](#zoek-een-product). Kies per ticket voor wie het is: de
    klant zelf, een van zijn deelnemers, of *Iemand anders…* met een nieuwe naam. Bij een tickettype
    [op naam van de koper]({{ '/evenementen-en-tickets/#kaarten-op-naam-van-de-koper' | relative_url }}) hoef je niets te
    kiezen: er staat *Op naam van de klant*. Tik zo vaak op de tegel als je kaarten verkoopt.
@@ -293,6 +294,22 @@ De knoppen staan in de volgorde die je bij **Categorieën** instelt (zie
 
 Een product dat al in de verkoop zit, blijft erin als je van categorie wisselt. Een gescande barcode werkt altijd, welke
 categorie er ook gekozen is.
+
+### Zoek een product
+{: #zoek-een-product }
+
+Naast de titel *Producten* in de kassa staat het veld **Zoek een product**. Typ een deel van de naam of de barcode, en je
+ziet alleen de producten die erbij passen:
+
+- er wordt in **alle categorieën** gezocht, ook als je een categorie hebt gekozen (de knoppen worden dan lichter);
+- hoofdletters en accenten maken niet uit: *rose* vindt ook *Rosé*;
+- typ je meer woorden, dan moeten ze allemaal in de naam staan (*rode wijn*);
+- is er precies één product gevonden, dan zet **Enter** het in de verkoop en is het veld weer leeg voor het volgende.
+
+Met **Escape**, het kruisje in het veld of een tik op een categorie maak je het veld leeg.
+
+{: .tip }
+Een barcode scannen in het zoekveld werkt ook: het product komt meteen in de verkoop.
 
 ### Producten scannen
 {: #producten-scannen }
