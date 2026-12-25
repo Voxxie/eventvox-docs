@@ -30,7 +30,7 @@ Beschikbaarheid ophalen en vrijwilligers inplannen.
 
 Ga naar **Vrijwilligers → Diensten**. Met het zoekveld boven de tabel vind je snel een dienst op naam, omschrijving of
 rol. Maak hier de taken aan, met een korte omschrijving van
-wat er van de vrijwilliger verwacht wordt. Die omschrijving zien ze bij hun dienst.
+wat er van de vrijwilliger verwacht wordt. Die omschrijving ([met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }})) zien ze bij hun dienst.
 
 Is een dienst alleen voor mensen met een bepaalde rol, bijvoorbeeld de **EHBO-post**? Vink die rol dan aan bij
 **Alleen voor**. Bij het plannen staat de rol op de knop van de dienst ("EHBO-post · alleen EHBO"), in de
