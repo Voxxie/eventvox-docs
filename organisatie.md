@@ -76,6 +76,13 @@ Er zijn twee soorten rollen:
 
 Elke organisatie heeft de rollen **admin** (alle rechten) en **user** (de basis).
 
+### Rechtenoverzicht
+
+Met **Rechtenoverzicht** rechtsboven op Rollen zie je alles in één tabel: per onderdeel wat elke beheerrol mag
+(*alles*, de acties zoals *lezen* of *wijzigen*, of —), en daaronder per rol wie hem nu heeft (bij een tijdelijke rol
+tot wanneer). Publieke rollen staan onderaan met alleen hun aantal. Met **Printen** neem je het mee naar een
+overleg, bijvoorbeeld om eens per jaar na te lopen of iedereen nog de goede rechten heeft.
+
 **Een rol verwijderen** kan alleen als niemand hem meer heeft en hij niets afschermt: bepaalt de rol wie een tickettype
 mag kopen of wie een taak in een rooster mag nemen, dan noemt EventVOX welke. Haal de rol daar eerst weg; anders zou dat
 tickettype of die taak ineens voor iedereen open staan.
@@ -230,8 +237,9 @@ ingevuld?". De koppeling werkt via het MCP-protocol en kan alleen **lezen**: de 
   staat), **kortingscodes** (hoe vaak gebruikt en hoeveel korting), de **voorraad** van producten, **facturen** (ook
   sponsorfacturen die nog open of te laat zijn), de **btw** per tarief, **sponsoren** per jaar, **abonnementen** (wie
   binnenkort afloopt), **fysieke tickets** per reeks en **mailings** (de aantallen per verzending en hoeveel adressen
-  worden overgeslagen). Vraag bijvoorbeeld "hoe ging de kassa gisteren, klopte de kas?", "welke actie deed het het
-  best?", "welke sponsorfacturen staan nog open?", "hoeveel btw over dit kwartaal?" of "wat moet ik vandaag nog
+  worden overgeslagen, en hoeveel ontvangers zich via een mailing afmeldden). De **verkoop van vandaag** en een
+  rapport over een periode vergelijkt hij met **vorig jaar**, en de kassa geeft hij ook **per uur**. Vraag bijvoorbeeld "hoe ging de kassa gisteren, klopte de kas?", "welke actie deed het het
+  best?", "verkopen we meer dan vorig jaar?", "wanneer was het het drukst aan de bar?", "welke sponsorfacturen staan nog open?", "hoeveel btw over dit kwartaal?" of "wat moet ik vandaag nog
   regelen?" (dan noemt hij ook een bonprinter die uit staat, uitverkochte producten en een kassa zonder kas tellen).
 - **Nooit**: antwoorden op gevoelige vragen, VOG's, de tekst of ontvangers van mails, contactgegevens of geboortedata.
 - Elke vraag van de assistent staat in het [logboek](#logboek).
