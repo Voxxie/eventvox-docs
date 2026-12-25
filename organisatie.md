@@ -225,8 +225,15 @@ ingevuld?". De koppeling werkt via het MCP-protocol en kan alleen **lezen**: de 
   diensten per vrijwilliger, de voortgang van Pick-Up rondes en checklists, de drukte bij de checkpoints en de
   terminals, en de totalen van vragenlijsten, binnen jouw leesrechten (of die van het token). Vraag bijvoorbeeld "hoe
   druk is het nu bij de ingang?", "welke diensten zijn zaterdag nog niet gevuld?" of "hoeveel shirts zijn er nog niet
-  uitgereikt?". **Nooit**: antwoorden op gevoelige vragen, VOG's, mails, contactgegevens of
-  geboortedata.
+  uitgereikt?".
+- Ook: de **kassa** per dag (omzet per kassa en betaalmethode, retouren, kas tellen met het verschil, wat in de wacht
+  staat), **kortingscodes** (hoe vaak gebruikt en hoeveel korting), de **voorraad** van producten, **facturen** (ook
+  sponsorfacturen die nog open of te laat zijn), de **btw** per tarief, **sponsoren** per jaar, **abonnementen** (wie
+  binnenkort afloopt), **fysieke tickets** per reeks en **mailings** (de aantallen per verzending en hoeveel adressen
+  worden overgeslagen). Vraag bijvoorbeeld "hoe ging de kassa gisteren, klopte de kas?", "welke actie deed het het
+  best?", "welke sponsorfacturen staan nog open?", "hoeveel btw over dit kwartaal?" of "wat moet ik vandaag nog
+  regelen?" (dan noemt hij ook een bonprinter die uit staat, uitverkochte producten en een kassa zonder kas tellen).
+- **Nooit**: antwoorden op gevoelige vragen, VOG's, de tekst of ontvangers van mails, contactgegevens of geboortedata.
 - Elke vraag van de assistent staat in het [logboek](#logboek).
 
 {: .let_op }
