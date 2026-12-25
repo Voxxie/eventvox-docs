@@ -125,6 +125,15 @@ EventVOX telt de ontvangers vooraf en waarschuwt als een placeholder voor deze o
 `{event}` in een mailing aan een rol). Met **Bekijk wie** zie je precies wie de mailing krijgt (naam en
 e-mailadres, met een zoekveld), en wie hem niet krijgt omdat er geen e-mailadres bekend is. Met **Versturen vanaf** plan je de verzending voor later.
 
+Met **Test als** naast een naam in *Bekijk wie* stuur je een test naar jezelf, ingevuld zoals die persoon hem krijgt:
+met zijn naam, zijn event en de andere placeholders. Een gekozen kortingscode staat erin als de code zelf; bij unieke
+codes staat er *VOORBEELDCODE*, zodat de test niemand een code kost. De test gaat altijd naar je eigen adres, nooit
+naar de ontvanger.
+
+Wordt de mailbox niet gecontroleerd op teruggekomen mail, dan waarschuwt het venster: EventVOX ziet dan niet welke
+adressen niet werken (zie [Teruggekomen mail](#teruggekomen-mail)). Zet *Controleren* aan bij de
+[mailbox]({{ '/communicatie/#mailboxen' | relative_url }}).
+
 ### Een kortingscode in een mailing
 {: #kortingscode-in-een-mailing }
 
@@ -151,6 +160,9 @@ versturen gekozen.
 Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke 5 minuten een deel. Open een
 verzending voor de berichten met hun status, en gebruik **Mislukte opnieuw** of **Wachtende annuleren**. Een geplande
 verzending kun je naar een **ander moment** zetten of **nu versturen**.
+
+Zet iemand via de afmeldlink in een mailing het nieuws uit, dan telt EventVOX dat bij die verzending: *N afgemeld* in de
+lijst, en op de verzending zelf hoeveel ontvangers nieuws uitzetten. Zo zie je of een mailing mensen wegjaagt.
 
 ### Teruggekomen mail
 

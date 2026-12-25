@@ -590,6 +590,9 @@ producten, wat er is teruggedraaid, **per kassa** de telling (wisselgeld, contan
 verschil, zie [Kas openen en tellen](#kas-tellen)), en de omzet per betaalwijze en per kassamedewerker. Met
 **Overzicht printen** print je het als bon, handig bij het afsluiten van de kassa.
 
+Onder het overzicht staat **Omzet per uur**: per uur de omzet en het aantal verkopen, met meer kassa's een kolom per
+kassa. Het drukste uur is gemarkeerd. Handig om te zien wanneer je meer mensen achter de kassa nodig hebt.
+
 - **Bon**: print de kassabon nog een keer, bijvoorbeeld als de printer vastliep.
 - **Terugdraaien**: zet een verkoop terug. De tickets en producten worden geannuleerd: de tickets werken daarna niet meer.
   EventVOX zegt hoe het geld terug moet:

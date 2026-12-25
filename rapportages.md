@@ -44,6 +44,10 @@ btw-aangifte.
 
 ![Verkoop]({{ '/assets/images/report-sales.png' | relative_url }})
 
+Kies je **Alle events** en een periode (bijvoorbeeld met **Dit jaar** of **30 dagen**), dan staat onder elke tegel wat
+er **vorig jaar** in dezelfde dagen verkocht werd, met het verschil in procenten. Bij één event vergelijk je met
+[Verkoop vergelijken](#verkoop-vergelijken) tegen de andere edities.
+
 Zijn er [kortingscodes]({{ '/webshop/#kortingscodes' | relative_url }}) gebruikt, of is er op de kassa korting met de
 hand gegeven, dan staat onderaan het blok **Korting**: per kortingscode het aantal bestellingen, de korting en wat die
 bestellingen betaalden. Unieke codes tellen mee bij hun kortingscode. Met een klik op de code zie je de bestellingen.
