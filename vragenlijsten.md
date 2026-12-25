@@ -27,7 +27,7 @@ Ga naar **Evenementen → Vragenlijsten** en klik op **Nieuwe vragenlijst**. Een
 
 ### Instellingen
 
-- **Naam** en **introtekst** (boven de vragen).
+- **Naam** en **introtekst** (boven de vragen, [met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }})).
 - **Per ticket** of **één keer per deelnemer**: moet iemand met drie tickets de vragen drie keer beantwoorden, of één
   keer?
 - **Antwoorden wissen na** zoveel maanden. Zo bewaar je persoonsgegevens niet langer dan nodig.

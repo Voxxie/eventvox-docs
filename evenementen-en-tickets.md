@@ -31,7 +31,7 @@ Ga naar **Evenementen → Events**. Je ziet alle events van je organisatie, met 
    - **Concept**: nog niet zichtbaar in de webshop en niet te scannen;
    - **Gepubliceerd**: zichtbaar en in gebruik;
    - **Geannuleerd**: het event gaat niet door.
-3. Vul de **beschrijving**, **start**, **einde** en **locatie** in.
+3. Vul de **beschrijving** ([met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }})), **start**, **einde** en **locatie** in.
 4. Optioneel: een **afbeelding**. Klik op **Bestand kiezen** en kies een JPEG-, PNG- of WebP-bestand van je computer of
    telefoon; het wordt automatisch verkleind. De afbeelding komt bovenaan het event, in de webshop en op de tickets.
    Bij **Bewerken** kies je een nieuwe (die vervangt de oude) of vink je **Afbeelding verwijderen** aan.
@@ -105,7 +105,7 @@ Bovenaan staat wat je bij bijna elk tickettype invult:
 
 | Veld | Uitleg |
 |:-----|:-------|
-| **Naam** en **Beschrijving** | Zoals de koper ze in de webshop ziet. |
+| **Naam** en **Beschrijving** | Zoals de koper ze in de webshop ziet. De beschrijving kan [met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }}). |
 | **Prijs** | In euro's. Een gratis ticket heeft prijs 0. |
 | **Capaciteit** | Hoeveel tickets er maximaal zijn. Leeg = onbeperkt. |
 | **Max. per koper** | Hoeveel tickets één account mag kopen. |

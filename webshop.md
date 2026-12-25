@@ -154,6 +154,29 @@ Wie een **groepsticket** koopt (zie het tickettype, onder **Webshop**), krijgt e
   vrij zijn. Daarna kiest de bezoeker welke deelnemer meedoet. Een deelnemer die al in de groep zit, kan niet
   gekozen worden. Is de groep vol, geannuleerd of afgelopen, dan staat dat erbij en kan aansluiten niet.
 
+### Opgemaakte tekst
+
+Een aantal teksten die kopers en vrijwilligers lezen, maak je op zoals een mailing: kopjes, **vet**, *schuin*,
+opsommingen, links en afbeeldingen. Je typt ze in dezelfde editor (met **Opmaak** en **HTML**), alleen zonder knoppen.
+Het gaat om:
+
+- de beschrijving van een **event** en van een **tickettype**;
+- de omschrijving van een **product** en van een **abonnement**;
+- de **introtekst** van een vragenlijst;
+- de omschrijving van een **dienst** (die zien vrijwilligers bij Mijn rooster);
+- de **uitleg voor de koper** bij een betaalmethode, zoals Overboeken;
+- de tekst bij **Aanmelden als vrijwilliger**.
+
+![Een omschrijving met opmaak]({{ '/assets/images/opgemaakte-tekst-product.png' | relative_url }})
+
+In de webshop staat de tekst met zijn opmaak. Op plekken waar geen opmaak kan, zoals de agenda in je telefoon, staat
+dezelfde tekst zonder opmaak. Een tekst die je eerder zonder opmaak had getypt, blijft gewoon staan; witregels worden
+alinea's.
+
+{: .info }
+EventVOX schoont de tekst bij het opslaan op, net als bij een mailing. Scripts en andere verborgen code gaan eruit,
+en links en afbeeldingen werken alleen met een adres dat met `https://` begint.
+
 ## De webshop instellen
 
 {: .rechten }
@@ -298,7 +321,7 @@ je hem in bij **Tenants**: klik bij je organisatie op **Bewerken**.
 
 In de kaart **Betaalmethodes** zie je welke methodes je organisatie mag aanbieden:
 
-- **Overboeken**: de koper krijgt jouw uitleg (rekeningnummer, omschrijving). Zodra het geld binnen is, zet je de
+- **Overboeken**: de koper krijgt jouw uitleg (rekeningnummer, omschrijving; [met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }})). Zodra het geld binnen is, zet je de
   bestelling op betaald;
 - **Betalen bij afhalen**: de koper betaalt ter plekke;
 - **Online betalen** (via Mollie of Rabo Smart Pay, de webkassa van de Rabobank): de koper betaalt meteen met iDEAL,
@@ -509,7 +532,7 @@ Producten**.
 
 ![Producten]({{ '/assets/images/products.png' | relative_url }})
 
-Per product stel je de naam, omschrijving, prijs, **voorraad**, **max. per bestelling** en de verkoopperiode in, en of
+Per product stel je de naam, omschrijving ([met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }})), prijs, **voorraad**, **max. per bestelling** en de verkoopperiode in, en of
 het **te koop in de webshop** is. Vink **Af te halen** aan als de koper het product ergens ophaalt. Met [btw](#btw) aan
 kies je ook het **Btw-tarief** (of **Standaardtarief**).
 
@@ -587,7 +610,8 @@ Bij een gewone scan bij een ingang of checkpoint verschijnt *Nog ophalen* niet: 
 **Rechten:** `subscriptions:read`{: .recht } om ze te zien; `subscriptions:create`{: .recht } `subscriptions:update`{: .recht } `subscriptions:delete`{: .recht } om ze te beheren. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Met de module Abonnementen verkoop je lidmaatschappen, donateurschappen of seizoenskaarten. Ga naar **Verkoop →
-Abonnementen** en maak een abonnement aan (bijvoorbeeld "Vrienden van de stichting").
+Abonnementen** en maak een abonnement aan (bijvoorbeeld "Vrienden van de stichting"). De omschrijving ([met opmaak]({{ '/webshop/#opgemaakte-tekst' | relative_url }}))
+zien leden in de webshop op de pagina **Abonnementen**, onder *Over je abonnement*.
 
 ![Abonnement]({{ '/assets/images/subscription.png' | relative_url }})
 
