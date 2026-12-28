@@ -519,8 +519,30 @@ Op de kassabon staan je organisatie, de datum, wat er verkocht is, het totaal en
 [btw]({{ '/webshop/#btw' | relative_url }}) aan ook de btw per tarief en je btw-nummer. Per ticket staat
 er een **QR-code**: dezelfde code als op het PDF-ticket, dus de klant kan met de bon naar binnen.
 
+### Bon van de organisatie
+{: #bon-van-de-organisatie }
+
 Met het recht `pos:update`{: .recht } staat onderaan de instellingen **Bon van de organisatie**: het logo van je
 organisatie bovenaan de bon en een eigen tekst onderaan (bijvoorbeeld *Bedankt en tot volgend jaar!*), voor alle kassa's.
+
+Het logo komt van **Webshop → Huisstijl**. Daar kun je ook een eigen **logo op de kassabon** zetten, bijvoorbeeld een
+zwart-witversie; dat gaat dan voor (zie [Huisstijl]({{ '/webshop/#huisstijl' | relative_url }})).
+
+Onder het schuifje zie je of het logo echt op de bon komt, met het logo zoals het geprint wordt. Komt het er niet op,
+dan staat er waarom:
+
+![Bon van de organisatie: het logo komt niet op de bon]({{ '/assets/images/kassa-bon-logo-waarom.png' | relative_url }}){: style="max-width: 500px" }
+
+| Melding | Wat je doet |
+|:--------|:------------|
+| De organisatie heeft geen logo | Zet een logo, of een eigen bonlogo, bij Huisstijl. |
+| Het logo staat niet op de bestandsserver van EventVOX | Bijvoorbeeld een logo uit EventVOX 1 of een link naar een andere site. Upload het opnieuw bij Huisstijl, of zet een eigen bonlogo. |
+| Het logo kon niet worden gehaald | Probeer het later opnieuw (sluit het venster en open het weer), of zet een eigen bonlogo. |
+| Te groot of geen afbeelding | Upload een kleinere PNG of JPEG, of een eigen bonlogo. |
+| De server kan geen afbeeldingen verwerken | Vraag de beheerder van EventVOX dit aan te zetten. |
+
+{: .tip }
+Met een **proefbon** (Terminals → Bonprinters) zie je hoe het logo en de tekst onderaan echt uit de printer komen.
 
 {: .info }
 Zonder bonprinter gaat de bon via het gewone printvenster van de browser; kies daar je printer. Wil je zonder

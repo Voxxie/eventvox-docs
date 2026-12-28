@@ -502,7 +502,9 @@ Pi hem later weer, dan komt hij terug, uit en zonder naam.
 
 - **Proefseintje**: stuurt de Pi alleen een seintje, zoals een kassa na een bon doet. Er wordt niets geprint. Je ziet
   of het aankwam en hoe snel, bijvoorbeeld *gewekt via de directe lijn (Pi kantine) in 0,3 s*.
-- **Proefbon**: print een korte bon met de naam van de printer, via welke Pi, en de tijd.
+- **Proefbon**: print een korte bon met de naam van de printer, via welke Pi, en de tijd. Met het logo en de tekst
+  onderaan van de [bon van de organisatie]({{ '/deelnemers-en-bestellingen/#bon-van-de-organisatie' | relative_url }}),
+  zoals op een kassabon: zo zie je hoe het logo uit de printer komt.
 - **Lade openen**: alleen met een kassalade.
 
 Met **Alles testen** rechtsboven op de kaart krijgen alle printers die aan staan tegelijk een proefseintje. Handig vlak
