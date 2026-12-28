@@ -306,7 +306,10 @@ meteen meeverandert. Met **Opslaan** onderin bewaar je het, samen met de rest.
 | **Accentkleur** | Zet **Eigen kleur in de huisstijl** aan en kies een kleur: knoppen, links, vinkjes en het gemarkeerde menu-item krijgen die kleur. Op de tickets krijgt de kop die kleur als het tickettype geen eigen kleur heeft. Uit: de kleuren van EventVOX. |
 | **Lettertype** | De gewone lettertypen van elke computer (Arial, Verdana, Trebuchet, Georgia, Times) of een lettertype dat EventVOX zelf meelevert (onder meer Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, Merriweather en Playfair Display). Bezoekers worden daarvoor niet naar Google gestuurd. |
 | **Hoeken** | Van knoppen en vakken: **Recht**, **Licht afgerond** of **Rond**. |
+| **Logo op de kassabon** | Alleen met de [kassa]({{ '/deelnemers-en-bestellingen/#bon-van-de-organisatie' | relative_url }}): een eigen logo voor de bon, bijvoorbeeld een zwart-witversie. Leeg: het logo hierboven komt op de bon. Je ziet het zoals het geprint wordt: grijs en hoogstens 384 × 160 pixels. Het origineel blijft bewaard (**Origineel bekijken**). Met **Eigen bonlogo verwijderen** en Opslaan komt het gewone logo weer op de bon. |
 
+- Een bonprinter print alleen zwart. Een logo met kleurvlakken of dunne lijnen wordt op de bon snel grauw of vaag. Een
+  eigen bonlogo in zwart op wit, met dikke lijnen en weinig kleine tekst, wordt het scherpst.
 - Het **Pick-Up-formulier** gebruikt dezelfde huisstijl, en de **knop-code** bij Delen ook.
 - Zet je de webshop met de [WordPress-plugin]({{ '/wordpress/#in-de-stijl-van-je-site' | relative_url }}) op je site, dan
   gaat de stijl van je site voor.
