@@ -53,14 +53,33 @@ nieuwsbrief. Mensen hebben geen account nodig. Het formulier gaat in vier korte 
 1. **Kies een ophaalronde**: alleen rondes die nog niet begonnen zijn en nog plaats hebben, met de datum voluit
    ("zaterdag 2 oktober, 09:00 – 12:00"). Zijn er nog maar een paar plaatsen, dan staat dat in kleur.
 2. **Waar halen we op?**: postcode en huisnummer; straat en plaats vult het formulier zelf in.
-3. **Hoe bereiken we je?**: naam en telefoonnummer. Wie namens een bedrijf aanmeldt, tikt op **Voor een bedrijf?**;
-   met een bedrijfsnaam is een achternaam niet nodig.
+3. **Hoe bereiken we je?**: naam, telefoonnummer en, als ze dat willen, een e-mailadres. Wie namens een bedrijf
+   aanmeldt, tikt op **Voor een bedrijf?**; met een bedrijfsnaam is een achternaam niet nodig.
 4. **Wat halen we op?**: een opmerking en maximaal 3 foto's. Op een telefoon kunnen ze met **Foto maken** meteen een
    foto maken met de camera, of met **Foto kiezen** een bestaande foto kiezen.
 
 Meldt iemand hetzelfde adres (postcode en huisnummer) nog een keer aan voor dezelfde ronde, bijvoorbeeld omdat de
 verbinding wegviel of na een tweede tik op **Aanmelden**, dan komt het er niet dubbel in. Het formulier zegt
 dan "Dit adres was al aangemeld voor deze ronde"; de aanmelding kost maar één plaats.
+
+### Bevestiging, zelf afmelden of verplaatsen
+
+Vult iemand een e-mailadres in, dan krijgt diegene meteen een bevestiging met de datum, de tijd en het adres. De mail
+komt van EventVOX, onder de naam van je organisatie. Met de knop **Aanmelding bekijken of wijzigen** in die mail kan
+iemand zelf:
+
+- **Andere ronde kiezen**: alleen rondes die nog niet begonnen zijn en nog plaats hebben. Daarna komt er een nieuwe
+  bevestiging.
+- **Afmelden**: het adres verdwijnt uit de ronde en de plaats komt vrij voor een ander. Ter controle tikken ze twee keer.
+
+![Zelf een andere ronde kiezen]({{ '/assets/images/pickup-manage.png' | relative_url }})
+
+Dat kan zolang de ronde nog niet begonnen is en er nog niet is opgehaald. Daarna laat de pagina alleen de aanmelding zien.
+Wie de link heeft, kan de aanmelding wijzigen; de mail zegt daarom dat ze hem niet moeten delen. Het e-mailadres is
+niet verplicht: zonder e-mailadres is er geen bevestiging en bellen ze je als ze niet kunnen.
+
+{: .info }
+Kan EventVOX (nog) geen mail versturen, dan vraagt het formulier geen e-mailadres.
 
 ### Het formulier en de route instellen
 
@@ -99,7 +118,8 @@ Open een ronde vanuit de lijst.
   de dienst. Hiervoor heb je alleen rechten op Pick-Up nodig, geen rechten op roosters. Heeft het rooster nog geen
   diensten, dan koppelt iemand met rechten op roosters die eerst.
 - **Kaart**: alle adressen. De kleur van de markering is de status.
-- **Adressen**: per adres de gegevens en foto's. Je kunt een adres bewerken, de status wijzigen, foto's toevoegen of
+- **Adressen**: per adres de gegevens en foto's. Heeft iemand een e-mailadres ingevuld, dan staat dat onder het
+  telefoonnummer; vrijwilligers zien het niet. Je kunt een adres bewerken, de status wijzigen, foto's toevoegen of
   het adres verplaatsen naar een **andere datum** (een andere ronde). Op een telefoon is elk adres een kaartje, zoals
   vrijwilligers het zien: met **Route**, **Bellen** en grote knoppen voor de status.
 
