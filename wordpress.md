@@ -208,6 +208,7 @@ er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij
 | `kolommen="3"` | Kaarten naast elkaar | Zoveel kaarten naast elkaar (1 tot 4). Op een tablet hoogstens 2, op een telefoon 1. Zonder deze instelling zoveel als er passen |
 | `knop_uitlijning="midden"` | Plaats van de knop naar de webshop | De knop *Naar de webshop* onder de lijst links (standaard), in het `midden` of `rechts` |
 | `zoekmachines="nee"` | Gegevens voor zoekmachines (Google) | Zie hieronder; standaard aan |
+| `alle="ja"` | Ook events zonder tickets (als agenda) | Ook de events zonder tickets in de verkoop, zie hieronder |
 
 ```
 [eventvox_events weergave="kaarten" kolommen="3" knop_uitlijning="midden"]
@@ -219,11 +220,22 @@ Google kan je events dan met datum en prijs in de zoekresultaten tonen. Of en wa
 controleren kan met de [Rich Results Test](https://search.google.com/test/rich-results) van Google. Staat er een event
 twee keer op een pagina, dan gaat het maar één keer mee.
 
+**Als agenda**: met `alle="ja"` (in het blok en de widget: *Ook events zonder tickets*) staan ook de gepubliceerde
+events zonder tickets in de lijst, bijvoorbeeld een jaarvergadering of een open dag. Die hebben geen link, prijs of knop,
+alleen de datum, de plaats en (als die er is) de afbeelding:
+
+```
+[eventvox_events weergave="kaarten" alle="ja"]
+```
+
+![Komende events als agenda]({{ '/assets/images/wordpress-events-agenda.png' | relative_url }})
+
 {: .note }
 Welke events er in de lijst staan: dezelfde als in de webshop. Een event is gepubliceerd, nog niet voorbij en heeft een
 tickettype dat te koop is. Uitverkochte events blijven staan (met *Uitverkocht*). Staat bij Webshop *Verkoop binnenkort*
 aan, dan staan ook events waarvan de verkoop binnenkort begint erin, met *Te koop vanaf ...*. Een event zonder tickets
-(bijvoorbeeld alleen voor vrijwilligers) staat er niet in.
+(bijvoorbeeld alleen voor vrijwilligers) staat er niet in, behalve met `alle="ja"`. Een concept, een geannuleerd of een
+voorbij event staat er nooit in.
 
 **Events weglaten**: met **Niet tonen** (in de shortcode `niet="..."`) laat je events weg die je niet op de site wilt,
 bijvoorbeeld een besloten avond. Zet per komma het begin van de naam (hoofdletters maken niet uit) of het
