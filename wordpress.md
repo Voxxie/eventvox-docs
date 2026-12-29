@@ -91,6 +91,9 @@ Je kiest het bij **Instellingen → EventVOX → Uiterlijk**:
   de tekst van je thema mee met het scherm, dan neemt de plugin het midden. Wil je het anders, vul dan bij
   **Tekstgrootte** zelf een aantal pixels in (bijvoorbeeld 16 of 18).
 - **Een klassiek thema** (zonder blokken) geeft geen stijl door; vul dan zelf de kleuren en het lettertype in.
+- **De knoppen van de lijsten** (Komende events, Aanbod, Pick-Up rondes, Vrijwilliger worden) krijgen de accentkleur en
+  de hoeken van hier, met witte tekst of donkere tekst op een lichte kleur. Zonder kleur zijn ze donker met witte tekst.
+  Wil je ze in de kleur van de knoppen op je site (bijvoorbeeld geel), vul die kleur dan in bij **Accentkleur**.
 - **Het lettertype van je thema** levert de plugin zelf aan EventVOX. Een lettertype van een andere plek (een adres
   dat je zelf invult) laadt alleen als die site dat toestaat.
 - **Een donkere site**: vul bij **Achtergrond van de site** de kleur in (of het thema geeft die door). Is die donker,
@@ -159,7 +162,7 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 | Wat | Shortcode | Toont |
 |-----|-----------|-------|
 | Aanbod | `[eventvox_aanbod]` | Wat er nog te koop is: per event de tickets met prijs en *Nog 12* of *Uitverkocht*, een knop **Kopen**, en de producten. Zie [Aanbod](#aanbod) |
-| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's) |
+| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's). Als lijst, kaarten of compact, en events weglaten kan ook: zie [Komende events](#komende-events) |
 | Pick-Up rondes | `[eventvox_pickup_rondes aantal="5"]` | De ophaalrondes die nog plaats hebben, met een knop **Aanmelden** |
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
@@ -176,6 +179,38 @@ beheerder ingelogd, dan zie je een korte melding waarom.
 
 De gegevens worden een paar minuten bewaard; een nieuwe ronde of een nieuw event staat er dus binnen vijf minuten.
 Prijzen en beschikbaarheid (Aanbod, *vanaf € …* bij Komende events) worden elke minuut opnieuw opgehaald.
+
+### Komende events
+
+Het blok **EventVOX komende events**, de widget en `[eventvox_events]` tonen de events die in de webshop te koop zijn.
+Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
+
+| Weergave | Wat |
+|----------|-----|
+| `lijst` (standaard) | Onder elkaar, met de afbeelding links |
+| `kaarten` | Naast elkaar als kaarten, met de afbeelding boven en per event een knop. Op een telefoon onder elkaar |
+| `compact` | Eén regel per event: de datum, de naam en de prijs, zonder afbeelding. Handig in een zijbalk |
+
+![Komende events als kaarten]({{ '/assets/images/wordpress-events-kaarten.png' | relative_url }})
+
+![Komende events compact]({{ '/assets/images/wordpress-events-compact.png' | relative_url }})
+
+Bij de kaarten staat op de knop **Kopen**, en bij een uitverkocht event **Bekijken**. Beide teksten kies je zelf:
+`kooptekst="Tickets"` en `uitverkocht_tekst="Wachtlijst"` (in het blok en de widget: de velden voor de knoptekst).
+
+**Events weglaten**: met **Niet tonen** (in de shortcode `niet="..."`) laat je events weg die je niet op de site wilt,
+bijvoorbeeld een besloten avond. Zet per komma het begin van de naam (hoofdletters maken niet uit) of het
+[ID van het event](#het-id-van-een-event):
+
+```
+[eventvox_events weergave="kaarten" aantal="6" niet="Besloten, Bestuursvergadering"]
+```
+
+Ook dan komen er zoveel events als bij `aantal` staat: de weggelaten events tellen niet mee.
+
+{: .tip }
+Wil je juist alleen bepaalde events tonen, gebruik dan `event="..."` (met de ID's) of `event_naam="..."` (het begin van
+de naam). Zie [Een event op naam kiezen](#een-event-op-naam-kiezen).
 
 ### Aanbod
 
@@ -241,6 +276,12 @@ bijvoorbeeld `jaar="2026"`.
 Nieuwe versies verschijnen in WordPress zoals bij andere plugins: bij **Plugins** staat dan *Er is een nieuwe versie
 beschikbaar*, met **Details bekijken** (wat er nieuw is) en **Nu bijwerken**. Daar kun je ook **Automatische updates
 inschakelen**. WordPress kijkt een paar keer per dag; via **Dashboard → Updates → Opnieuw controleren** meteen.
+
+Verschijnt er dan nog geen update, dan mag je site GitHub waarschijnlijk niet bereiken (een strenge firewall bij de
+hoster). Download dan `eventvox.zip` bij de nieuwste versie op
+[github.com/Voxxie/eventvox-wordpress/releases](https://github.com/Voxxie/eventvox-wordpress/releases) en kies
+**Plugins → Nieuwe plugin → Plugin uploaden**. WordPress vraagt of hij de huidige versie mag vervangen; je instellingen
+blijven bewaard.
 
 ## Zonder WordPress
 
