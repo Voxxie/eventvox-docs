@@ -183,6 +183,14 @@ Prijzen en beschikbaarheid (Aanbod, *vanaf € …* bij Komende events) worden e
 ### Komende events
 
 Het blok **EventVOX komende events**, de widget en `[eventvox_events]` tonen de events die in de webshop te koop zijn.
+
+{: .tip }
+Liever klikken dan typen? Onderaan **Instellingen → EventVOX** staat **Shortcode maken: komende events**. Je kiest daar
+alle opties hieronder, ziet meteen een voorbeeld met je eigen events en kopieert de shortcode met **Kopiëren** naar je
+pagina (in een blok *Shortcode*). Alleen beheerders van de site zien dit.
+
+![Shortcode maken bij Instellingen → EventVOX]({{ '/assets/images/wordpress-shortcode-maken.png' | relative_url }})
+
 Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 
 | Weergave | Wat |
