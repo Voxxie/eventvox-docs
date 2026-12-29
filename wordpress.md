@@ -188,7 +188,7 @@ Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 | Weergave | Wat |
 |----------|-----|
 | `lijst` (standaard) | Onder elkaar, met de afbeelding links |
-| `kaarten` | Naast elkaar als kaarten, met de afbeelding boven en per event een knop. Op een telefoon onder elkaar |
+| `kaarten` | Naast elkaar als kaarten, met de afbeelding boven en per event een knop. Op een telefoon onder elkaar (zie ook `kolommen`) |
 | `compact` | Eén regel per event: de datum, de naam en de prijs, zonder afbeelding. Handig in een zijbalk |
 
 ![Komende events als kaarten]({{ '/assets/images/wordpress-events-kaarten.png' | relative_url }})
@@ -197,6 +197,33 @@ Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 
 Bij de kaarten staat op de knop **Kopen**, en bij een uitverkocht event **Bekijken**. Beide teksten kies je zelf:
 `kooptekst="Tickets"` en `uitverkocht_tekst="Wachtlijst"` (in het blok en de widget: de velden voor de knoptekst).
+
+Een event zonder afbeelding krijgt een vlak met de datum in de kleur van je knoppen, zodat de kaart niet leeg oogt. Zijn
+er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij.
+
+**Meer instellingen** (in het blok en de widget staan ze als keuzelijst):
+
+| Shortcode | Blok en widget | Wat |
+|-----------|----------------|-----|
+| `kolommen="3"` | Kaarten naast elkaar | Zoveel kaarten naast elkaar (1 tot 4). Op een tablet hoogstens 2, op een telefoon 1. Zonder deze instelling zoveel als er passen |
+| `knop_uitlijning="midden"` | Plaats van de knop naar de webshop | De knop *Naar de webshop* onder de lijst links (standaard), in het `midden` of `rechts` |
+| `zoekmachines="nee"` | Gegevens voor zoekmachines (Google) | Zie hieronder; standaard aan |
+
+```
+[eventvox_events weergave="kaarten" kolommen="3" knop_uitlijning="midden"]
+```
+
+**Gevonden worden in Google**: de lijst geeft zoekmachines de gegevens van de events mee (naam, datum, plaats, afbeelding,
+laagste prijs en of er nog tickets zijn), op de manier die Google kent (schema.org). Bezoekers zien daar niets van, maar
+Google kan je events dan met datum en prijs in de zoekresultaten tonen. Of en wanneer Google dat doet, bepaalt Google zelf;
+controleren kan met de [Rich Results Test](https://search.google.com/test/rich-results) van Google. Staat er een event
+twee keer op een pagina, dan gaat het maar één keer mee.
+
+{: .note }
+Welke events er in de lijst staan: dezelfde als in de webshop. Een event is gepubliceerd, nog niet voorbij en heeft een
+tickettype dat te koop is. Uitverkochte events blijven staan (met *Uitverkocht*). Staat bij Webshop *Verkoop binnenkort*
+aan, dan staan ook events waarvan de verkoop binnenkort begint erin, met *Te koop vanaf ...*. Een event zonder tickets
+(bijvoorbeeld alleen voor vrijwilligers) staat er niet in.
 
 **Events weglaten**: met **Niet tonen** (in de shortcode `niet="..."`) laat je events weg die je niet op de site wilt,
 bijvoorbeeld een besloten avond. Zet per komma het begin van de naam (hoofdletters maken niet uit) of het
