@@ -199,7 +199,9 @@ Bij de kaarten staat op de knop **Kopen**, en bij een uitverkocht event **Bekijk
 `kooptekst="Tickets"` en `uitverkocht_tekst="Wachtlijst"` (in het blok en de widget: de velden voor de knoptekst).
 
 Een event zonder afbeelding krijgt een vlak met de datum in de kleur van je knoppen, zodat de kaart niet leeg oogt. Zijn
-er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij.
+er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij. Een event dat vandaag of morgen begint
+krijgt een label *Vandaag* of *Morgen*, en een event dat al begonnen en nog niet voorbij is *Nu bezig*; dat werkt in alle
+weergaven. Gebruikt je site een cache-plugin, dan is het label zo vers als de pagina in de cache.
 
 **Meer instellingen** (in het blok en de widget staan ze als keuzelijst):
 
@@ -222,13 +224,15 @@ twee keer op een pagina, dan gaat het maar één keer mee.
 
 **Als agenda**: met `alle="ja"` (in het blok en de widget: *Ook events zonder tickets*) staan ook de gepubliceerde
 events zonder tickets in de lijst, bijvoorbeeld een jaarvergadering of een open dag. Die hebben geen link, prijs of knop,
-alleen de datum, de plaats en (als die er is) de afbeelding:
+alleen de datum, de plaats en (als die er is) de afbeelding. Heeft zo'n event in EventVOX een beschrijving, dan staat er
+**Meer informatie** onder: een tik klapt de beschrijving open, met de opmaak (vet, alinea's, lijstjes). Zonder
+beschrijving staat er geen *Meer informatie*.
 
 ```
 [eventvox_events weergave="kaarten" alle="ja"]
 ```
 
-![Komende events als agenda]({{ '/assets/images/wordpress-events-agenda.png' | relative_url }})
+![Komende events als agenda, met Nu bezig, Morgen en Meer informatie opengeklapt]({{ '/assets/images/wordpress-events-agenda.png' | relative_url }})
 
 {: .note }
 Welke events er in de lijst staan: dezelfde als in de webshop. Een event is gepubliceerd, nog niet voorbij en heeft een
