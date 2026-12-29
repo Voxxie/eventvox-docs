@@ -162,7 +162,7 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 | Wat | Shortcode | Toont |
 |-----|-----------|-------|
 | Aanbod | `[eventvox_aanbod]` | Wat er nog te koop is: per event de tickets met prijs en *Nog 12* of *Uitverkocht*, een knop **Kopen**, en de producten. Zie [Aanbod](#aanbod) |
-| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's). Als lijst, kaarten of compact, en events weglaten kan ook: zie [Komende events](#komende-events) |
+| Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's). Als lijst, kaarten, compact of in een zijbalk, en events weglaten kan ook: zie [Komende events](#komende-events) |
 | Pick-Up rondes | `[eventvox_pickup_rondes aantal="5"]` | De ophaalrondes die nog plaats hebben, met een knop **Aanmelden** |
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
@@ -189,19 +189,35 @@ Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 |----------|-----|
 | `lijst` (standaard) | Onder elkaar, met de afbeelding links |
 | `kaarten` | Naast elkaar als kaarten, met de afbeelding boven en per event een knop. Op een telefoon onder elkaar (zie ook `kolommen`) |
-| `compact` | Eén regel per event: de datum, de naam en de prijs, zonder afbeelding. Handig in een zijbalk |
+| `compact` | Eén regel per event: de datum, de naam en de prijs, zonder afbeelding |
+| `zijbalk` | Smal, voor een zijbalk of footer: een klein datumvlak, de naam, de dag en de tijd. Zonder prijs, afbeelding of knop per event; in de shortcode zonder `aantal` de eerstvolgende 3 |
 
 ![Komende events als kaarten]({{ '/assets/images/wordpress-events-kaarten.png' | relative_url }})
 
 ![Komende events compact]({{ '/assets/images/wordpress-events-compact.png' | relative_url }})
 
+![Komende events in de zijbalk]({{ '/assets/images/wordpress-events-zijbalk.png' | relative_url }}){: style="max-width: 300px" }
+
 Bij de kaarten staat op de knop **Kopen**, en bij een uitverkocht event **Bekijken**. Beide teksten kies je zelf:
 `kooptekst="Tickets"` en `uitverkocht_tekst="Wachtlijst"` (in het blok en de widget: de velden voor de knoptekst).
 
 Een event zonder afbeelding krijgt een vlak met de datum in de kleur van je knoppen, zodat de kaart niet leeg oogt. Zijn
-er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij. Een event dat vandaag of morgen begint
-krijgt een label *Vandaag* of *Morgen*, en een event dat al begonnen en nog niet voorbij is *Nu bezig*; dat werkt in alle
-weergaven. Gebruikt je site een cache-plugin, dan is het label zo vers als de pagina in de cache.
+er nog 20 of minder tickets te koop, dan staat er een label *Nog 12 tickets* bij. Sluit de verkoop binnen 48 uur (de
+einddatum van de verkoop bij het tickettype in EventVOX), dan staat er *Laatste kans*. Heeft een van de tickettypes
+die te koop zijn geen einddatum, dan komt dat label er niet. Een event dat vandaag of morgen begint krijgt een label
+*Vandaag* of *Morgen*, en een event dat al begonnen en nog niet voorbij is *Nu bezig*. De labels staan in alle
+weergaven. Gebruikt je site een cache-plugin, dan is een label zo vers als de pagina in de cache.
+
+Elk label en het datumvlak staan standaard aan en zijn apart uit te zetten:
+
+| Shortcode | Blok | Widget | Zet uit |
+|-----------|------|--------|---------|
+| `label_tickets="nee"` | *Label Nog 12 tickets* | *Geen label Nog 12 tickets* | *Nog 12 tickets* |
+| `label_laatste_kans="nee"` | *Label Laatste kans* | *Geen label Laatste kans* | *Laatste kans* |
+| `label_dag="nee"` | *Label Nu bezig / Vandaag / Morgen* | *Geen label Nu bezig / Vandaag / Morgen* | *Nu bezig*, *Vandaag* en *Morgen* |
+| `datumvlak="nee"` | *Datumvlak bij een event zonder afbeelding* | *Geen datumvlak bij een event zonder afbeelding* | Het datumvlak (de kaart begint dan met de naam) |
+
+In het blok zet je de schakelaar uit, in de widget zet je het vinkje *Geen ...* aan.
 
 **Meer instellingen** (in het blok en de widget staan ze als keuzelijst):
 
@@ -211,6 +227,8 @@ weergaven. Gebruikt je site een cache-plugin, dan is het label zo vers als de pa
 | `knop_uitlijning="midden"` | Plaats van de knop naar de webshop | De knop *Naar de webshop* onder de lijst links (standaard), in het `midden` of `rechts` |
 | `zoekmachines="nee"` | Gegevens voor zoekmachines (Google) | Zie hieronder; standaard aan |
 | `alle="ja"` | Ook events zonder tickets (als agenda) | Ook de events zonder tickets in de verkoop, zie hieronder |
+| `zonder_tickets_tekst="Vrij toegankelijk"` | Tekst bij een event zonder tickets | Met `alle="ja"`: deze tekst op de plek van de prijs, bijvoorbeeld *Vrij toegankelijk* of *Alleen voor leden* |
+| `uitverkocht="nee"` | Uitverkochte events niet tonen | Laat uitverkochte events weg; je krijgt toch het aantal events dat je vraagt |
 
 ```
 [eventvox_events weergave="kaarten" kolommen="3" knop_uitlijning="midden"]
@@ -229,14 +247,14 @@ alleen de datum, de plaats en (als die er is) de afbeelding. Heeft zo'n event in
 beschrijving staat er geen *Meer informatie*.
 
 ```
-[eventvox_events weergave="kaarten" alle="ja"]
+[eventvox_events weergave="kaarten" alle="ja" zonder_tickets_tekst="Vrij toegankelijk"]
 ```
 
 ![Komende events als agenda, met Nu bezig, Morgen en Meer informatie opengeklapt]({{ '/assets/images/wordpress-events-agenda.png' | relative_url }})
 
 {: .note }
 Welke events er in de lijst staan: dezelfde als in de webshop. Een event is gepubliceerd, nog niet voorbij en heeft een
-tickettype dat te koop is. Uitverkochte events blijven staan (met *Uitverkocht*). Staat bij Webshop *Verkoop binnenkort*
+tickettype dat te koop is. Uitverkochte events blijven staan (met *Uitverkocht*), behalve met `uitverkocht="nee"`. Staat bij Webshop *Verkoop binnenkort*
 aan, dan staan ook events waarvan de verkoop binnenkort begint erin, met *Te koop vanaf ...*. Een event zonder tickets
 (bijvoorbeeld alleen voor vrijwilligers) staat er niet in, behalve met `alle="ja"`. Een concept, een geannuleerd of een
 voorbij event staat er nooit in.
