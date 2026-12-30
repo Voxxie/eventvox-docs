@@ -163,10 +163,19 @@ Kleine blokken voor een pagina of de zijbalk, als blok, als shortcode of als wid
 |-----|-----------|-------|
 | Aanbod | `[eventvox_aanbod]` | Wat er nog te koop is: per event de tickets met prijs en *Nog 12* of *Uitverkocht*, een knop **Kopen**, en de producten. Zie [Aanbod](#aanbod) |
 | Komende events | `[eventvox_events aantal="5"]` | De events die in de webshop te koop zijn, met datum, plaats en *vanaf € 3,50* (of *Uitverkocht*), en een knop naar de webshop. Met `leeg="Kaartverkoop start 1 juli"` je eigen tekst als er niets te koop is; met `event="..."` alleen dat event (meer kan met komma's). Als lijst, kaarten, compact of in een zijbalk, en events weglaten kan ook: zie [Komende events](#komende-events) |
+| Aftellen | `[eventvox_aftellen]` | Aftellen tot het volgende event of tot de start van de kaartverkoop, met een knop. Zie [Aftellen](#aftellen) |
 | Pick-Up rondes | `[eventvox_pickup_rondes aantal="5"]` | De ophaalrondes die nog plaats hebben, met een knop **Aanmelden** |
 | Vrijwilliger worden | `[eventvox_vrijwilliger_worden]` | Je tekst voor nieuwe vrijwilligers (Webshop > Extra) met een knop **Word vrijwilliger**. Met `intro="nee"` alleen de knop (in het blok: **Tekst tonen** uit) |
 
 De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een eigen tekst (`tekst="..."`).
+
+{: .tip }
+Liever klikken dan typen? Onderaan **Instellingen → EventVOX** staat **Shortcode maken**. Kies bij *Wat wil je maken?*
+een van de shortcodes op deze pagina (ook de webshop en de andere EventVOX-pagina's), zet de opties aan, zie meteen een
+voorbeeld met je eigen events en kopieer de shortcode met **Kopiëren** naar je pagina (in een blok *Shortcode*). Alleen
+beheerders van de site zien dit.
+
+![Shortcode maken bij Instellingen → EventVOX, met Aftellen gekozen]({{ '/assets/images/wordpress-shortcode-maken.png' | relative_url }})
 
 **Niets te tonen?** Pick-Up rondes, Komende events, Aanbod en Sponsoren tonen dan een korte melding. Met `leeg="..."`
 zet je daar je eigen tekst neer, bijvoorbeeld `[eventvox_pickup_rondes leeg="De rondes voor 2027 komen in januari"]`.
@@ -183,13 +192,7 @@ Prijzen en beschikbaarheid (Aanbod, *vanaf € …* bij Komende events) worden e
 ### Komende events
 
 Het blok **EventVOX komende events**, de widget en `[eventvox_events]` tonen de events die in de webshop te koop zijn.
-
-{: .tip }
-Liever klikken dan typen? Onderaan **Instellingen → EventVOX** staat **Shortcode maken: komende events**. Je kiest daar
-alle opties hieronder, ziet meteen een voorbeeld met je eigen events en kopieert de shortcode met **Kopiëren** naar je
-pagina (in een blok *Shortcode*). Alleen beheerders van de site zien dit.
-
-![Shortcode maken bij Instellingen → EventVOX]({{ '/assets/images/wordpress-shortcode-maken.png' | relative_url }})
+Alle opties hieronder kun je ook aanklikken bij [Shortcode maken](#widgets).
 
 Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 
@@ -281,6 +284,17 @@ Ook dan komen er zoveel events als bij `aantal` staat: de weggelaten events tell
 Wil je juist alleen bepaalde events tonen, gebruik dan `event="..."` (met de ID's) of `event_naam="..."` (het begin van
 de naam). Zie [Een event op naam kiezen](#een-event-op-naam-kiezen).
 
+**Zoeken en filteren**: met `filter="ja"` (in het blok **Zoeken en filteren**) staat boven de lijst een zoekveld, en als
+er meer dan één is een keuze van plaats en van maand. Bezoekers zien meteen alleen de events die passen; hoofdletters en
+accenten maken niet uit (*cafe* vindt *Café Het Anker*). Zonder `aantal` komen er dan 20 events, zodat er iets te zoeken
+valt. Handig op een agendapagina:
+
+```
+[eventvox_events weergave="kaarten" alle="ja" filter="ja" kolommen="3"]
+```
+
+![Komende events met zoeken en filteren, februari gekozen]({{ '/assets/images/wordpress-events-filter.png' | relative_url }})
+
 ### Aanbod
 
 Laat bezoekers op je eigen site zien welke tickets er nog zijn, zonder dat ze hoeven in te loggen. Zet het blok
@@ -309,6 +323,63 @@ is, daaronder de webshop om meteen te bestellen.
 
 De widget **EventVOX: Aanbod** is dezelfde lijst voor een zijbalk, zonder de producten. Ook daar kun je één evenement
 kiezen.
+
+### Aftellen
+
+Maak bezoekers nieuwsgierig met een klok die aftelt: het blok **EventVOX aftellen**, de widget **EventVOX: Aftellen** of
+de shortcode. Er staan de naam van het event, de dagen, uren, minuten en seconden, de datum en plaats, en een knop
+**Kaarten kopen**. De klok loopt in de browser door, ook als je site met een cache werkt.
+
+| Shortcode | Wat |
+|-----------|-----|
+| `[eventvox_aftellen]` | Tot het eerstvolgende event dat in de webshop te koop is |
+| `[eventvox_aftellen event_naam="Nieuwjaarsconcert"]` | Tot het eerstvolgende event waarvan de naam zo begint (of `event="..."` met het ID). Ook een event zonder tickets |
+| `[eventvox_aftellen tot="verkoop"]` | Tot de start van de kaartverkoop (het eerstvolgende event waarvan de verkoop nog moet beginnen, of het gekozen event). De knop verschijnt pas als de verkoop begint |
+| `seconden="nee"` | Zonder de seconden |
+| `knop="Naar de quiz"` | Een eigen tekst op de knop |
+| `klaar="We zijn begonnen!"` | De tekst als het zover is |
+
+Is het zover, dan verdwijnt de klok. Tot het einde van het event staat er dan *Nu bezig*, of bij de kaartverkoop
+*De kaartverkoop is begonnen!* met de knop. Is het event voorbij, dan staat er *Dit event is voorbij* (of je eigen tekst
+met `leeg="..."`, of niets met `leeg=""`).
+
+![Aftellen tot het Nieuwjaarsconcert]({{ '/assets/images/wordpress-aftellen.png' | relative_url }})
+
+## Een pagina per event
+
+Geef elk event een eigen pagina op je site, met een eigen adres dat je kunt delen en dat Google vindt:
+
+1. Maak een pagina, bijvoorbeeld **Agenda**, met wat je erboven wilt hebben (of leeg).
+2. Kies die pagina bij **Instellingen → EventVOX → Pagina per event**.
+
+Elk event uit de webshop en de agenda krijgt dan een pagina onder die pagina, met de naam in het adres, bijvoorbeeld
+`jouwsite.nl/agenda/nieuwjaarsconcert/`. Daarop staan:
+
+- de afbeelding, de datum en tijd, de plaats en de labels (*Nog 12 tickets*, *Morgen*, ...);
+- de beschrijving uit EventVOX;
+- de tickets met prijs en een knop **Kopen** (naar je pagina met de webshop);
+- een link *← Alle events* terug naar de pagina.
+
+De titel van de pagina, de titel in Google en het voorbeeld als iemand de link deelt (op WhatsApp of Facebook) zijn die
+van het event, met de afbeelding. De pagina's staan ook in de sitemap van je site. Werk je met Yoast SEO of Rank Math,
+dan krijgen die de titel en de beschrijving van het event.
+
+Komende events linkt vanaf dat moment met de naam en de afbeelding naar de pagina van het event, ook bij een event
+zonder tickets (`alle="ja"`). De knop **Kopen** gaat nog steeds rechtstreeks naar de webshop. Wil je in een lijst toch
+alles naar de webshop laten gaan, zet dan `eventpagina="nee"` (in het blok en de widget is er een schakelaar). Aftellen
+linkt met de naam ook naar de pagina van het event.
+
+**Waar komt het event op de pagina?** Staat de shortcode `[eventvox_event]` (of het blok **EventVOX event**) op de pagina,
+dan komt het event op die plek, onder of boven je eigen tekst. Op de pagina zelf (zonder event in het adres) staan daar
+de komende events als kaarten, zodat de pagina meteen een agenda is. Zonder die shortcode toont de pagina met een event
+in het adres alleen het event.
+
+![De pagina van het Nieuwjaarsconcert op de site]({{ '/assets/images/wordpress-eventpagina.png' | relative_url }})
+
+{: .note }
+Het adres komt van de naam van het event. Hebben twee events dezelfde naam, dan komt de datum erachter
+(`/agenda/pubquiz-2027-03-19/`). Een event dat voorbij is of niet meer gepubliceerd, geeft *Pagina niet gevonden*.
+Verander je de naam in EventVOX, dan verandert ook het adres.
 
 ## Sponsoren
 
