@@ -173,7 +173,8 @@ De tekst op de knop kies je zelf (`knop="..."`); bij Vrijwilliger worden ook een
 Liever klikken dan typen? Onderaan **Instellingen → EventVOX** staat **Shortcode maken**. Kies bij *Wat wil je maken?*
 een van de shortcodes op deze pagina (ook de webshop en de andere EventVOX-pagina's), zet de opties aan, zie meteen een
 voorbeeld met je eigen events en kopieer de shortcode met **Kopiëren** naar je pagina (in een blok *Shortcode*). Alleen
-beheerders van de site zien dit.
+beheerders van de site zien dit. Het voorbeeld werkt net als op de site: het aftellen loopt, je bladert door de kalender
+en je kunt zoeken en filteren. Dat geldt ook voor het voorbeeld van een blok in de blokeditor.
 
 ![Shortcode maken bij Instellingen → EventVOX, met Aftellen gekozen]({{ '/assets/images/wordpress-shortcode-maken.png' | relative_url }})
 
@@ -285,6 +286,18 @@ Ook dan komen er zoveel events als bij `aantal` staat: de weggelaten events tell
 Wil je juist alleen bepaalde events tonen, gebruik dan `event="..."` (met de ID's) of `event_naam="..."` (het begin van
 de naam). Zie [Een event op naam kiezen](#een-event-op-naam-kiezen).
 
+**Alleen op een plaats of met een woord**: met `plaats="..."` toon je alleen de events waarvan de plaats dat bevat, en met
+`zoek="..."` alleen de events met die woorden in de naam of de plaats. Zo maak je bijvoorbeeld een agenda per zaal of
+een pagina met alleen de concerten. Meer plaatsen zet je per komma; hoofdletters en accenten maken niet uit. In het blok
+en bij **Shortcode maken** heet dat *Alleen deze events*. Het werkt ook bij de kalender en de terugblik.
+
+```
+[eventvox_events weergave="kaarten" alle="ja" plaats="Dorpshuis, Kerk"]
+[eventvox_events weergave="kalender" alle="ja" zoek="concert"]
+```
+
+Dit is een vaste keuze van jou; met `filter="ja"` kiezen bezoekers zelf.
+
 **Zoeken en filteren**: met `filter="ja"` (in het blok **Zoeken en filteren**) staat boven de lijst een zoekveld, en als
 er meer dan één is een keuze van plaats en van maand. Bezoekers zien meteen alleen de events die passen; hoofdletters en
 accenten maken niet uit (*cafe* vindt *Café Het Anker*). Zonder `aantal` komen er dan 20 events, zodat er iets te zoeken
@@ -301,7 +314,9 @@ valt. Handig op een agendapagina:
 Met `weergave="kalender"` (in het blok bij **Weergave**: *Kalender (per maand)*) staan de komende events in een
 maandkalender, maandag eerst, met de tijd en de naam op hun dag. De naam klikt door naar de
 [pagina van het event](#een-pagina-per-event) of naar de webshop. Met de pijltjes bovenaan blader je naar de vorige of
-volgende maand, zolang er events zijn. De kalender begint bij de eerste maand waarin iets staat.
+volgende maand, zolang er events zijn (hoogstens twee jaar vooruit); dat gaat meteen, zonder de pagina opnieuw te laden.
+Het adres van de pagina gaat mee, zodat je een link naar een bepaalde maand kunt delen. De kalender begint bij de eerste
+maand waarin iets staat.
 
 ```
 [eventvox_events weergave="kalender" alle="ja"]
@@ -412,7 +427,8 @@ Elk event uit de webshop en de agenda krijgt dan een pagina onder die pagina, me
 
 De titel van de pagina, de titel in Google en het voorbeeld als iemand de link deelt (op WhatsApp of Facebook) zijn die
 van het event, met de afbeelding. De pagina's staan ook in de sitemap van je site. Werk je met Yoast SEO of Rank Math,
-dan krijgen die de titel en de beschrijving van het event.
+dan krijgen die de titel en de beschrijving van het event, en staan de pagina's in hun sitemap (via een eigen
+`eventvox-sitemap.xml`).
 
 Komende events linkt vanaf dat moment met de naam en de afbeelding naar de pagina van het event, ook bij een event
 zonder tickets (`alle="ja"`). De knop **Kopen** gaat nog steeds rechtstreeks naar de webshop. Wil je in een lijst toch
@@ -460,6 +476,16 @@ Voor de zijbalk is er de widget **EventVOX: Sponsoren**: één raster met logo's
 Begin januari staat er nog niemand: de pagina toont de sponsoren van het lopende jaar. Zet de sponsoren voor het nieuwe
 jaar op actief (met **Jaar toevoegen** neem je de afspraken van vorig jaar over), of toon tijdelijk vorig jaar met
 bijvoorbeeld `jaar="2026"`.
+
+## Werkt de koppeling?
+
+Bij **Hulpmiddelen → Sitegezondheid** controleert WordPress ook de **Koppeling met EventVOX**: of je site EventVOX kan
+bereiken en of de organisatie bij **Instellingen → EventVOX** klopt. Gaat er iets mis, dan staat het daar bij de
+kritieke problemen, met de fout en sinds wanneer het speelt.
+
+Is EventVOX even niet bereikbaar (een storing, of de server van je hoster mag tijdelijk geen verbinding maken), dan toont
+je site de events die hij de afgelopen week het laatst van EventVOX kreeg. Bezoekers zien dus geen lege agenda. Blijft
+het zo, vraag je hoster dan of de server verbinding mag maken met EventVOX.
 
 ## Updates
 
