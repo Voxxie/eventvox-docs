@@ -202,6 +202,7 @@ Hoe ze eruitzien kies je met **Weergave** (in de shortcode `weergave="..."`):
 | `kaarten` | Naast elkaar als kaarten, met de afbeelding boven en per event een knop. Op een telefoon onder elkaar (zie ook `kolommen`) |
 | `compact` | Eén regel per event: de datum, de naam en de prijs, zonder afbeelding |
 | `zijbalk` | Smal, voor een zijbalk of footer: een klein datumvlak, de naam, de dag en de tijd. Zonder prijs, afbeelding of knop per event; in de shortcode zonder `aantal` de eerstvolgende 3 |
+| `kalender` | Een maand als kalender, met de events op hun dag. Zie [Als kalender](#als-kalender) |
 
 ![Komende events als kaarten]({{ '/assets/images/wordpress-events-kaarten.png' | relative_url }})
 
@@ -295,6 +296,39 @@ valt. Handig op een agendapagina:
 
 ![Komende events met zoeken en filteren, februari gekozen]({{ '/assets/images/wordpress-events-filter.png' | relative_url }})
 
+#### Als kalender
+
+Met `weergave="kalender"` (in het blok bij **Weergave**: *Kalender (per maand)*) staan de komende events in een
+maandkalender, maandag eerst, met de tijd en de naam op hun dag. De naam klikt door naar de
+[pagina van het event](#een-pagina-per-event) of naar de webshop. Met de pijltjes bovenaan blader je naar de vorige of
+volgende maand, zolang er events zijn. De kalender begint bij de eerste maand waarin iets staat.
+
+```
+[eventvox_events weergave="kalender" alle="ja"]
+```
+
+Een event van meer dagen staat op elke dag; een feest dat tot na middernacht duurt (tot 6 uur 's ochtends) alleen op de
+eerste. Op een telefoon staan alleen de dagen met een event onder elkaar.
+
+![Komende events als kalender]({{ '/assets/images/wordpress-kalender.png' | relative_url }})
+
+![De kalender op een telefoon]({{ '/assets/images/wordpress-kalender-mobiel.png' | relative_url }}){: style="max-width: 360px" }
+
+#### Terugblik
+
+Laat zien wat je al georganiseerd hebt: met `voorbij="ja"` (in het blok **Voorbije events (terugblik)**) staan de events
+die voorbij zijn erin, de laatste eerst, in elke weergave behalve de kalender. Met `jaar="2026"` alleen de events van dat
+jaar, bijvoorbeeld voor een pagina per jaar.
+
+```
+[eventvox_events weergave="kaarten" voorbij="ja" kolommen="3" aantal="12"]
+```
+
+Er staan geen prijzen, labels of knoppen bij, en de namen linken niet naar de webshop. Heeft een event een beschrijving,
+dan kan de bezoeker die openklappen met **Meer informatie**. Concepten en geannuleerde events staan er nooit in.
+
+![Een terugblik met de voorbije events als kaarten]({{ '/assets/images/wordpress-terugblik.png' | relative_url }})
+
 ### Aanbod
 
 Laat bezoekers op je eigen site zien welke tickets er nog zijn, zonder dat ze hoeven in te loggen. Zet het blok
@@ -344,6 +378,22 @@ Is het zover, dan verdwijnt de klok. Tot het einde van het event staat er dan *N
 met `leeg="..."`, of niets met `leeg=""`).
 
 ![Aftellen tot het Nieuwjaarsconcert]({{ '/assets/images/wordpress-aftellen.png' | relative_url }})
+
+## Kant-en-klare indelingen
+
+Wil je snel een pagina neerzetten? In de blokeditor staan bij **+ → Patronen → EventVOX** indelingen die je met één klik
+invoegt en daarna aanpast (tekst, kopjes, instellingen van de blokken):
+
+| Patroon | Wat |
+|---------|-----|
+| Agenda met zoeken | Alle komende events als kaarten, ook zonder tickets, met een zoekveld en een keuze van plaats en maand |
+| Kalender | De komende events per maand |
+| Voorpagina | Aftellen tot het volgende event, met daaronder de eerstvolgende drie als kaarten |
+| Terugblik | De voorbije events als kaarten |
+| Sponsoren | De logo's van de sponsoren van dit jaar |
+| Vrijwilliger worden | Een oproep met de knop om je aan te melden |
+
+![De patronen van EventVOX in de blokeditor]({{ '/assets/images/wordpress-patronen.png' | relative_url }})
 
 ## Een pagina per event
 
