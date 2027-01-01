@@ -86,11 +86,39 @@ Een **mailing** is een mailtemplate dat je naar een groep stuurt. Ga naar **Comm
 3. Schrijf de tekst in de editor: koppen, vet, kleuren, opsommingen, links, **knoppen** en afbeeldingen.
 4. Met **Invoegen** zet je **placeholders** in de tekst, zoals `{voornaam}`, `{aanhef}` of `{organisatie}`. Die
    worden per ontvanger ingevuld.
+   Met **Blok** zet je een vast stuk tekst in de mail, zoals een kop met het logo of een voettekst (zie
+   [Blokken](#blokken)).
 5. Optioneel: een **bijlage** (uploaden, of een link naar een bestand; maximaal 10 MB). De ontvanger krijgt het bestand
    met de naam zoals je het uploadde (letters met een accent verliezen het accent: *café* wordt *cafe*).
 
 Klik op **Test naar mij** om hem eerst zelf te ontvangen. Met **Op een telefoon** (boven de tekst) zie je hoe de mail
 eruitziet op het scherm van een telefoon, ook voordat je opslaat.
+
+### Controle
+
+Rechts op de pagina van een mailing staat **Controle**. EventVOX kijkt de mail na op dingen waardoor hij in de spam
+kan belanden of slecht leest, van de tekst zoals hij op dat moment in de editor staat. Na een wijziging klik je op
+**Opnieuw**. Een waarschuwing (driehoekje) kun je beter oplossen; een tip (i) is een suggestie.
+
+- **Onderwerp**: grotendeels in hoofdletters, meerdere uitroeptekens, of te lang om op een telefoon helemaal te zien.
+- **Tekst**: bijna geen tekst, of vooral afbeeldingen met weinig tekst. Zet de belangrijkste informatie ook als tekst
+  in de mail; veel mensen hebben afbeeldingen uit staan.
+- **Afbeeldingen zonder omschrijving** (alt-tekst): vul die onder **HTML** in, bij `alt=""`.
+- **Links**: een link met `http://` in plaats van `https://`, een verkorte link (zoals bit.ly), of een link die een
+  ander adres toont dan waar hij heen gaat. Dat laatste lijkt op phishing.
+- **Te groot**: vanaf ongeveer 100 kB kort Gmail de mail in, en valt onderaan (zoals de afmeldlink) weg.
+- **SPF en DMARC** van het domein van de mailbox: met die instellingen kunnen ontvangende mailservers nagaan dat de mail
+  echt van jullie komt. Staat er dat een record ontbreekt, vraag dan je mailprovider of wie het domein beheert om het
+  toe te voegen.
+
+### Blokken
+
+Op het tabblad **Blokken** bij Mailings maak je stukken tekst die in veel mailings terugkomen: een kop met het logo, de
+sponsoren of een voettekst met het adres. Klik op **Nieuw blok**, geef het een naam en schrijf de tekst. In de editor
+van een mailing kies je het onder **Blok**; het komt dan na de alinea waar de cursor staat.
+
+De mailing krijgt een **kopie**: wijzig je het blok later, dan blijven mailings die het al hebben zoals ze zijn. Blokken
+maken, wijzigen en verwijderen gaat met dezelfde rechten als mailings.
 
 ### Versturen
 
