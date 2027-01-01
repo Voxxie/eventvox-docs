@@ -98,6 +98,24 @@ plannen. Filter op **event**, **checkpoint** en **periode**; zonder event of per
 
 ![Scans]({{ '/assets/images/report-scans.png' | relative_url }})
 
+## Binnenkomst
+
+{: .rechten }
+**Rechten:** `scans:read`{: .recht }. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Tijdens het event zelf: wie is er al binnen en wie nog niet? **Rapportages → Binnenkomst** toont voor één dag van een
+event:
+
+- hoeveel **tickets** er voor die dag zijn, hoeveel mensen **binnen** zijn en hoeveel **nog niet gekomen**, met een balk;
+- hoeveel er in de **laatste 15 minuten** binnenkwamen;
+- de binnenkomst **per kwartier**, zodat je ziet wanneer het druk was;
+- **per ingang** (checkpoint) en per terminal: hoeveel er binnen zijn, in de laatste 15 minuten, hoeveel er zijn
+  **geweigerd** of **dubbel** gescand, en de tijd van de laatste scan. Scans in de app zonder terminal staan als
+  *Gescand in de app*.
+
+De pagina ververst vanzelf elke 30 seconden zolang hij open staat. Zo zie je bijvoorbeeld dat het bij de zij-ingang
+stil is en bij de hoofdingang druk, en kun je mensen verschuiven. Kies bovenaan het event en de dag (standaard vandaag).
+
 ## Verkoop vergelijken
 
 {: .rechten }

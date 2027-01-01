@@ -69,6 +69,11 @@ Bieden collega's een dienst aan, dan staat bovenaan Mijn rooster **Diensten om o
 **Overnemen** en de dienst is van jou. Staat er een reden bij (je bent dan al ingepland, de dienst is voor een rol of
 vanaf een leeftijd), dan kun je hem niet overnemen.
 
+Keurt de roostermaker een ruil eerst goed, dan is **Overnemen** een aanvraag. De dienst staat dan bovenaan bij **Wacht op
+goedkeuring**; je krijgt een melding zodra de roostermaker beslist. Met **Aanvraag intrekken** trek je hem terug. Heb je
+zelf een dienst aangeboden en wil een collega hem hebben, dan staat dat bij je dienst; je blijft ingepland tot de
+roostermaker het goedkeurt.
+
 ![Diensten om over te nemen]({{ '/assets/images/vrijw-swap-offers.png' | relative_url }})
 
 ### Diensten in je eigen agenda

@@ -175,6 +175,20 @@ de vrijwilliger het zelf deed).
   haal je de vrijwilliger weg, dan vervalt het aanbod.
 - Een begonnen dienst kan niet meer worden aangeboden of overgenomen.
 
+### Ruil eerst goedkeuren
+
+Wil je zelf zien wie een dienst overneemt, bijvoorbeeld bij een dienst waar ervaring nodig is? Zet bij **Bewerken** van
+het rooster **Ruil eerst goedkeuren** aan. Een collega die **Overnemen** klikt, doet dan een **aanvraag**:
+
+1. De roostermakers krijgen een pushmelding.
+2. In de kaart **Aangeboden diensten** staat de aanvraag bovenaan, met *wacht op goedkeuring* en wie de dienst wil
+   overnemen.
+3. **Goedkeuren**: de dienst gaat over naar de collega; beiden krijgen een melding. **Afwijzen**: de dienst wordt weer
+   aangeboden aan iedereen, en de collega krijgt een melding.
+
+Tot je beslist, blijft de vrijwilliger zelf ingepland. Kan de collega de dienst intussen niet meer overnemen (hij staat
+al ingepland op die tijd, de rol of leeftijd klopt niet, of de dienst is begonnen), dan zegt **Goedkeuren** waarom.
+
 ## Meldingen
 
 - Planners kunnen een pushmelding krijgen als een vrijwilliger **"kan niet"** invult voor een dienst waarvoor hij al
