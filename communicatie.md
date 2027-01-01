@@ -41,7 +41,15 @@ Ga naar **Communicatie → Mailboxen**.
   één per halve minuut. Krijg je meldingen als *Too many mails* of *Rate limited. Slow down*, zet dit getal dan lager.
 - Vraagt de mailserver toch om langzamer te versturen (*too many mails*, *slow down*, *rate limited*), dan blijft het
   bericht in de wachtrij zonder dat het als mislukte poging telt, en wacht de mailbox **10 minuten**. Daarna gaat hij
-  vanzelf verder. Bij **Instellen** staat tot wanneer de mailbox wacht; andere mailboxen versturen gewoon door.
+  vanzelf verder, **een dag lang op de helft van het tempo** (minstens 6 per uur). Bij **Instellen** staat tot wanneer
+  de mailbox wacht en tot wanneer hij langzamer gaat; andere mailboxen versturen gewoon door. Gebeurt dit vaker, zet
+  **Mailings: maximaal per uur** dan lager.
+- **Mailings: verzenduren**: kies *van* en *tot* (bijvoorbeeld 08:00 tot 21:00), dan gaan mailings alleen tussen die
+  uren de deur uit en komt een grote mailing niet midden in de nacht binnen. Wat overblijft gaat de volgende ochtend
+  verder. Laat je beide op *altijd* staan, dan verstuurt EventVOX op elk uur. Meldingen en bestelmails gaan altijd.
+- In het overzicht van **Mailboxen** toont de kolom **Mailings** per mailbox hoeveel berichten er wachten, hoeveel er
+  het afgelopen uur zijn verstuurd (met het maximum), en of de mailbox pauzeert, langzamer gaat of buiten de
+  verzenduren zit.
 
 ### Handtekeningen
 
@@ -79,9 +87,10 @@ Een **mailing** is een mailtemplate dat je naar een groep stuurt. Ga naar **Comm
 4. Met **Invoegen** zet je **placeholders** in de tekst, zoals `{voornaam}`, `{aanhef}` of `{organisatie}`. Die
    worden per ontvanger ingevuld.
 5. Optioneel: een **bijlage** (uploaden, of een link naar een bestand; maximaal 10 MB). De ontvanger krijgt het bestand
-   met de naam zoals je het uploadde (letters met een accent worden daarbij een `_`).
+   met de naam zoals je het uploadde (letters met een accent verliezen het accent: *café* wordt *cafe*).
 
-Klik op **Test naar mij** om hem eerst zelf te ontvangen.
+Klik op **Test naar mij** om hem eerst zelf te ontvangen. Met **Op een telefoon** (boven de tekst) zie je hoe de mail
+eruitziet op het scherm van een telefoon, ook voordat je opslaat.
 
 ### Versturen
 
@@ -162,9 +171,22 @@ versturen gekozen.
 
 ### Wat er verstuurd is
 
-Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke 5 minuten een deel. Open een
+Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verstuurt elke paar minuten een deel. Open een
 verzending voor de berichten met hun status, en gebruik **Mislukte opnieuw** of **Wachtende annuleren**. Een geplande
 verzending kun je naar een **ander moment** zetten of **nu versturen**.
+
+Zolang er berichten wachten, staat bij de verzending **Ongeveer klaar** met het tijdstip, het tempo van de mailbox en
+eventueel de verzenduren. Die tijd zie je ook al in het venster **Versturen**, zodra je de ontvangers kiest: zo weet je
+vooraf of een grote mailing vandaag nog klaar is. Ook staat erbij of de mailbox nu pauzeert, buiten de verzenduren zit,
+en hoe vaak de mailserver om langzamer versturen vroeg.
+
+**Mislukte opnieuw** probeert alleen berichten opnieuw die **tijdelijk** mislukten (de server was even niet bereikbaar,
+de mailbox van de ontvanger zat vol). Een adres dat **voorgoed geweigerd** is, bijvoorbeeld omdat het niet bestaat, staat
+in de lijst met *Voorgoed geweigerd* en wordt overgeslagen; de melding zegt hoeveel.
+
+Is een verzending klaar, dan krijg jij (wie hem verstuurde) een **pushmelding** *Mailing verstuurd* met hoeveel er zijn
+verstuurd en mislukt. Die zet je aan of uit in **Mijn profiel → Meldingen**; als beheerder pas je de tekst aan bij
+[Notificaties](#notificaties).
 
 Staat bij een wachtend bericht *De mailserver vraagt om langzamer te versturen; dit bericht gaat later vanzelf*, dan
 hoef je niets te doen: de mailbox wacht even en verstuurt het daarna (zie **Mailings: maximaal per uur** bij
