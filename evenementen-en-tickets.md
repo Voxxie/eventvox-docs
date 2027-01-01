@@ -39,9 +39,16 @@ Ga naar **Evenementen → Events**. Je ziet alle events van je organisatie, met 
    één event voor alle abonnementen: dan staat het niet bij de events die nu bezig zijn, de komende events en de
    verkoop op het dashboard. Het blijft gewoon in de webshop, bij het scannen en in de rapportages. Op de eventpagina
    zie je dan **Niet op het dashboard** naast de naam.
-6. Klik op **Event aanmaken**.
+6. **Herinnering vóór het event sturen** (alleen met de webshop): staat standaard aan. Staat bij
+   [Notificaties]({{ '/communicatie/#notificaties' | relative_url }}) de *Herinnering vóór het event* aan, dan krijgt
+   iedereen met een ticket vooraf een mail met de tijd, de plaats en de tickets als PDF. Met **Eigen tekst in de
+   herinnering** zet je er iets bij voor dit event, bijvoorbeeld waar je kunt parkeren of wat je meeneemt. Zet de
+   schakelaar uit voor een event waarvoor geen herinnering hoeft, zoals een doorlopend event voor abonnementen.
+7. Klik op **Event aanmaken**.
 
 ![Nieuw event]({{ '/assets/images/event-new.png' | relative_url }})
+
+![Herinnering bij een event]({{ '/assets/images/event-reminder.png' | relative_url }})
 
 {: .tip }
 Werk je aan een event dat nog niet af is? Laat het op **Concept** staan tot alles klopt, en publiceer het dan.
