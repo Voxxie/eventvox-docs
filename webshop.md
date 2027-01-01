@@ -122,6 +122,27 @@ link niet meer.
   [mailing]({{ '/communicatie/#versturen' | relative_url }}) kan dan alleen naar wie ja zei, bijvoorbeeld een mailing met
   een kortingscode of een nieuw event. Berichten over zijn eigen tickets en bestellingen krijgt hij hoe dan ook.
 
+### Een ticket overdragen
+
+Kan een koper zelf niet, en wil hij zijn ticket aan iemand anders geven (een vriend, of iemand die het overkoopt)? Dat
+kan bij een tickettype waarbij je **Over te dragen door de koper** hebt aangezet (bij **Webshop** in het tickettype).
+
+1. De koper opent het ticket in de webshop en klikt op **Overdragen**.
+2. Hij vult het e-mailadres in (en eventueel de naam) en klikt op **Versturen**.
+3. De ander krijgt een mail met de knop **Ticket overnemen**. De link werkt 14 dagen en één keer.
+4. De ander logt in of maakt een account aan en klikt op **Ticket overnemen**. Het ticket staat dan op zijn naam, met
+   een **nieuwe QR-code**. De oude QR-code werkt niet meer.
+
+![Ticket overnemen]({{ '/assets/images/shop-transfer-claim.png' | relative_url }})
+
+Zolang de ander het ticket niet heeft overgenomen, blijft het van de koper; bij het ticket staat dan *Doorgestuurd naar …*
+met **Link intrekken**. In de bestelling van de koper staat een overgedragen ticket als *Overgedragen*. De betaling
+blijft bij de oorspronkelijke bestelling: over geld spreken koper en ontvanger zelf iets af.
+
+{: .let_op }
+Overdragen kan niet bij een ticket dat al gescand is, niet meer geldig is, een abonnement, een ticket dat een rol geeft
+of afneemt, een groepsticket of een fysiek ticket. Een koper kan hoogstens 5 keer per kwartier een ticket doorsturen.
+
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,

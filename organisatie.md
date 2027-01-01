@@ -7,7 +7,7 @@ permalink: /organisatie/
 # Organisatie
 {: .no_toc }
 
-Gebruikers, rollen en rechten, tijdelijke rechten, API-tokens, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, en het logboek.
+Gebruikers, rollen en rechten, tijdelijke rechten, API-tokens, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, het logboek en de bewaartermijn van persoonsgegevens.
 {: .fs-6 .fw-300 }
 
 1. TOC
@@ -145,6 +145,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Rapportages → Herkomst | `orders:read`{: .recht } | – |
 | Rapportages → Activiteit | `logs:read`{: .recht } | – |
 | Rapportages → Scans | `scans:read`{: .recht } | – |
+| Rapportages → Binnenkomst | `scans:read`{: .recht } | – |
 | Rapportages → Verkoop vergelijken | `orders:read`{: .recht } | – |
 | Rapportages → Scans vergelijken | `scans:read`{: .recht } | – |
 | Rapportages → Rol en abonnement | `roles:read`{: .recht } en `subscriptions:read`{: .recht } | – |
@@ -155,6 +156,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Organisatie → API-tokens | `api_tokens:create`{: .recht } of `api_tokens:manage`{: .recht } | `api_tokens:manage`{: .recht }: applicatie-accounts en alle tokens van de organisatie |
 | Organisatie → Telefoonboek | `users:read`{: .recht } | `users:update`{: .recht } |
 | Organisatie → Logboek | `logs:read`{: .recht } | – |
+| Organisatie → Bewaartermijn | `tenants:read`{: .recht } | `tenants:update`{: .recht } |
 | Platform → Tenants | – | Iedereen (je eigen organisaties); logo en huisstijl zonder webshop: `tenants:update`{: .recht } |
 
 ## Tijdelijke rechten
@@ -385,3 +387,29 @@ periode en zoekterm. Klik bij een regel op **Bekijken** voor de details.
 
 Op veel pagina's (een event, ticket, vrijwilliger, checkpoint, …) staat een link **Geschiedenis in het logboek**: die opent het
 logboek met alleen wat over dat ene ding gaat.
+
+## Bewaartermijn
+
+{: .rechten }
+**Rechten:** `tenants:read`{: .recht }; `tenants:update`{: .recht } om hem te wijzigen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Volgens de AVG bewaar je persoonsgegevens niet langer dan nodig. Bij **Organisatie → Bewaartermijn** kies je hoe lang
+EventVOX ze na het laatste event bewaart: 1 tot 20 jaar.
+
+Standaard is er **geen bewaartermijn**: er staat dan *Er is geen bewaartermijn ingesteld: persoonsgegevens blijven altijd
+bewaard.* EventVOX wist dan niets vanzelf. Kies je organisatie een termijn, dan maakt EventVOX elke nacht anoniem:
+
+- **deelnemers** waarvan elk event langer geleden is dan de termijn: de naam wordt *Geanonimiseerd*; geboortedatum,
+  e-mail, telefoon en adres gaan weg, net als hun antwoorden op vragenlijsten;
+- **adressen van Pick-Up-rondes** die langer geleden zijn (de plaats blijft, voor de statistieken);
+- de **gegevens van de koper** op bestellingen, pas na minstens 7 jaar (de fiscale bewaarplicht), ook als je termijn korter is.
+
+Bestellingen, tickets en bedragen blijven staan, zodat de rapportages en de boekhouding blijven kloppen. Deelnemers die
+nog een account in de webshop hebben, een lopend abonnement, of ook tickets bij een andere organisatie, blijven staan.
+
+Kies je een termijn, dan zie je rechts meteen **Wat er nu zou gaan**: hoeveel deelnemers, adressen en bestellingen de
+eerstvolgende nacht anoniem worden, nog vóór je opslaat. Bij **Opslaan** vraagt EventVOX eerst of je het zeker weet.
+Onder **Laatste keer** staat wanneer er voor het laatst iets is geanonimiseerd, en hoeveel.
+
+{: .let_op }
+Anoniem maken kan niet ongedaan worden gemaakt. Twijfel je, begin dan met een ruime termijn; korter maken kan altijd nog.
