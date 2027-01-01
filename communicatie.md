@@ -37,7 +37,11 @@ Ga naar **Communicatie → Mailboxen**.
 - Op de pagina van een mailbox: de laatste 10 berichten, **Vernieuwen**, en met het juiste recht **Instellen**:
   servers, inlog, wachtwoord, **wie de mailbox gebruiken** (rollen) en **Verbinding testen**.
 - **Mailings: maximaal per uur**: houd je aan de limiet van je mailprovider; EventVOX verstuurt dan niet meer dan dat
-  per uur vanaf deze mailbox.
+  per uur vanaf deze mailbox, **gelijkmatig verdeeld** over het uur. Bij **60** gaat er één mail per minuut uit, bij 120
+  één per halve minuut. Krijg je meldingen als *Too many mails* of *Rate limited. Slow down*, zet dit getal dan lager.
+- Vraagt de mailserver toch om langzamer te versturen (*too many mails*, *slow down*, *rate limited*), dan blijft het
+  bericht in de wachtrij zonder dat het als mislukte poging telt, en wacht de mailbox **10 minuten**. Daarna gaat hij
+  vanzelf verder. Bij **Instellen** staat tot wanneer de mailbox wacht; andere mailboxen versturen gewoon door.
 
 ### Handtekeningen
 
@@ -74,7 +78,8 @@ Een **mailing** is een mailtemplate dat je naar een groep stuurt. Ga naar **Comm
 3. Schrijf de tekst in de editor: koppen, vet, kleuren, opsommingen, links, **knoppen** en afbeeldingen.
 4. Met **Invoegen** zet je **placeholders** in de tekst, zoals `{voornaam}`, `{aanhef}` of `{organisatie}`. Die
    worden per ontvanger ingevuld.
-5. Optioneel: een **bijlage** (uploaden, of een link naar een bestand; maximaal 10 MB).
+5. Optioneel: een **bijlage** (uploaden, of een link naar een bestand; maximaal 10 MB). De ontvanger krijgt het bestand
+   met de naam zoals je het uploadde (letters met een accent worden daarbij een `_`).
 
 Klik op **Test naar mij** om hem eerst zelf te ontvangen.
 
@@ -161,6 +166,9 @@ Het tabblad **Verzonden** toont elke verzending met de voortgang. EventVOX verst
 verzending voor de berichten met hun status, en gebruik **Mislukte opnieuw** of **Wachtende annuleren**. Een geplande
 verzending kun je naar een **ander moment** zetten of **nu versturen**.
 
+Staat bij een wachtend bericht *De mailserver vraagt om langzamer te versturen; dit bericht gaat later vanzelf*, dan
+hoef je niets te doen: de mailbox wacht even en verstuurt het daarna (zie **Mailings: maximaal per uur** bij
+[Mailboxen](#mailboxen)).
 Zet iemand via de afmeldlink in een mailing het nieuws uit, dan telt EventVOX dat bij die verzending: *N afgemeld* in de
 lijst, en op de verzending zelf hoeveel ontvangers nieuws uitzetten. Zo zie je of een mailing mensen wegjaagt.
 
