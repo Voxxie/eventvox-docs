@@ -143,22 +143,6 @@ blijft bij de oorspronkelijke bestelling: over geld spreken koper en ontvanger z
 Overdragen kan niet bij een ticket dat al gescand is, niet meer geldig is, een abonnement, een ticket dat een rol geeft
 of afneemt, een groepsticket of een fysiek ticket. Een koper kan hoogstens 5 keer per kwartier een ticket doorsturen.
 
-### Tickets in Apple Wallet en Google Wallet
-
-Bij een geldig ticket staat in de webshop naast **PDF** een knop **Apple Wallet** (op een iPhone) of **Google Wallet** (op
-Android). Daarmee zet de koper het ticket in de wallet van zijn telefoon. De QR-code staat dan ook zonder internet en
-zonder de webshop klaar, en verschijnt op het vergrendelscherm rond de start van het event. De pas draagt de naam en de
-kleur van je organisatie.
-
-![Apple Wallet bij een ticket]({{ '/assets/images/shop-ticket-wallet.png' | relative_url }})
-
-De knoppen verschijnen vanzelf zodra EventVOX Apple Wallet of Google Wallet heeft ingesteld; je hoeft er zelf niets
-voor te doen.
-
-{: .let_op }
-Een pas in de wallet is een kopie. Wordt het ticket later geannuleerd, overgedragen of overgezet, dan blijft de oude pas
-in de wallet staan, maar bij de ingang wordt hij geweigerd. Vraag de koper dan de nieuwe pas toe te voegen.
-
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
