@@ -35,6 +35,7 @@ tenant.
 | als vrijwilliger mijn diensten zien             | [Voor vrijwilligers]({{ '/voor-vrijwilligers/' | relative_url }}) |
 | spullen ophalen bij mensen thuis                | [Pick-Up]({{ '/pick-up/' | relative_url }})              |
 | portofoons en hesjes uitlenen en terugkrijgen   | [Materiaal]({{ '/materiaal/' | relative_url }})          |
+| bijhouden wat er tijdens het event gebeurt      | [Logboek event]({{ '/logboek-event/' | relative_url }})   |
 | gegevens van deelnemers of vrijwilligers vragen | [Vragenlijsten]({{ '/vragenlijsten/' | relative_url }})    |
 | mailen, nieuws plaatsen en meldingen instellen  | [Communicatie]({{ '/communicatie/' | relative_url }})      |
 | sponsoren bijhouden en schermen vullen          | [Sponsoring en schermen]({{ '/sponsoring-en-schermen/' | relative_url }}) |
@@ -48,7 +49,7 @@ tenant.
 ## Modules
 
 Niet elke organisatie gebruikt alles. EventVOX werkt met **modules** (Tickets, Webshop, Vrijwilligers, Roosters,
-Pick-Up, Materiaal, Mailings, Sponsoren, Kassa, enz.). Staat een module niet aan, dan zie je die onderdelen niet in het menu. Wil je een
+Pick-Up, Materiaal, Logboek event, Mailings, Sponsoren, Kassa, enz.). Staat een module niet aan, dan zie je die onderdelen niet in het menu. Wil je een
 module erbij? [Neem contact met ons op]({{ '/contact/' | relative_url }}).
 
 ## Rechten

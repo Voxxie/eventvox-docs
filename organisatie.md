@@ -1,6 +1,6 @@
 ---
 title: Organisatie
-nav_order: 18
+nav_order: 19
 permalink: /organisatie/
 ---
 
@@ -78,6 +78,23 @@ Er zijn twee soorten rollen:
 
 Elke organisatie heeft de rollen **admin** (alle rechten) en **user** (de basis).
 
+### Tweede stap verplicht
+
+Een rol met veel rechten (de penningmeester, iemand die terugbetaalt of alles mag) wil je extra beveiligen. Zet bij de
+rol **Tweede stap verplicht** aan. De rol geeft dan zijn rechten alleen aan wie heeft ingelogd met een tweede stap: een
+passkey, goedkeuren op de telefoon of een code uit een inlogcode-app. Wie alleen met een wachtwoord of een inloglink
+inlogt, krijgt de rechten van die rol niet (de rechten van zijn andere rollen wel).
+
+![Tweede stap verplicht]({{ '/assets/images/rol-tweede-stap.png' | relative_url }})
+
+In de lijst met rollen staat zo'n rol met het label **tweede stap**. Wie de rol heeft maar zonder tweede stap is
+ingelogd, ziet bovenaan elke pagina een melding met een knop **Inlogmethodes**: daar stelt hij een passkey of een
+inlogcode-app in. Daarna opnieuw inloggen, en de rechten zijn er.
+
+{: .note }
+Deze instelling zelf wijzigen kan alleen wie met een tweede stap is ingelogd. Zo kan niemand met alleen een gestolen
+wachtwoord de beveiliging uitzetten. Een publieke rol (webshop) heeft geen rechten, dus ook geen tweede stap.
+
 ### Rechtenoverzicht
 
 Met **Rechtenoverzicht** rechtsboven op Rollen zie je alles in één tabel: per onderdeel wat elke beheerrol mag
@@ -119,6 +136,8 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Events → Events | `events:read`{: .recht } | `events:create`{: .recht } `events:update`{: .recht } `events:delete`{: .recht }; tickettypes: `ticket_types:create`{: .recht } `ticket_types:update`{: .recht } `ticket_types:delete`{: .recht }; tickets uitgeven: `orders:create`{: .recht } |
 | Events → Deelnemers | `tickets:read`{: .recht } | `users:update`{: .recht } `tickets:update`{: .recht } `tags:create`{: .recht } |
 | Events → Tickets | `tickets:read`{: .recht } | `tickets:update`{: .recht } |
+| Events → Logboek event | `incidents:read`{: .recht } | `incidents:create`{: .recht } een melding en een notitie; `incidents:update`{: .recht } wijzigen, sluiten en weer openen; `incidents:delete`{: .recht } verwijderen |
+| Events → Noodbericht | `emergency:read`{: .recht } | `emergency:create`{: .recht } versturen en beëindigen |
 | Abonnementen | `subscriptions:read`{: .recht } | `subscriptions:create`{: .recht } `subscriptions:update`{: .recht } `subscriptions:delete`{: .recht } |
 | Vragenlijsten | `surveys:read`{: .recht } | `surveys:create`{: .recht } `surveys:update`{: .recht } `surveys:delete`{: .recht }; antwoorden: `survey_answers:read`{: .recht } `survey_answers:update`{: .recht }; gevoelige vragen: `survey_sensitive:read`{: .recht } `survey_sensitive:update`{: .recht } |
 | Toegang en scannen → Checkpoints | `checkpoints:read`{: .recht } | `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } |
@@ -166,6 +185,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Organisatie → Telefoonboek | `users:read`{: .recht } | `users:update`{: .recht } |
 | Organisatie → Logboek | `logs:read`{: .recht } | – |
 | Organisatie → Bewaartermijn | `tenants:read`{: .recht } | `tenants:update`{: .recht } |
+| Organisatie → Exporteren | De rol **admin** | – |
 | Platform → Tenants | – | Iedereen (je eigen organisaties); logo en huisstijl zonder webshop: `tenants:update`{: .recht } |
 
 ## Tijdelijke rechten
@@ -428,3 +448,20 @@ Anoniem maken kan niet ongedaan worden gemaakt. Twijfel je, begin dan met een ru
 
 Vraagt iemand zelf om inzage of verwijdering, dan hoef je niet op de bewaartermijn te wachten: zie
 [Inzage- en verwijderverzoek]({{ '/deelnemers-en-bestellingen/#inzage--en-verwijderverzoek-avg' | relative_url }}).
+
+## Alles exporteren
+
+Wil je een kopie van alles van je organisatie, bijvoorbeeld om te bewaren of om over te stappen? Ga naar
+**Organisatie → Exporteren** en klik op **Zip downloaden**. Je krijgt een zip met een spreadsheet (CSV, opent in Excel)
+per onderdeel: evenementen, tickettypes, deelnemers, tickets, bestellingen, betalingen, facturen, producten, scans, de
+gastenlijst, abonnementen, kortingscodes, accounts en hun rollen, rollen en rechten, vrijwilligers, diensten, het
+[logboek van de events]({{ '/logboek-event/' | relative_url }}), sponsoren en materiaal. Er zit een LEESMIJ bij met uitleg.
+
+![Alles exporteren]({{ '/assets/images/organisatie-exporteren.png' | relative_url }})
+
+- Alleen wie de rol **admin** heeft, ziet dit menu-item en kan exporteren. Een API-token kan het niet.
+- Hoogstens één keer per twee minuten; elke export komt in het [logboek](#logboek).
+- Wachtwoorden, sleutels en betaalgegevens gaan niet mee.
+
+{: .warning }
+In de zip staan persoonsgegevens: namen, e-mailadressen en telefoonnummers. Bewaar hem veilig en deel hem niet zomaar.

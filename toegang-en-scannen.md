@@ -594,3 +594,6 @@ staat alleen de naam van de koper en welke kaart het is, met *Kaart op naam van 
 onbekend*. Wie de kaart draagt, weet EventVOX niet, dus er staan geen leeftijd, antwoorden of belknoppen.
 
 Elke geopende kaart wordt vastgelegd in het logboek.
+
+Staat de module **Logboek event** aan, dan heeft de EHBO-terminal ook een knop **Logboek**: daarmee schrijft de
+EHBO-post een melding in het [logboek van het event]({{ '/logboek-event/#op-de-ehbo-terminal' | relative_url }}).

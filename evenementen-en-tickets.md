@@ -63,6 +63,26 @@ Klik op de naam van een event om het te openen. Hier zie je de gegevens en, met 
 {: .let_op }
 Een event met tickets kun je niet verwijderen. Zet het dan op **Geannuleerd**.
 
+### Een event kopiëren voor volgend jaar
+
+Komt je event elk jaar terug? Open het event van dit jaar en klik op **Kopiëren**. Je kiest:
+
+- de **naam**: het jaartal schuift vanzelf op (*Zomerfeest 2027* wordt *Zomerfeest 2028*);
+- de **start**: standaard een jaar later, op dezelfde dag van de week. Alle tijden schuiven evenveel op: de eindtijd,
+  de geldigheid van de tickets, de verkoopperiode, de prijsstaffels en de diensten;
+- **wat er meegaat**: tickettypes (met prijzen, regels en staffels), producten (zonder barcode), roosters met diensten
+  (dicht en niet gepubliceerd, zonder beschikbaarheid en zonder ingeplande vrijwilligers) en de vragenlijsten van het
+  event.
+
+![Event kopiëren]({{ '/assets/images/event-kopieren.png' | relative_url }})
+
+De kopie is een **concept**: niemand ziet hem in de webshop tot je hem op **Actief** zet. Verkochte tickets,
+bestellingen, scans, de gastenlijst, fysieke tickets, kortingscodes en foto's gaan nooit mee; een loting krijgt een
+nieuwe datum.
+
+{: .rechten }
+**Rechten:** `events:create`{: .recht }.
+
 ### De tickets van een event delen
 
 Met **Delen** op de eventpagina (met de modules Webshop en Tickets) krijg je alles om de tickets van dit event te
@@ -130,6 +150,8 @@ het hele scherm, met **Opslaan** altijd onderin.
 | **Geldigheid en toegang** | **Geldig op**: wanneer het ticket toegang geeft, bijvoorbeeld elke avond van 17:30 tot 22:00 (geen periodes = het hele event). Zijn alle periodes voorbij, dan verdwijnt het type uit de webshop, ook als het event nog loopt (bijvoorbeeld een dagkaart voor een dag die al geweest is). Uitgeven kan nog wel. **Alleen geldig bij checkpoints**: vink checkpoints aan als het ticket alleen daar mag worden gescand, bijvoorbeeld een parkeerkaart alleen bij "Parkeren" (niets aangevinkt = overal geldig). **Niet tegelijk met andere activiteiten**: een deelnemer kan geen twee tickets met dit vinkje hebben waarvan de tijden overlappen, ook niet bij andere events; zie het voorbeeld hieronder. **Geen deelnemer kiezen (op naam van de koper)**: de koper bestelt een aantal kaarten zonder namen; zie [Kaarten op naam van de koper](#kaarten-op-naam-van-de-koper). |
 | **Wie mag kopen** | **Rollen**: alleen accounts met deze rol kunnen het type kopen, bijvoorbeeld "Leden" (geen rollen = iedereen). **Leeftijd**: minimale en/of maximale leeftijd van de deelnemer op de eerste geldige dag van het ticket (zonder geldigheid: de start van het event), met wat er gebeurt als die niet klopt: een **harde eis** (niet te bestellen; de deelnemer moet dan ook een geboortedatum hebben), **alleen een waarschuwing**, of **zoals ingesteld bij de webshop**. **Vereist een ticket van**: alleen voor deelnemers die ook een ticket van een ander type hebben. Met de module Abonnementen ook **Alleen voor leden van**. |
 | **Webshop** | **Groepsticket**: het type wordt per groep verkocht (bijv. een tafel voor 8); elk groepslid krijgt een eigen ticket (zie [Groepen]({{ '/webshop/#groepen' | relative_url }})). **Volgorde** in de webshop. **Over te dragen door de koper**: de koper kan het ticket doorsturen naar iemand anders; zie [Een ticket overdragen]({{ '/webshop/#een-ticket-overdragen' | relative_url }}). **Foto** (JPEG, PNG of WebP): klein bij het tickettype in de webshop, met een klik groot. Een nieuwe foto vervangt de oude; **Foto verwijderen** haalt hem weg. Foto's uit EventVOX 1 zijn overgenomen. |
+| **Prijsstaffels (early bird)** | Een lagere prijs tot een datum of voor de eerste kaarten; zie [Prijsstaffels](#prijsstaffels-early-bird). |
+| **Wachtlijst en loting** | **Geen**, **Wachtlijst als het uitverkocht is** of **Loting**, met hoe lang een aangeboden ticket wordt vastgehouden; zie [Wachtlijst en loting](#wachtlijst-en-loting). |
 | **Op het ticket** | Een eigen **kleur** voor het e-ticket, zodat de scanners het type snel herkennen. |
 | **Abonnement** | Alleen met de module Abonnementen: een *abonnementsticket* (geeft geen toegang bij de checkpoints) en *Geeft abonnement* (een geldig ticket maakt de deelnemer lid). Zie [Webshop → Abonnementen]({{ '/webshop/#abonnementen' | relative_url }}). |
 | **Rol van de koper** | Alleen als je rollen mag toekennen of intrekken: **Geeft rol** (na betaling krijgt de koper deze rol) en **Neemt rol af** (na betaling gaat de koper uit deze rol). Bij **Hoe lang** kies je of de gegeven rol *permanent* is of blijft *zolang het abonnement loopt* (alleen als het type ook een abonnement geeft). De beheerdersrol kan niet. Zie het voorbeeld hieronder. |
@@ -200,6 +222,68 @@ De rol gaat naar de **koper**: het account dat bestelt, niet de deelnemer op het
 Wordt het ticket of de bestelling geannuleerd, dan draait EventVOX alleen terug wat dit ticket deed: een rol die het ticket
 gaf, gaat er weer af; een rol die het afnam, komt terug. Had de koper de rol al (bijvoorbeeld omdat je hem zelf gaf), dan
 blijft die staan. Heeft de koper nog een ander geldig ticket dat hetzelfde doet, dan verandert er ook niets.
+
+### Prijsstaffels (early bird)
+
+Wil je vroege kopers belonen? Geef een tickettype in het blok **Prijsstaffels (early bird)** een of meer lagere prijzen.
+Per staffel vul je in:
+
+- een **naam**, bijvoorbeeld *Early bird* (de koper ziet die);
+- de **prijs**;
+- **tot** een datum en tijd, en/of **voor de eerste** zoveel kaarten.
+
+De staffels gelden van boven naar beneden: de eerste die nog loopt, bepaalt de prijs. Is de datum voorbij of zijn de
+kaarten van die staffel op, dan gaat de volgende in; na de laatste geldt de gewone **prijs** van het tickettype. Je kunt
+tot 10 staffels maken, bijvoorbeeld *Early bird* € 17,50 tot 1 mei, daarna *Voorverkoop* € 20,00 tot de dag van het
+event, en aan de deur de gewone prijs van € 25,00.
+
+![Prijsstaffels bij een tickettype]({{ '/assets/images/tickettype-staffels.png' | relative_url }})
+
+In de lijst met tickettypes staat bij zo'n type wat nu geldt, bijvoorbeeld *Early bird tot 1 mei*. In de webshop ziet
+de koper de lagere prijs met een groen label: *Early bird · tot 1 mei 2027, nog 12 voor deze prijs · daarna € 20,00*.
+
+{: .info }
+De prijs telt op het moment van bestellen: wie een kaart in het mandje heeft als de staffel afloopt, betaalt bij het
+afrekenen de nieuwe prijs. Een staffel *voor de eerste* kaarten kan midden in een bestelling aflopen; dan kosten de
+eerste kaarten de lage prijs en de rest de volgende.
+
+### Wachtlijst en loting
+
+Is een event populair en het aantal tickets beperkt, dan is het snel uitverkocht, of wint wie het snelst klikt. Met
+een **wachtlijst** of een **loting** gaat het eerlijker. Je stelt het in per tickettype, in het blok **Wachtlijst en
+loting**. Het tickettype moet een **capaciteit** hebben, en het kan geen groepsticket zijn.
+
+![Wachtlijst en loting bij een tickettype]({{ '/assets/images/tickettype-loting.png' | relative_url }})
+
+**Wachtlijst als het uitverkocht is**
+: Is het type uitverkocht, dan kunnen kopers zich in de webshop op de wachtlijst zetten, met hoeveel tickets ze willen.
+  Komt er een plaats vrij (een ticket geannuleerd, een bestelling niet op tijd betaald, of je verhoogt de capaciteit),
+  dan krijgt de eerste op de lijst een mail en houden we de tickets voor diegene vast. Koopt die niet op tijd, dan gaat
+  het aanbod naar de volgende.
+
+**Loting**
+: Kopers kopen niet meteen, maar schrijven zich tijdens de verkoopperiode in, tot het moment bij **Loting op**. Dan
+  loot EventVOX vanzelf een willekeurige volgorde. Wie is ingeloot, krijgt een mail en kan kopen; de rest krijgt een mail
+  dat ze niet zijn ingeloot en staat op de **reservelijst**: een plaats die vrijkomt, gaat naar de volgende op die lijst.
+  Wie zich na de loting aanmeldt, komt achteraan.
+
+Bij **Ticket vasthouden** kies je hoe lang een aanbod blijft staan: 1 tot 168 uur, standaard 24 uur. Een koper kan
+zich voor hoogstens 10 tickets aanmelden (of minder, als **Max. per koper** lager is).
+
+Zolang er iemand wacht of een aanbod heeft, of de loting nog niet is geweest, kan niemand anders het type rechtstreeks
+in de webshop kopen: zo gaat niemand voor. Vanuit de beheeromgeving (**Tickets uitgeven**) en op de kassa kun je nog wel
+tickets uitgeven, maar alleen van de plaatsen die niet voor iemand worden vastgehouden.
+
+In de lijst met tickettypes staat een label *wachtlijst*, *loting* met de datum, of *geloot*. Met de knop **Wachtlijst of loting** zie je wie
+er op de lijst staat, op welke plek, voor hoeveel tickets, en of ze een aanbod hebben (tot wanneer), hebben gekocht of
+hun aanbod hebben laten verlopen. Met **Van de lijst halen** haal je iemand eraf. Wil je eerder loten dan gepland, klik
+dan op **Nu loten**. Na de loting kun je het moment van de loting niet meer wijzigen.
+
+![De lijst van een loting]({{ '/assets/images/tickettype-loting-lijst.png' | relative_url }})
+
+De mails staan bij **Communicatie → Notificaties** als *Wachtlijst of loting: je kunt tickets kopen* en *Loting: niet
+ingeloot*; daar pas je de tekst aan. Wat de koper in de webshop ziet, staat bij
+[Webshop → Wachtlijst en loting]({{ '/webshop/#wachtlijst-en-loting' | relative_url }}).
 
 ## Tickets uitgeven
 
