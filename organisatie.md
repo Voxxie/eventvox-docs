@@ -50,7 +50,9 @@ Op de pagina van een gebruiker:
 - maak je een **resetlink** als iemand zijn wachtwoord kwijt is;
 - verwijder je **apparaten** (telefoon kwijt) of **passkeys**;
 - log je iemand **overal uit**;
-- maak je iemand vrijwilliger, of ga je naar de vrijwilligerspagina.
+- maak je iemand vrijwilliger, of ga je naar de vrijwilligerspagina;
+- vraag je met **Gegevens opvragen** op wat je organisatie van dit account heeft (zie
+  [Inzage- en verwijderverzoek]({{ '/deelnemers-en-bestellingen/#inzage--en-verwijderverzoek-avg' | relative_url }})).
 
 ## Rollen
 
@@ -413,3 +415,6 @@ Onder **Laatste keer** staat wanneer er voor het laatst iets is geanonimiseerd, 
 
 {: .let_op }
 Anoniem maken kan niet ongedaan worden gemaakt. Twijfel je, begin dan met een ruime termijn; korter maken kan altijd nog.
+
+Vraagt iemand zelf om inzage of verwijdering, dan hoef je niet op de bewaartermijn te wachten: zie
+[Inzage- en verwijderverzoek]({{ '/deelnemers-en-bestellingen/#inzage--en-verwijderverzoek-avg' | relative_url }}).

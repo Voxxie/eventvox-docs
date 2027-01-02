@@ -83,6 +83,34 @@ tickets en scans tonen** zie je alles.
 Wil de deelnemer er ter plekke een ticket bij, bijvoorbeeld voor een extra dag? Klik dan op **Verkopen aan de kassa**
 (zie [Verkopen vanaf een deelnemer](#verkopen-vanaf-een-deelnemer)).
 
+### Inzage- en verwijderverzoek (AVG)
+
+{: .rechten }
+**Rechten:** `tenants:update`{: .recht }. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Iedereen mag volgens de AVG vragen welke gegevens jullie van hem of haar hebben, en vragen die te verwijderen. Op de
+deelnemerspagina staat daarvoor onder **Gegevens** het blok **Privacy (AVG)**:
+
+- **Gegevens opvragen** downloadt een bestand met alles wat je organisatie van de deelnemer heeft: de gegevens, tickets,
+  scans, tags, abonnementen en antwoorden op vragenlijsten. Stuur dat bestand alleen naar de persoon zelf.
+- **Anoniem maken** wist meteen de naam (die wordt *Geanonimiseerd*), het e-mailadres, de geboortedatum en het geslacht,
+  verwijdert de antwoorden op vragenlijsten, trekt de tags in en haalt de deelnemer weg bij alle accounts. De tickets
+  blijven staan, zodat de rapportages blijven kloppen. EventVOX vraagt eerst of je het zeker weet.
+
+![Privacy bij een deelnemer]({{ '/assets/images/participant-privacy.png' | relative_url }})
+
+Anoniem maken kan nog niet als de deelnemer een ticket heeft voor een event dat nog komt, een lopend abonnement, of ook
+tickets bij een andere organisatie. De knop staat dan uit, met de reden eronder.
+
+Op de [pagina van een gebruiker]({{ '/organisatie/#de-pagina-van-een-gebruiker' | relative_url }}) staat ook
+**Gegevens opvragen**: dan krijg je ook de bestellingen, de gekoppelde deelnemers en het vrijwilligerswerk. Een account
+verwijdert de persoon zelf in de webshop.
+
+Opvragen en anoniem maken komen allebei in het [logboek]({{ '/organisatie/#logboek' | relative_url }}).
+
+{: .let_op }
+Anoniem maken kan niet ongedaan worden gemaakt. Wil de persoon ook weten wat er was, download dan eerst de gegevens.
+
 ## Bestellingen
 
 {: .rechten }
