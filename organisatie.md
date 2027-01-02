@@ -142,7 +142,7 @@ Een paar rechten om te kennen:
 |:------|:--------------|
 | **Scans: aanmaken** | Scannen bij een checkpoint. |
 | **Tags: aanmaken** | Tags uitgeven op het scanscherm. |
-| **EHBO-terminals: wijzigen** | Een terminal de soort *EHBO* geven. |
+| **EHBO-terminals: wijzigen** | Een terminal de soort *EHBO* geven, en *Offline EHBO-gegevens* aanzetten. |
 | **Planning: lezen / wijzigen** | Het rooster met beschikbaarheid zien en vrijwilligers inplannen. |
 | **Gevoelige antwoorden: lezen** | Antwoorden op gevoelige vragen in vragenlijsten zien. |
 | **Betaalinstellingen: wijzigen** | Betaalmethodes van de webshop wijzigen en koppelen. |
@@ -161,14 +161,14 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Voor mij (Mijn rooster, Beschikbaarheid, Mijn vragenlijsten) | – | Iedereen met de module |
 | Events → Events | `events:read`{: .recht } | `events:create`{: .recht } `events:update`{: .recht } `events:delete`{: .recht }; tickettypes: `ticket_types:create`{: .recht } `ticket_types:update`{: .recht } `ticket_types:delete`{: .recht }; tickets uitgeven: `orders:create`{: .recht } |
 | Events → Deelnemers | `tickets:read`{: .recht } | `users:update`{: .recht } `tickets:update`{: .recht } `tags:create`{: .recht } |
-| Events → Tickets | `tickets:read`{: .recht } | `tickets:update`{: .recht } |
+| Events → Tickets | `tickets:read`{: .recht } (ook de EHBO-lijst van een event) | `tickets:update`{: .recht } |
 | Events → Logboek event | `incidents:read`{: .recht } | `incidents:create`{: .recht } een melding en een notitie; `incidents:update`{: .recht } wijzigen, sluiten en weer openen; `incidents:delete`{: .recht } verwijderen |
 | Events → Noodbericht | `emergency:read`{: .recht } | `emergency:create`{: .recht } versturen en beëindigen |
 | Abonnementen | `subscriptions:read`{: .recht } | `subscriptions:create`{: .recht } `subscriptions:update`{: .recht } `subscriptions:delete`{: .recht } |
 | Vragenlijsten | `surveys:read`{: .recht } | `surveys:create`{: .recht } `surveys:update`{: .recht } `surveys:delete`{: .recht }; antwoorden: `survey_answers:read`{: .recht } `survey_answers:update`{: .recht }; gevoelige vragen: `survey_sensitive:read`{: .recht } `survey_sensitive:update`{: .recht } |
 | Toegang en scannen → Checkpoints | `checkpoints:read`{: .recht } | `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } |
 | Toegang en scannen → Tags | `tags:read`{: .recht } | `tags:create`{: .recht } `tags:update`{: .recht } `tags:delete`{: .recht } |
-| Toegang en scannen → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } (ook groepen, sluiten en openen); EHBO: `info_terminals:update`{: .recht } |
+| Toegang en scannen → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } (ook groepen, sluiten en openen); EHBO en Offline EHBO-gegevens: `info_terminals:update`{: .recht } |
 | Toegang en scannen → Controlekamer | `terminals:read`{: .recht } | – |
 | Toegang en scannen → Terminal-tags | `terminals:read`{: .recht } of `checkpoints:read`{: .recht } | `checkpoints:update`{: .recht } tags met alleen een checkpoint; `terminals:update`{: .recht } tags met een soort (EHBO ook `info_terminals:update`{: .recht }) |
 | Webshop → Webshop | `webshop:read`{: .recht } of `payment_settings:read`{: .recht } | `webshop:update`{: .recht } (ook logo en huisstijl); betaalmethodes: `payment_settings:update`{: .recht } |

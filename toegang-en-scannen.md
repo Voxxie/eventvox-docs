@@ -595,5 +595,43 @@ onbekend*. Wie de kaart draagt, weet EventVOX niet, dus er staan geen leeftijd, 
 
 Elke geopende kaart wordt vastgelegd in het logboek.
 
+#### Zonder internet: offline EHBO-gegevens
+
+Een EHBO-terminal toont de kaart normaal alleen met internet. Valt het internet weg bij een calamiteit, dan werkt hij
+alleen door met **Offline EHBO-gegevens**. Zet dat aan bij **Wijzigen** van de terminal (alleen met het recht
+*EHBO-terminals*):
+
+- De terminal haalt elke 5 minuten de kaarten op van iedereen met een ticket voor vandaag: naam, leeftijd, de
+  antwoorden voor de EHBO, wie je belt (naam en telefoonnummers) en de tickets. Alleen wat veranderd is, komt opnieuw mee.
+- Hij bewaart ze **alleen in het geheugen**, nooit in de opslag van het toestel. Na een herstart of als de pagina opnieuw
+  laadt, zijn ze weg tot er weer internet is. Onderaan staat hoeveel kaarten hij heeft en van hoe laat, bijvoorbeeld
+  *EHBO · 240 kaarten in het geheugen (14:32)*.
+- Zonder internet werken scannen, een polsbandje en zoeken op naam gewoon door. De kaart heeft dan bovenaan
+  *Offline · gegevens van 14:32* en geen *Laatst gezien* (dat kan alleen online).
+- Elke kaart die offline geopend is, komt zodra er weer internet is alsnog in het logboek, met het tijdstip.
+- Bij het ophalen staat in het logboek alleen hoeveel kaarten het waren, niet van wie.
+
+![Een kaart zonder internet]({{ '/assets/images/scanterminal-ehbo-offline.png' | relative_url }})
+
+![Offline EHBO-gegevens bij een terminal]({{ '/assets/images/terminal-ehbo-offline.png' | relative_url }})
+
+{: .let_op }
+Zet het alleen aan op toestellen die bij de EHBO blijven, zoals die in de EHBO-post. Gaat het toestel uit tijdens de
+storing, dan zijn de gegevens weg: druk voor de zekerheid ook de [EHBO-lijst](#de-ehbo-lijst-op-papier) af.
+
+#### De EHBO-lijst op papier
+
+Op de pagina van een event staat de knop **EHBO-lijst** (met het recht om tickets te zien). Kies een dag van het event en
+of je iedereen met een ticket wilt of **alleen wie medische bijzonderheden heeft**. Je krijgt een PDF (A4 liggend), op
+achternaam, met per persoon de leeftijd en geboortedatum, de antwoorden die je bij de EHBO-terminal toont en wie je belt.
+
+![EHBO-lijst afdrukken]({{ '/assets/images/ehbo-lijst.png' | relative_url }})
+
+- De antwoorden staan er alleen op als je de antwoorden van vragenlijsten mag zien; gevoelige antwoorden alleen met het
+  recht op gevoelige antwoorden. Zo niet, dan staat dat bovenaan de lijst.
+- Elke pagina is gemarkeerd als vertrouwelijk. Geef de lijst alleen aan de EHBO, laat hem niet liggen en vernietig hem na
+  het event.
+- Het afdrukken komt in het logboek (wie, welk event en welke dag, en hoeveel personen).
+
 Staat de module **Logboek event** aan, dan heeft de EHBO-terminal ook een knop **Logboek**: daarmee schrijft de
 EHBO-post een melding in het [logboek van het event]({{ '/logboek-event/#op-de-ehbo-terminal' | relative_url }}).

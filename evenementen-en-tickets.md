@@ -57,6 +57,8 @@ Werk je aan een event dat nog niet af is? Laat het op **Concept** staan tot alle
 
 Klik op de naam van een event om het te openen. Hier zie je de gegevens en, met de bijbehorende modules, de kaarten
 **Tickets** (de tickettypes) en **Roosters**. Met **Bewerken** wijzig je het event.
+Met **EHBO-lijst** druk je de lijst voor de EHBO-post af, voor als het internet het niet doet (zie
+[De EHBO-lijst op papier]({{ '/toegang-en-scannen/#de-ehbo-lijst-op-papier' | relative_url }})).
 
 ![Eventpagina]({{ '/assets/images/event.png' | relative_url }})
 
