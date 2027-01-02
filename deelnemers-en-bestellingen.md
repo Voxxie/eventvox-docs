@@ -299,6 +299,30 @@ deel mee, en in het dagoverzicht staat de verkoop als *Contant + pin*.
 Zie je de knop **Rest € … pinnen** niet? Dan heeft de kassa geen Pin of Pin op terminal, of is de klant genoeg contant
 gegeven.
 
+#### Fooi of afronden
+{: #fooi }
+
+Wil de klant afronden of een fooi geven? Tik boven het totaal op **Fooi of afronden**.
+
+- **Rond af op**: tik op het bedrag waarop je wilt uitkomen, bijvoorbeeld *€ 11,00* bij een verkoop van € 10,20. Komt er
+  daarna nog iets bij, dan rondt de kassa opnieuw af.
+- Of typ een **fooi** (*2,50*) en tik op **Toevoegen**.
+
+![Fooi of afronden]({{ '/assets/images/kassa-fooi-afronden.png' | relative_url }})
+
+Boven het totaal staan dan *Subtotaal* en de fooi; met het kruisje haal je hem weer weg. Het totaal, het wisselgeld en
+het bedrag op de terminal zijn met de fooi.
+
+![Afgerond op € 11,00]({{ '/assets/images/kassa-fooi.png' | relative_url }})
+
+Op de kassabon staat de fooi op een eigen regel boven het totaal. Bij [Kassaverkopen](#kassaverkopen) zie je de fooi
+per verkoop en hoeveel fooi er die dag was; ook de [dagafsluiting](#dagafsluiting) noemt hem. Contante fooi zit in de
+kas, dus telt mee bij [Kas tellen](#kas-tellen).
+
+{: .info }
+De fooi zit in de omzet, maar is geen verkoop: er zit geen btw op en op een factuur staat hij onder de btw. Vraag je
+boekhouder hoe je fooi in je eigen boekhouding verwerkt.
+
 #### Aantal
 {: #aantal }
 
@@ -681,7 +705,7 @@ en wat je contant teruggaf gaat bij **Per kassa** van het verwachte bedrag in de
 
 Met **Dagafsluiting (PDF)** onder het dagoverzicht (alleen bij één dag, met het recht `pos:update`{: .recht }) download
 je een net overzicht van de dag om te bewaren of te mailen naar de penningmeester: het totaal, per betaalwijze, de
-kastelling per kassa, de korting (per kortingscode, automatisch, combinaties, met de hand), de retouren, de btw per
+kastelling per kassa, de fooi, de korting (per kortingscode, automatisch, combinaties, met de hand), de retouren, de btw per
 tarief en per kassamedewerker.
 
 ![Dagafsluiting]({{ '/assets/images/kassa-dagafsluiting.png' | relative_url }})

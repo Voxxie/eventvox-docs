@@ -220,6 +220,43 @@ de eventpagina op **Uitgeven**.
 {: .info }
 Bij uitgeven gelden de verkoopperiode, de rollen, de leeftijd en het maximum per gebruiker niet. De capaciteit wel.
 
+## Gastenlijst
+
+{: .rechten }
+**Rechten:** `tickets:read`{: .recht } om de lijst te zien; `orders:create`{: .recht } om gasten toe te voegen; `orders:update`{: .recht } om te mailen en van de lijst te halen; `scans:create`{: .recht } om af te vinken. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Nodig je gasten uit, zoals de pers, sponsors of artiesten? Zet ze op de **gastenlijst**. Elke gast krijgt gratis
+tickets op zijn eigen naam, en met een e-mailadres een mail met de tickets als PDF. Klik op de eventpagina op
+**Gastenlijst**.
+
+1. Kies het **tickettype**, bijvoorbeeld een type *Genodigde*. Het mag een prijs hebben: gasten betalen niets.
+2. Plak of typ de gasten, **één per regel**: naam, e-mailadres (mag leeg), aantal personen (1 tot 10, anders 1) en een
+   opmerking, gescheiden door een puntkomma. Uit Excel plakken kan ook. Onder het vak zie je meteen hoeveel gasten en
+   personen het zijn, en welke regel niet klopt (bijvoorbeeld een naam zonder achternaam).
+3. Laat **Gasten met een e-mailadres meteen hun tickets mailen** aan als ze de mail moeten krijgen.
+4. Klik op **Toevoegen**.
+
+![Gasten toevoegen]({{ '/assets/images/gastenlijst-toevoegen.png' | relative_url }})
+
+Een gast met *2 personen* krijgt 2 tickets. Past de lijst niet meer binnen het maximum van het tickettype, dan wordt er
+niets toegevoegd en zie je hoeveel plekken er nog vrij zijn.
+
+Aan de deur scan je het ticket zoals elk ander ticket, of je zoekt de gast op naam en tikt bij **Binnen** op het
+vinkje. Bij een gast met meer personen tel je zo per persoon af (*1/2*, *2/2*). Met de min zet je er een terug.
+
+![De gastenlijst]({{ '/assets/images/gastenlijst.png' | relative_url }})
+
+- **Mailen** stuurt de tickets nog een keer, bijvoorbeeld als de gast de mail kwijt is. Bij *Mail* zie je wanneer de
+  laatste mail ging, of *Niet verstuurd* als het mislukte.
+- Met de prullenbak haal je een gast **van de lijst**. Tickets die nog niet gebruikt zijn vervallen en de plek komt
+  weer vrij.
+- Boven de lijst staat hoeveel gasten, personen en mensen er al binnen zijn.
+
+{: .info }
+Gasten tellen mee voor het maximum van het tickettype, maar niet voor de omzet in de
+[verkooprapportages]({{ '/rapportages/#verkoop' | relative_url }}). De tekst van de mail pas je aan bij
+[Notificaties]({{ '/communicatie/#notificaties' | relative_url }}) (*Gastenlijst: je vrijkaart*). Een groepsticket of een abonnement kan niet voor de gastenlijst.
+
 ## Fysieke tickets
 
 {: .rechten }
