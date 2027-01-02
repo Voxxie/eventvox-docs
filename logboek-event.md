@@ -69,6 +69,18 @@ naam van de terminal als melder.
 
 ![Het logboek op de EHBO-terminal]({{ '/assets/images/scanterminal-logboek.png' | relative_url }})
 
+### Een melding over een deelnemer
+
+Heeft de EHBO de kaart van iemand open (gescand, polsbandje of gezocht), dan staat rechtsboven **Melding maken**. Het
+formulier opent met soort *EHBO* en *Over: Anna Aanwezig*; de melding wordt aan die deelnemer gekoppeld. Alleen met
+internet (het logboek werkt niet offline).
+
+![Een melding over een deelnemer]({{ '/assets/images/scanterminal-melding-deelnemer.png' | relative_url }})
+
+In het logboek staat bij zo'n melding **Over** met een link naar de deelnemer, maar alleen voor wie tickets en
+deelnemers mag zien (`tickets:read`{: .recht }). Wie alleen het logboek mag zien, leest *een deelnemer (je mag
+deelnemers niet zien)*: dat er iemand bij hoort, niet wie. De naam komt nooit in het logboek van de organisatie.
+
 ## Privacy
 
 Een logboek met EHBO-meldingen gaat over mensen, soms over hun gezondheid. Schrijf er daarom niet meer in dan nodig:

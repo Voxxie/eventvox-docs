@@ -7,13 +7,33 @@ permalink: /organisatie/
 # Organisatie
 {: .no_toc }
 
-Gebruikers, rollen en rechten, toegang tot een datum, tijdelijke rechten, API-tokens, webhooks, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, het logboek en de bewaartermijn van persoonsgegevens.
+De status van de organisatie, gebruikers, rollen en rechten, toegang tot een datum, tijdelijke rechten, API-tokens, webhooks, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, het logboek en de bewaartermijn van persoonsgegevens.
 {: .fs-6 .fw-300 }
 
 1. TOC
 {:toc}
 
 ---
+
+## Status
+
+**Organisatie → Status** laat op één pagina zien of alles wat vanzelf loopt het doet. Elk onderdeel heeft een kleur:
+groen is in orde, geel is *kijk ernaar*, rood is *werkt niet*. Onder elk onderdeel staat een link naar de plek waar je
+het regelt.
+
+| Onderdeel | Wat je ziet | Rood of geel |
+|:----------|:------------|:-------------|
+| **Betalen** | Elke online betaalmethode van de webshop: gekoppeld, testmodus, de laatste betaling en mislukte betalingen van de afgelopen 7 dagen | Rood: staat aan in de webshop maar is niet gekoppeld, dus niemand kan zo betalen. Geel: testmodus of mislukte betalingen |
+| **Mail** | Je eigen mailboxen en wanneer EventVOX ze voor het laatst controleerde; mail die de afgelopen 7 dagen terugkwam (bounces) | Rood: controleren mislukt (bijvoorbeeld een verkeerd wachtwoord). Geel: al meer dan een uur niet gecontroleerd, of mail teruggekomen |
+| **Bevestigingen** | Bevestigingsmails van bestellingen die nog niet verstuurd konden worden | Rood: EventVOX gaf het op. Geel: wacht op een nieuwe poging |
+| **Terminals** | Hoeveel gekoppelde terminals online zijn | Geel: een bijna lege accu, scans die nog wachten, of een EHBO-terminal met verouderde offline gegevens. Offline is niet erg: tussen events staan terminals uit |
+| **Webhooks** | Hoeveel webhooks aan staan en hoeveel berichten wachten | Rood: een webhook is uitgezet na te veel mislukte pogingen. Geel: een webhook krijgt geen antwoord |
+
+Je ziet alleen de onderdelen waarvoor je het leesrecht hebt (`webshop:read`{: .recht }, `mailboxes:read`{: .recht } of
+`mailings:read`{: .recht }, `orders:read`{: .recht }, `terminals:read`{: .recht }, `webhooks:read`{: .recht }). Met
+**Vernieuwen** kijk je opnieuw.
+
+![Status van de organisatie]({{ '/assets/images/organisatie-status.png' | relative_url }})
 
 ## Gebruikers
 
@@ -204,6 +224,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Rapportages → Rol en abonnement | `roles:read`{: .recht } en `subscriptions:read`{: .recht } | – |
 | Rapportages → Vrijwilligers | `employees:read`{: .recht } | – |
 | Rapportages → Activiteit | `logs:read`{: .recht } | – |
+| Organisatie → Status | Eén van `webshop:read`{: .recht }, `mailboxes:read`{: .recht }, `mailings:read`{: .recht }, `orders:read`{: .recht }, `terminals:read`{: .recht }, `webhooks:read`{: .recht } | Je ziet alleen de onderdelen van je rechten |
 | Organisatie → Gebruikers | `users:read`{: .recht } | `users:create`{: .recht } `users:update`{: .recht } `users:delete`{: .recht }; rollen: `roles:assign`{: .recht } `roles:revoke`{: .recht } |
 | Organisatie → Rollen | `roles:read`{: .recht } | `roles:create`{: .recht } `roles:update`{: .recht } `roles:delete`{: .recht } |
 | Organisatie → Tijdelijke rechten | – | Wie een rol tijdelijk mag activeren |
@@ -433,6 +454,13 @@ aanvinken van een gebeurtenis) gaat mee, niet wat er al was.
   het recht om scans te lezen, aanmeldingen met het recht om vrijwilligers te lezen. Verliest de maker dat recht, dan
   stopt die gebeurtenis.
 - Per organisatie hoogstens 10 webhooks. Een API-token kan geen webhooks maken of wijzigen.
+- **Test** en **Opnieuw** hoogstens 10 keer per minuut per webhook; daarna even wachten.
+- Het adres kan een geheime sleutel bevatten (zoals bij Zapier). Wie webhooks alleen mag **zien**, ziet daarom alleen
+  waar het heen gaat, bijvoorbeeld `https://hooks.zapier.com/…`; het hele adres zie je met `webhooks:manage`{: .recht }.
+- Wijzig je het adres of de gebeurtenissen, dan word jij de maker: de webhook stuurt vanaf dan wat jíj mag zien.
+  Alleen de naam wijzigen verandert de maker niet.
+- Reageert een systeem niet, dan houdt dat de andere webhooks niet op: EventVOX probeert het later opnieuw en gaat
+  intussen door met de rest. Van een antwoord bewaart EventVOX hoogstens de eerste 64 kB.
 
 ![Afleveringen van een webhook]({{ '/assets/images/webhooks-afleveringen.png' | relative_url }})
 

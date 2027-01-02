@@ -544,7 +544,12 @@ laatste kwartier binnenkwamen. Een terminal die aandacht nodig heeft, krijgt een
 | Rand | Bijvoorbeeld |
 |:-----|:-------------|
 | Rood | *Offline sinds 19:42*, *Accu 14%* (en niet aan de lader), *Geen wifi* |
-| Geel | *Zwak wifi*, *Trage verbinding*, *12 scans wachten* (de terminal had even geen internet), *Gesloten* |
+| Geel | *Zwak wifi*, *Trage verbinding*, *12 scans wachten* (de terminal had even geen internet), *Gesloten*, *EHBO-gegevens van 19:05 (verouderd)* |
+
+Een EHBO-terminal met [offline EHBO-gegevens](#zonder-internet-offline-ehbo-gegevens) laat zien hoeveel kaarten hij in
+het geheugen heeft en van hoe laat, bijvoorbeeld *1842 kaarten · 19:05*. Zijn ze ouder dan een half uur, dan is het label
+geel en staat er *verouderd*: de terminal kon ze een tijd niet ophalen, dus wat sindsdien veranderde (nieuwe tickets,
+antwoorden) staat er niet in. Ook bij een terminal die offline is, zie je zo met welke gegevens de EHBO-post werkt.
 
 Per ingang zie je ook het totaal per minuut: zo zie je waar het druk is en waar een extra terminal helpt. Per terminal
 staat hoeveel scans hij vandaag deed en hoeveel daarvan geweigerd zijn. Terminals die niet scannen (kassa, schermen)
@@ -608,6 +613,11 @@ alleen door met **Offline EHBO-gegevens**. Zet dat aan bij **Wijzigen** van de t
   *EHBO · 240 kaarten in het geheugen (14:32)*.
 - Zonder internet werken scannen, een polsbandje en zoeken op naam gewoon door. De kaart heeft dan bovenaan
   *Offline · gegevens van 14:32* en geen *Laatst gezien* (dat kan alleen online).
+- Zijn de gegevens **ouder dan een half uur** (al een tijd geen internet), dan staat op de kaart en onderaan in rood
+  *verouderd*, en op het startscherm *Let op: ouder dan een half uur*. Wie later een ticket kocht of een antwoord
+  veranderde, staat er dan niet (goed) in.
+- Op de pagina van de terminal en in de [Controlekamer](#controlekamer) zie je hoeveel kaarten de
+  terminal heeft en van hoe laat.
 - Elke kaart die offline geopend is, komt zodra er weer internet is alsnog in het logboek, met het tijdstip.
 - Bij het ophalen staat in het logboek alleen hoeveel kaarten het waren, niet van wie.
 
@@ -621,8 +631,10 @@ storing, dan zijn de gegevens weg: druk voor de zekerheid ook de [EHBO-lijst](#d
 
 #### De EHBO-lijst op papier
 
-Op de pagina van een event staat de knop **EHBO-lijst** (met het recht om tickets te zien). Kies een dag van het event en
-of je iedereen met een ticket wilt of **alleen wie medische bijzonderheden heeft**. Je krijgt een PDF (A4 liggend), op
+Op de pagina van een event staat de knop **EHBO-lijst** (met het recht om tickets te zien). Kies een dag van het event,
+of je iedereen met een ticket wilt of **alleen wie medische bijzonderheden heeft**, en (bij meer tickettypes) welke
+**tickettypes**: bijvoorbeeld alleen de kinderen van week 1, of alleen de leiding. De gekozen tickettypes staan bovenaan
+de lijst. Je krijgt een PDF (A4 liggend), op
 achternaam, met per persoon de leeftijd en geboortedatum, de antwoorden die je bij de EHBO-terminal toont en wie je belt.
 
 ![EHBO-lijst afdrukken]({{ '/assets/images/ehbo-lijst.png' | relative_url }})
@@ -635,3 +647,4 @@ achternaam, met per persoon de leeftijd en geboortedatum, de antwoorden die je b
 
 Staat de module **Logboek event** aan, dan heeft de EHBO-terminal ook een knop **Logboek**: daarmee schrijft de
 EHBO-post een melding in het [logboek van het event]({{ '/logboek-event/#op-de-ehbo-terminal' | relative_url }}).
+Op de kaart van een deelnemer staat dan ook **Melding maken**: de melding komt bij die deelnemer te staan.
