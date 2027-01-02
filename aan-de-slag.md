@@ -164,7 +164,7 @@ gebruikt (zonder *Ingelogd blijven*), bijvoorbeeld van een browser die je hebt g
 
 ### Een inlogcode-app instellen
 
-Een inlogcode-app (zoals Google Authenticator, Microsoft Authenticator of 1Password) maakt op je telefoon elke halve
+Een inlogcode-app (zoals Google Authenticator of Microsoft Authenticator, of je wachtwoordmanager) maakt op je telefoon elke halve
 minuut een nieuwe code van 6 cijfers. Met zo'n app is alleen je wachtwoord niet genoeg om in te loggen: een gestolen
 wachtwoord helpt een ander dan niet.
 
@@ -173,6 +173,11 @@ wachtwoord helpt een ander dan niet.
 3. Open de app, kies *Account toevoegen* of *QR-code scannen* en scan de QR-code. Lukt scannen niet, typ dan de sleutel
    eronder over.
 4. Typ de code die de app nu laat zien en klik **Aanzetten**.
+
+Stel je het in op de telefoon of computer waar je wachtwoordmanager op staat (zoals Apple Wachtwoorden, 1Password of
+Bitwarden)? Tik dan op **Openen in een app op dit toestel**: de app zet EventVOX er meteen in, zonder scannen. Met het
+knopje naast de sleutel kopieer je hem, om hem in je wachtwoordmanager te plakken. Die vult de code daarna bij het
+inloggen vanzelf in.
 
 ![Inlogcode-app instellen]({{ '/assets/images/inlogcode-app-instellen.png' | relative_url }})
 
