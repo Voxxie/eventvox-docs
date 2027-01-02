@@ -183,6 +183,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Organisatie → Telefoonboek | `users:read`{: .recht } | `users:update`{: .recht } |
 | Organisatie → Logboek | `logs:read`{: .recht } | – |
 | Organisatie → Bewaartermijn | `tenants:read`{: .recht } | `tenants:update`{: .recht } |
+| Organisatie → Exporteren | De rol **admin** | – |
 | Platform → Tenants | – | Iedereen (je eigen organisaties); logo en huisstijl zonder webshop: `tenants:update`{: .recht } |
 
 ## Tijdelijke rechten
@@ -445,3 +446,20 @@ Anoniem maken kan niet ongedaan worden gemaakt. Twijfel je, begin dan met een ru
 
 Vraagt iemand zelf om inzage of verwijdering, dan hoef je niet op de bewaartermijn te wachten: zie
 [Inzage- en verwijderverzoek]({{ '/deelnemers-en-bestellingen/#inzage--en-verwijderverzoek-avg' | relative_url }}).
+
+## Alles exporteren
+
+Wil je een kopie van alles van je organisatie, bijvoorbeeld om te bewaren of om over te stappen? Ga naar
+**Organisatie → Exporteren** en klik op **Zip downloaden**. Je krijgt een zip met een spreadsheet (CSV, opent in Excel)
+per onderdeel: evenementen, tickettypes, deelnemers, tickets, bestellingen, betalingen, facturen, producten, scans, de
+gastenlijst, abonnementen, kortingscodes, accounts en hun rollen, rollen en rechten, vrijwilligers, diensten, het
+[logboek van de events]({{ '/logboek-event/' | relative_url }}), sponsoren en materiaal. Er zit een LEESMIJ bij met uitleg.
+
+![Alles exporteren]({{ '/assets/images/organisatie-exporteren.png' | relative_url }})
+
+- Alleen wie de rol **admin** heeft, ziet dit menu-item en kan exporteren. Een API-token kan het niet.
+- Hoogstens één keer per twee minuten; elke export komt in het [logboek](#logboek).
+- Wachtwoorden, sleutels en betaalgegevens gaan niet mee.
+
+{: .warning }
+In de zip staan persoonsgegevens: namen, e-mailadressen en telefoonnummers. Bewaar hem veilig en deel hem niet zomaar.
