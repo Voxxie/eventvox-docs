@@ -137,6 +137,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Events → Deelnemers | `tickets:read`{: .recht } | `users:update`{: .recht } `tickets:update`{: .recht } `tags:create`{: .recht } |
 | Events → Tickets | `tickets:read`{: .recht } | `tickets:update`{: .recht } |
 | Events → Logboek event | `incidents:read`{: .recht } | `incidents:create`{: .recht } een melding en een notitie; `incidents:update`{: .recht } wijzigen, sluiten en weer openen; `incidents:delete`{: .recht } verwijderen |
+| Events → Noodbericht | `emergency:read`{: .recht } | `emergency:create`{: .recht } versturen en beëindigen |
 | Abonnementen | `subscriptions:read`{: .recht } | `subscriptions:create`{: .recht } `subscriptions:update`{: .recht } `subscriptions:delete`{: .recht } |
 | Vragenlijsten | `surveys:read`{: .recht } | `surveys:create`{: .recht } `surveys:update`{: .recht } `surveys:delete`{: .recht }; antwoorden: `survey_answers:read`{: .recht } `survey_answers:update`{: .recht }; gevoelige vragen: `survey_sensitive:read`{: .recht } `survey_sensitive:update`{: .recht } |
 | Toegang en scannen → Checkpoints | `checkpoints:read`{: .recht } | `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } |

@@ -261,6 +261,41 @@ Per bericht kies je:
 
 ![Nieuws in de webshop]({{ '/assets/images/shop-overview.png' | relative_url }})
 
+## Noodbericht
+
+{: .rechten }
+**Rechten:** `emergency:read`{: .recht } om het te zien; `emergency:create`{: .recht } om een bericht te versturen en te beëindigen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Moet iedereen op het terrein iets meteen weten, bijvoorbeeld bij onweer of een ontruiming? Ga naar
+**Events → Noodbericht**.
+
+1. Typ het **bericht** (hooguit 500 tekens): kort en duidelijk, wat er is en wat mensen moeten doen.
+2. Kies het **event**. Dat bepaalt wie een pushmelding krijgt; zonder keuze de events van vandaag.
+3. Zet **Push naar de telefoons van wie een ticket heeft** aan als ook de kopers een melding op hun telefoon moeten
+   krijgen: iedereen met een geldig ticket voor het event die meldingen op de telefoon heeft aangezet. De meldingen gaan
+   in porties de deur uit; op de pagina zie je hoeveel er al zijn verstuurd.
+4. Klik op **Nu versturen** en bevestig.
+
+![Noodbericht]({{ '/assets/images/noodbericht.png' | relative_url }})
+
+Het bericht staat dan meteen:
+
+- **op alle scanterminals**: over het hele scherm, met een piep en trilling. Met **Gelezen** wordt het een rode balk
+  bovenaan, zodat er weer gescand kan worden; tik op de balk om het weer groot te zien;
+- **op de schermen** ([sponsorschermen en schermberichten]({{ '/sponsoring-en-schermen/' | relative_url }})), voor al het andere;
+- **bovenaan de webshop**, als rode balk met *Belangrijk:* (binnen een minuut, ook bij wie de webshop al open heeft).
+
+![Noodbericht in de webshop]({{ '/assets/images/shop-noodbericht.png' | relative_url }})
+
+Er staat altijd hooguit één bericht aan: een nieuw bericht vervangt het vorige. Met **Beëindigen** haal je het overal
+weg. Onder **Eerdere berichten** zie je wat wanneer en door wie is verstuurd, en hoeveel pushmeldingen er zijn
+afgeleverd. Met de module Logboek event komt het bericht ook als melding in het [logboek]({{ '/logboek-event/' | relative_url }}),
+zodat het bij de rest van de dag staat.
+
+{: .let_op }
+Een noodbericht vervangt geen omroep of hulpdiensten. Een terminal zonder netwerk ziet het bericht pas als hij weer
+verbinding heeft.
+
 ## Notificaties
 
 {: .rechten }
