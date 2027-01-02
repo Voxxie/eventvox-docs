@@ -143,6 +143,24 @@ blijft bij de oorspronkelijke bestelling: over geld spreken koper en ontvanger z
 Overdragen kan niet bij een ticket dat al gescand is, niet meer geldig is, een abonnement, een ticket dat een rol geeft
 of afneemt, een groepsticket of een fysiek ticket. Een koper kan hoogstens 5 keer per kwartier een ticket doorsturen.
 
+### Wachtlijst en loting
+
+Bij een tickettype met een [wachtlijst of loting]({{ '/evenementen-en-tickets/#wachtlijst-en-loting' | relative_url }})
+ziet de koper onder het tickettype wat hij kan doen:
+
+- **Uitverkocht**: de knop **Op de wachtlijst**. Hij kiest hoeveel tickets hij wil en ziet daarna op welke plek hij staat.
+- **Loting**: wanneer er wordt geloot, en de knop **Inschrijven voor de loting**.
+- Staat hij al op de lijst, dan kan hij het **aantal wijzigen** of zich **van de lijst af** halen.
+
+![Wachtlijst en loting in de webshop]({{ '/assets/images/shop-wachtlijst-loting.png' | relative_url }})
+
+Komt er plaats, of is hij ingeloot, dan krijgt hij een mail. In de webshop staat dan *Er is plaats voor je* met tot
+wanneer de tickets voor hem worden vastgehouden, en kan hij ze gewoon kopen, ook als de verkoopperiode al voorbij is.
+Wil hij ze niet meer, dan klikt hij op **Ik hoef niet meer** en gaan ze naar de volgende. Aanmelden kost niets en verplicht
+tot niets.
+
+![Er is plaats voor je]({{ '/assets/images/shop-wachtlijst-aanbod.png' | relative_url }})
+
 ### Aanbod zonder inloggen
 
 Bezoekers zonder account zien in het menu **Aanbod**: per evenement de tickets die iedereen mag kopen, met de prijs,
