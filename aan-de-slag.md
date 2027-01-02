@@ -37,6 +37,17 @@ wachtwoord invullen, ook als dat met je vingerafdruk of gezicht gaat, dan is dat
 wel om goedkeuring. Staat het inlogscherm al op goedkeuring te wachten, dan kun je daar ook nog op **Inloggen met
 passkey** tikken.
 
+### Een code uit een app {: #inlogcode-app }
+
+Heb je een **inlogcode-app** ingesteld (zie [Mijn profiel](#mijn-profiel)), dan vraagt EventVOX na je wachtwoord om de
+code van 6 cijfers uit die app. Open de app, typ de code die bij EventVOX staat en klik **Inloggen**. Heb je ook je
+telefoon gekoppeld, dan kun je in plaats daarvan gewoon goedkeuren op je telefoon. Met een passkey is er geen code nodig.
+
+![Inloggen met een code]({{ '/assets/images/inloggen-code.png' | relative_url }})
+
+Een code werkt maar één keer. Na 5 foute codes moet je een kwartier wachten. Telefoon kwijt?
+Log in met een passkey, of vraag een beheerder om je inlogcode-app uit te zetten.
+
 {: .tip }
 Nog geen account? Een beheerder van je organisatie stuurt je een **uitnodiging**. Via de link in die uitnodiging maak
 je je account aan en kies je zelf je wachtwoord.
@@ -135,6 +146,7 @@ Hier wijzig je:
 - je **accentkleur** (de kleur van knoppen en links, alleen voor jou);
 - je **wachtwoord**;
 - je **passkeys**: toevoegen of verwijderen (vraagt je huidige wachtwoord);
+- je **inlogcode-app**: een tweede stap na je wachtwoord als je geen passkey gebruikt (zie hieronder);
 - **gekoppelde accounts**, zoals Google;
 - je **meldingen**: welke pushmeldingen je wilt krijgen.
 
@@ -149,6 +161,35 @@ werken daarna niet meer: maak ze opnieuw aan als je ze nog nodig hebt.
 Onder **Waar je bent ingelogd** zie je je actieve sessies, en log je er een uit. Sessies die langer dan een dag niet zijn
 gebruikt (zonder *Ingelogd blijven*), bijvoorbeeld van een browser die je hebt gesloten, staan achter de schakelaar
 *Ook niet-actieve tonen*.
+
+### Een inlogcode-app instellen
+
+Een inlogcode-app (zoals Google Authenticator of Microsoft Authenticator, of je wachtwoordmanager) maakt op je telefoon elke halve
+minuut een nieuwe code van 6 cijfers. Met zo'n app is alleen je wachtwoord niet genoeg om in te loggen: een gestolen
+wachtwoord helpt een ander dan niet.
+
+1. Ga naar **Mijn profiel** en klik bij *Inlogcode-app* op **Instellen**.
+2. Typ je wachtwoord.
+3. Open de app, kies *Account toevoegen* of *QR-code scannen* en scan de QR-code. Lukt scannen niet, typ dan de sleutel
+   eronder over.
+4. Typ de code die de app nu laat zien en klik **Aanzetten**.
+
+Stel je het in op de telefoon of computer waar je wachtwoordmanager op staat (zoals Apple Wachtwoorden, 1Password of
+Bitwarden)? Tik dan op **Openen in een app op dit toestel**: de app zet EventVOX er meteen in, zonder scannen. Met het
+knopje naast de sleutel kopieer je hem, om hem in je wachtwoordmanager te plakken. Die vult de code daarna bij het
+inloggen vanzelf in.
+
+![Inlogcode-app instellen]({{ '/assets/images/inlogcode-app-instellen.png' | relative_url }})
+
+De QR-code en de sleutel zie je alleen nu. EventVOX bewaart de sleutel versleuteld en laat hem nooit meer zien; wil je
+de app op een nieuwe telefoon, zet hem dan uit en stel hem opnieuw in.
+
+![Inlogcode-app aan]({{ '/assets/images/inlogcode-app.png' | relative_url }})
+
+Met **Uitzetten** log je daarna weer in zonder code. De code werkt ook om
+[tijdelijke rechten]({{ '/organisatie/#tijdelijke-rechten' | relative_url }}) te activeren. Zet je de app aan of uit,
+dan kun je een tijd (standaard 24 uur) geen tijdelijke rechten activeren; EventVOX zegt tot wanneer. Zo kan iemand
+met alleen je wachtwoord niet meteen meer rechten krijgen.
 
 ### Adressen invullen
 

@@ -527,6 +527,30 @@ Pi), van welke kassa en wie, en wat er van werd.
 Een bon die niet binnen 10 minuten is opgehaald, mislukt: zo komt er nooit uren later of dubbel een bon uit. Met
 **Opnieuw** stuur je dezelfde bon nog een keer, ook naar een andere printer (kies hem bovenaan bij *Opnieuw printen op*).
 
+### Controlekamer
+
+Tijdens het event wil je in één oogopslag zien of alle terminals het doen. Ga naar **Terminals → Controlekamer**: alle
+terminals per ingang (checkpoint), met per terminal of hij online is, de accu, het netwerk (wifi, kabel of 4G) en hoeveel
+scans per minuut hij doet. Het streepjesgrafiekje toont de laatste 15 minuten. De pagina ververst elke 15 seconden vanzelf.
+
+{: .rechten }
+**Rechten:** `terminals:read`{: .recht }. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+![Controlekamer]({{ '/assets/images/controlekamer.png' | relative_url }})
+
+Bovenaan staat hoeveel terminals online zijn, hoeveel **aandacht nodig** hebben en hoeveel scans er per minuut en in het
+laatste kwartier binnenkwamen. Een terminal die aandacht nodig heeft, krijgt een rode of gele rand met de reden:
+
+| Rand | Bijvoorbeeld |
+|:-----|:-------------|
+| Rood | *Offline sinds 19:42*, *Accu 14%* (en niet aan de lader), *Geen wifi* |
+| Geel | *Zwak wifi*, *Trage verbinding*, *12 scans wachten* (de terminal had even geen internet), *Gesloten* |
+
+Per ingang zie je ook het totaal per minuut: zo zie je waar het druk is en waar een extra terminal helpt. Per terminal
+staat hoeveel scans hij vandaag deed en hoeveel daarvan geweigerd zijn. Terminals die niet scannen (kassa, schermen)
+staan onderaan bij *Zonder ingang*. Met
+**Volledig scherm** zet je de controlekamer op een groot scherm in de centrale post.
+
 ### Terminal-tags
 
 Met een **terminal-tag** wissel je een terminal ter plekke van checkpoint of van soort, zonder EventVOX te openen: scan
