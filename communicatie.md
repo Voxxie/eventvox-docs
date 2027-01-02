@@ -270,26 +270,32 @@ Moet iedereen op het terrein iets meteen weten, bijvoorbeeld bij onweer of een o
 **Events → Noodbericht**.
 
 1. Typ het **bericht** (hooguit 500 tekens): kort en duidelijk, wat er is en wat mensen moeten doen.
-2. Kies het **event**. Dat bepaalt wie een pushmelding krijgt; zonder keuze de events van vandaag.
-3. Zet **Push naar de telefoons van wie een ticket heeft** aan als ook de kopers een melding op hun telefoon moeten
-   krijgen: iedereen met een geldig ticket voor het event die meldingen op de telefoon heeft aangezet. De meldingen gaan
-   in porties de deur uit; op de pagina zie je hoeveel er al zijn verstuurd.
+2. Kies onder **Naar wie** waar het bericht komt en wie een pushmelding krijgt. Standaard staat alles aan:
+
+   | Vinkje | Wat er gebeurt |
+   |:-------|:---------------|
+   | **Scanterminals** | Het bericht staat over het hele scherm, met een piep en trilling. Met **Gelezen** wordt het een rode balk bovenaan, zodat er weer gescand kan worden; tik op de balk om het weer groot te zien. |
+   | **Schermen** | Op de [sponsorschermen en schermberichten]({{ '/sponsoring-en-schermen/' | relative_url }}), vóór al het andere. |
+   | **Webshop** | Een rode balk met *Belangrijk:* bovenaan de webshop (binnen een minuut, ook bij wie de webshop al open heeft). |
+   | **Push naar kopers** | Een pushmelding naar iedereen met een geldig ticket voor het event. |
+   | **Push naar vrijwilligers** | Een pushmelding naar de vrijwilligers die in een dienst van een rooster van het event staan, ook als het rooster nog niet is gepubliceerd. |
+
+   Wil je alleen je eigen mensen waarschuwen, bijvoorbeeld *Vrijwilligers: verzamelen bij de EHBO-post*? Vink dan
+   alleen **Scanterminals** en **Push naar vrijwilligers** aan.
+3. Kies het **event**. Dat bepaalt wie een push krijgt; zonder keuze de kopers en vrijwilligers van de events en
+   diensten van vandaag. De terminals, schermen en webshop tonen het bericht voor alle events.
 4. Klik op **Nu versturen** en bevestig.
 
 ![Noodbericht]({{ '/assets/images/noodbericht.png' | relative_url }})
 
-Het bericht staat dan meteen:
-
-- **op alle scanterminals**: over het hele scherm, met een piep en trilling. Met **Gelezen** wordt het een rode balk
-  bovenaan, zodat er weer gescand kan worden; tik op de balk om het weer groot te zien;
-- **op de schermen** ([sponsorschermen en schermberichten]({{ '/sponsoring-en-schermen/' | relative_url }})), voor al het andere;
-- **bovenaan de webshop**, als rode balk met *Belangrijk:* (binnen een minuut, ook bij wie de webshop al open heeft).
+Een pushmelding komt alleen aan bij wie meldingen op de telefoon heeft aangezet. Is iemand koper én vrijwilliger, dan
+krijgt die persoon er één. De meldingen gaan in porties de deur uit; op de pagina zie je hoeveel er al zijn verstuurd.
 
 ![Noodbericht in de webshop]({{ '/assets/images/shop-noodbericht.png' | relative_url }})
 
 Er staat altijd hooguit één bericht aan: een nieuw bericht vervangt het vorige. Met **Beëindigen** haal je het overal
-weg. Onder **Eerdere berichten** zie je wat wanneer en door wie is verstuurd, en hoeveel pushmeldingen er zijn
-afgeleverd. Met de module Logboek event komt het bericht ook als melding in het [logboek]({{ '/logboek-event/' | relative_url }}),
+weg. Onder **Eerdere berichten** zie je wat wanneer, door wie en naar wie is verstuurd, en hoeveel pushmeldingen er
+zijn afgeleverd. Met de module Logboek event komt het bericht ook als melding in het [logboek]({{ '/logboek-event/' | relative_url }}),
 zodat het bij de rest van de dag staat.
 
 {: .let_op }
