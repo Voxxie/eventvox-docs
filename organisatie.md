@@ -1,6 +1,6 @@
 ---
 title: Organisatie
-nav_order: 17
+nav_order: 18
 permalink: /organisatie/
 ---
 
@@ -48,7 +48,7 @@ Op de pagina van een gebruiker:
   abonnement*), *Gegeven door …* of *Sinds …*;
 - stel je **tijdelijk te activeren rollen** in (zie [Tijdelijke rechten](#tijdelijke-rechten));
 - maak je een **resetlink** als iemand zijn wachtwoord kwijt is;
-- verwijder je **apparaten** (telefoon kwijt) of **passkeys**;
+- verwijder je **apparaten** (telefoon kwijt) of **passkeys**, en zet je de **inlogcode-app** uit;
 - log je iemand **overal uit**;
 - maak je iemand vrijwilliger, of ga je naar de vrijwilligerspagina;
 - vraag je met **Gegevens opvragen** op wat je organisatie van dit account heeft (zie
@@ -124,6 +124,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Toegang → Checkpoints | `checkpoints:read`{: .recht } | `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } |
 | Toegang → Tags | `tags:read`{: .recht } | `tags:create`{: .recht } `tags:update`{: .recht } `tags:delete`{: .recht } |
 | Terminals → Terminals | `terminals:read`{: .recht } | `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } (ook groepen, sluiten en openen); EHBO: `info_terminals:update`{: .recht } |
+| Terminals → Controlekamer | `terminals:read`{: .recht } | – |
 | Terminals → Terminal-tags | `terminals:read`{: .recht } of `checkpoints:read`{: .recht } | `checkpoints:update`{: .recht } tags met alleen een checkpoint; `terminals:update`{: .recht } tags met een soort (EHBO ook `info_terminals:update`{: .recht }) |
 | Verkoop → Bestellingen | `orders:read`{: .recht } | `orders:update`{: .recht } (als betaald markeren, annuleren); terugbetalen: `orders:refund`{: .recht } |
 | Verkoop → Kortingscodes | `discount_codes:read`{: .recht } | `discount_codes:create`{: .recht } `discount_codes:update`{: .recht } `discount_codes:delete`{: .recht } |
@@ -137,6 +138,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Vrijwilligers → Roosters | `schedules:read`{: .recht } | `schedules:create`{: .recht } `schedules:update`{: .recht } `schedules:delete`{: .recht }; inplannen: `schedule_planning:read`{: .recht } `schedule_planning:update`{: .recht } |
 | Vrijwilligers → Checklists | – | Iedereen met de module (de checklists van je rollen); alle checklists: `checklists:read`{: .recht }; `checklists:create`{: .recht } `checklists:update`{: .recht } `checklists:delete`{: .recht } |
 | Pick-Up | `pickups:read`{: .recht } | `pickups:create`{: .recht } `pickups:update`{: .recht } `pickups:delete`{: .recht } |
+| Materiaal | `equipment:read`{: .recht } | `equipment:create`{: .recht } de balie (uitgeven en innemen); `equipment:update`{: .recht } materiaal toevoegen en wijzigen; `equipment:delete`{: .recht } verwijderen |
 | Communicatie → Mailings | `mailings:read`{: .recht } of `mailing_sends:read`{: .recht } | `mailings:create`{: .recht } `mailings:update`{: .recht } `mailings:delete`{: .recht }; versturen: `mailing_sends:create`{: .recht } |
 | Communicatie → Mailboxen | – | Iedereen met de module (de mailboxen van je rollen); alle mailboxen: `mailboxes:read`{: .recht }; `mailboxes:create`{: .recht } `mailboxes:update`{: .recht } `mailboxes:delete`{: .recht } |
 | Communicatie → Nieuws | `news:read`{: .recht } | `news:create`{: .recht } `news:update`{: .recht } `news:delete`{: .recht } |
@@ -168,7 +170,8 @@ activeren** maken voor een gebruiker (op de pagina van de gebruiker). Die gebrui
 nodig, bij **Organisatie → Tijdelijke rechten**: met een reden en voor een beperkte tijd. Daarna vervalt de rol
 vanzelf.
 
-Activeren bevestig je met je **passkey**, of zonder passkey op een ander gekoppeld apparaat. Zolang een tijdelijke rol
+Activeren bevestig je met je **passkey**, zonder passkey op een ander gekoppeld apparaat, of met de code uit je
+[inlogcode-app]({{ '/aan-de-slag/#een-inlogcode-app-instellen' | relative_url }}). Zolang een tijdelijke rol
 actief is, staat er bovenaan een balk met **Nu beëindigen**. Haalt een beheerder de rol weg uit de tijdelijk te
 activeren rollen terwijl hij actief is, dan stopt hij meteen.
 
@@ -404,6 +407,8 @@ bewaard.* EventVOX wist dan niets vanzelf. Kies je organisatie een termijn, dan 
 - **deelnemers** waarvan elk event langer geleden is dan de termijn: de naam wordt *Geanonimiseerd*; geboortedatum,
   e-mail, telefoon en adres gaan weg, net als hun antwoorden op vragenlijsten;
 - **adressen van Pick-Up-rondes** die langer geleden zijn (de plaats blijft, voor de statistieken);
+- de naam en het telefoonnummer bij **uitgeleend materiaal** dat langer geleden is teruggebracht (het item en de
+  uitleengeschiedenis blijven, met de naam *Geanonimiseerd*);
 - de **gegevens van de koper** op bestellingen, pas na minstens 7 jaar (de fiscale bewaarplicht), ook als je termijn korter is.
 
 Bestellingen, tickets en bedragen blijven staan, zodat de rapportages en de boekhouding blijven kloppen. Deelnemers die
