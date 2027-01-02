@@ -7,7 +7,7 @@ permalink: /organisatie/
 # Organisatie
 {: .no_toc }
 
-Gebruikers, rollen en rechten, tijdelijke rechten, API-tokens, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, het logboek en de bewaartermijn van persoonsgegevens.
+Gebruikers, rollen en rechten, toegang tot een datum, tijdelijke rechten, API-tokens, webhooks, de AI-koppeling, het telefoonboek, waar het logo en de huisstijl staan, het logboek en de bewaartermijn van persoonsgegevens.
 {: .fs-6 .fw-300 }
 
 1. TOC
@@ -30,7 +30,8 @@ webshopkopers. Filter op soort (*Beheer* of *Publiek*) en op rol.
 - **Uitnodigen** (aanbevolen): vul het e-mailadres in en kies de rol(len). EventVOX maakt een uitnodigingslink; de
   persoon maakt daarmee zelf een account aan en kiest zijn eigen wachtwoord. Heeft diegene al een EventVOX-account
   (bij een andere organisatie), dan accepteert hij de uitnodiging met dat account. Open uitnodigingen staan onder de
-  lijst; je kunt ze intrekken of een nieuwe link maken. Per e-mailadres gaan er hoogstens 3 uitnodigingen per uur uit
+  lijst; je kunt ze intrekken of een nieuwe link maken. Moet iemand maar een tijdje mee kunnen kijken, vul dan ook
+  **Toegang tot en met** in (zie [Tot een datum](#tot-een-datum)). Per e-mailadres gaan er hoogstens 3 uitnodigingen per uur uit
   (een nieuwe link telt mee), en vanuit je organisatie samen 100 per uur.
 - **Nieuwe gebruiker**: je maakt het account zelf aan, met een wachtwoord. Vul je een e-mailadres in, dan krijgt de
   persoon eerst een bevestigingslink op dat adres: pas als hij die opent (ingelogd met dit account) gaat het adres in.
@@ -43,9 +44,10 @@ webshopkopers. Filter op soort (*Beheer* of *Publiek*) en op rol.
 Op de pagina van een gebruiker:
 
 - zie en wijzig je de gegevens;
-- **wijs je rollen toe** (vast, of tijdelijk tot een datum) en haal je ze weg. Onder elke rol staat waar hij vandaan
+- **wijs je rollen toe** (vast, of [tot een datum](#tot-een-datum)) en haal je ze weg. Onder elke rol staat waar hij vandaan
   komt: *Via ticket …* (een tickettype dat de rol geeft, met een link naar het ticket en eventueel *verloopt met het
   abonnement*), *Gegeven door …* of *Sinds …*;
+- geef je iemand **toegang tot een datum** (zie [Tot een datum](#tot-een-datum));
 - stel je **tijdelijk te activeren rollen** in (zie [Tijdelijke rechten](#tijdelijke-rechten));
 - maak je een **resetlink** als iemand zijn wachtwoord kwijt is;
 - verwijder je **apparaten** (telefoon kwijt) of **passkeys**, en zet je de **inlogcode-app** uit;
@@ -53,6 +55,30 @@ Op de pagina van een gebruiker:
 - maak je iemand vrijwilliger, of ga je naar de vrijwilligerspagina;
 - vraag je met **Gegevens opvragen** op wat je organisatie van dit account heeft (zie
   [Inzage- en verwijderverzoek]({{ '/deelnemers-en-bestellingen/#inzage--en-verwijderverzoek-avg' | relative_url }})).
+
+### Tot een datum
+
+Iedere rol kan tot een datum gelden, en iemands hele toegang tot je organisatie ook. Handig voor een accountant die
+de cijfers van één jaar nakijkt, een externe partij, een stagiair of een hulp voor één seizoen: je hoeft er niet aan te
+denken om het later weer weg te halen.
+
+- **Een rol tot een datum**: kies bij *Rol toewijzen* ook een datum bij **Tot en met**. Bij een rol die iemand al heeft,
+  klik je op **Einddatum**: wijzig de datum, of maak het veld leeg (dan geldt de rol weer zonder einde). De dag na die
+  datum vervalt de rol vanzelf; de andere rollen blijven.
+- **Toegang tot een datum**: op de pagina van de gebruiker bij **Toegang tot**, of meteen in de uitnodiging. De dag
+  erna is de persoon geen lid meer van je organisatie: alle rollen vervallen en is hij vrijwilliger, dan wordt dat
+  beëindigd, net als bij verwijderen. Het account zelf blijft bestaan (hij kan ook bij andere organisaties horen).
+  Dit mag alleen wie gebruikers mag verwijderen.
+- In **Organisatie → Gebruikers** staat de datum achter de naam, en met het filter *Toegang: Tot een datum* zie je
+  alleen wie een einddatum heeft.
+- Beide staan in het logboek: wanneer je de datum zet en wanneer de rol of de toegang vervalt.
+
+![Een rol en de toegang tot een datum]({{ '/assets/images/gebruiker-tot-datum.png' | relative_url }})
+
+{: .let_op }
+De laatste vaste beheerder (rol **admin** zonder einddatum) kan geen einddatum krijgen: zo blijft er altijd iemand die
+de organisatie kan beheren. Iets anders dan [Tijdelijke rechten](#tijdelijke-rechten): daar zet iemand zelf een rol
+voor een paar uur aan, met een reden en een tweede stap.
 
 ## Rollen
 
@@ -182,6 +208,7 @@ Welk recht je nodig hebt om een menu-item te zien, en wat je er met meer rechten
 | Organisatie → Rollen | `roles:read`{: .recht } | `roles:create`{: .recht } `roles:update`{: .recht } `roles:delete`{: .recht } |
 | Organisatie → Tijdelijke rechten | – | Wie een rol tijdelijk mag activeren |
 | Organisatie → API-tokens | `api_tokens:create`{: .recht } of `api_tokens:manage`{: .recht } | `api_tokens:manage`{: .recht }: applicatie-accounts en alle tokens van de organisatie |
+| Organisatie → Webhooks | `webhooks:read`{: .recht } | `webhooks:manage`{: .recht } |
 | Organisatie → Telefoonboek | `users:read`{: .recht } | `users:update`{: .recht } |
 | Organisatie → Logboek | `logs:read`{: .recht } | – |
 | Organisatie → Bewaartermijn | `tenants:read`{: .recht } | `tenants:update`{: .recht } |
@@ -373,6 +400,84 @@ Vraag daarna bijvoorbeeld: *"Hoeveel tickets zijn er verkocht voor de Kerstmarkt
 Het token staat leesbaar in het configuratiebestand. Gebruik daarom een token met alleen leesrechten, het liefst van
 een applicatie-account, en trek het in als de computer niet meer gebruikt wordt voor de koppeling.
 
+## Webhooks
+
+{: .rechten }
+**Rechten:** `webhooks:read`{: .recht } om ze en hun afleveringen te zien; `webhooks:manage`{: .recht } om ze te maken, te testen, te wijzigen en te verwijderen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
+
+Met **Organisatie → Webhooks** laat je een ander systeem meteen weten wat er gebeurt, zonder dat het zelf steeds hoeft
+te vragen. Bijvoorbeeld: een betaalde bestelling naar je boekhouding, een nieuwe vrijwilliger in een spreadsheet via
+Zapier of Make, of een scan naar je eigen dashboard.
+
+1. Klik op **Nieuwe webhook**. Geef een naam, het adres (URL) dat het andere systeem je geeft (alleen `https://`) en
+   kies wanneer:
+   - **Bestelling betaald**: webshop, kassa en bestellingen die je zelf maakt;
+   - **Bestelling geannuleerd**: ook een bestelling die niet op tijd betaald is;
+   - **Ticket gescand**: elke scan bij een ingang, ook geweigerd of offline;
+   - **Aanmelding vrijwilliger**: iemand meldt zich aan via de webshop.
+2. Je krijgt een **geheim** (begint met `whsec_`). Kopieer het naar het andere systeem: je ziet het maar één keer.
+3. Klik op **Test**: EventVOX stuurt meteen een proefbericht en laat zien of het aankwam.
+
+Daarna gaat alles wat er gebeurt meestal binnen een minuut naar het adres. Alleen wat gebeurt na het maken (of na het
+aanvinken van een gebeurtenis) gaat mee, niet wat er al was.
+
+![Webhooks]({{ '/assets/images/webhooks.png' | relative_url }})
+
+- **Afleveringen**: wat er de afgelopen 30 dagen is verstuurd, met het antwoord van het andere systeem. Kwam iets niet
+  aan, dan probeert EventVOX het opnieuw na 1, 5 en 15 minuten, 1, 3, 6 en 12 uur en een dag. Met **Opnieuw** verstuur
+  je het meteen.
+- Lukt het **50 keer op rij** niet, dan gaat de webhook uit. Zet hem weer **aan** (via het menu met de drie puntjes)
+  als het andere systeem weer werkt: wat bleef liggen, gaat dan alsnog.
+- In hetzelfde menu: **Wijzigen**, **Nieuw geheim** (het oude werkt dan meteen niet meer) en **Verwijderen**.
+- Een webhook stuurt alleen wat de maker zelf mag zien: bestellingen met het recht om bestellingen te lezen, scans met
+  het recht om scans te lezen, aanmeldingen met het recht om vrijwilligers te lezen. Verliest de maker dat recht, dan
+  stopt die gebeurtenis.
+- Per organisatie hoogstens 10 webhooks. Een API-token kan geen webhooks maken of wijzigen.
+
+![Afleveringen van een webhook]({{ '/assets/images/webhooks-afleveringen.png' | relative_url }})
+
+### Voor wie het andere systeem bouwt
+
+EventVOX stuurt een `POST` met JSON:
+
+```json
+{
+  "id": "5d1c…",
+  "event": "order.paid",
+  "created_at": "2027-01-02 14:24:00",
+  "tenant_uuid": "…",
+  "data": { }
+}
+```
+
+`data` is bij `order.paid` en `order.cancelled` de bestelling zoals de API hem geeft (met tickets en producten), bij
+`ticket.scanned` het ticket, het event, het checkpoint en de uitslag, en bij `volunteer.applied` de naam, het
+e-mailadres, het telefoonnummer en het bericht. De [API-documentatie](#de-api-documentatie) beschrijft alle velden
+(onder *Webhooks*).
+
+Controleer altijd dat een bericht echt van EventVOX komt. De headers:
+
+| Header | Wat |
+|---|---|
+| `X-EventVOX-Event` | De gebeurtenis, zoals `order.paid` (`ping` bij een test) |
+| `X-EventVOX-Delivery` | Het `id` van het bericht |
+| `X-EventVOX-Timestamp` | Het moment van versturen (seconden sinds 1970) |
+| `X-EventVOX-Signature` | `sha256=` en de HMAC-SHA256 van *timestamp*`.`*body* met het geheim |
+
+In PHP bijvoorbeeld:
+
+```php
+$body = file_get_contents('php://input');
+$expected = 'sha256=' . hash_hmac('sha256', $_SERVER['HTTP_X_EVENTVOX_TIMESTAMP'] . '.' . $body, $geheim);
+if (!hash_equals($expected, $_SERVER['HTTP_X_EVENTVOX_SIGNATURE'] ?? '')
+    || abs(time() - (int) $_SERVER['HTTP_X_EVENTVOX_TIMESTAMP']) > 300) {
+    http_response_code(401);
+    exit;
+}
+```
+
+Antwoord met een status 200–299 binnen 10 seconden; anders komt het bericht later opnieuw. Daardoor kan hetzelfde
+bericht soms twee keer komen: sla een `id` dat je al kent over. EventVOX volgt geen doorverwijzingen.
 
 ## Telefoonboek
 
