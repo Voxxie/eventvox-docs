@@ -78,6 +78,23 @@ Er zijn twee soorten rollen:
 
 Elke organisatie heeft de rollen **admin** (alle rechten) en **user** (de basis).
 
+### Tweede stap verplicht
+
+Een rol met veel rechten (de penningmeester, iemand die terugbetaalt of alles mag) wil je extra beveiligen. Zet bij de
+rol **Tweede stap verplicht** aan. De rol geeft dan zijn rechten alleen aan wie heeft ingelogd met een tweede stap: een
+passkey, goedkeuren op de telefoon of een code uit een inlogcode-app. Wie alleen met een wachtwoord of een inloglink
+inlogt, krijgt de rechten van die rol niet (de rechten van zijn andere rollen wel).
+
+![Tweede stap verplicht]({{ '/assets/images/rol-tweede-stap.png' | relative_url }})
+
+In de lijst met rollen staat zo'n rol met het label **tweede stap**. Wie de rol heeft maar zonder tweede stap is
+ingelogd, ziet bovenaan elke pagina een melding met een knop **Inlogmethodes**: daar stelt hij een passkey of een
+inlogcode-app in. Daarna opnieuw inloggen, en de rechten zijn er.
+
+{: .note }
+Deze instelling zelf wijzigen kan alleen wie met een tweede stap is ingelogd. Zo kan niemand met alleen een gestolen
+wachtwoord de beveiliging uitzetten. Een publieke rol (webshop) heeft geen rechten, dus ook geen tweede stap.
+
 ### Rechtenoverzicht
 
 Met **Rechtenoverzicht** rechtsboven op Rollen zie je alles in één tabel: per onderdeel wat elke beheerrol mag
