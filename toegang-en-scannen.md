@@ -21,7 +21,7 @@ Checkpoints instellen, tickets scannen met je telefoon, polsbandjes en vaste sca
 **Rechten:** `checkpoints:read`{: .recht } om ze te zien; `checkpoints:create`{: .recht } `checkpoints:update`{: .recht } `checkpoints:delete`{: .recht } om ze te beheren. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Een **checkpoint** is een plek waar tickets gescand worden: de ingang, een uitgang, een tussenpost. Ga naar
-**Toegang → Checkpoints**.
+**Toegang en scannen → Checkpoints**.
 
 ![Checkpoints]({{ '/assets/images/checkpoints.png' | relative_url }})
 
@@ -184,7 +184,7 @@ er een heeft. Een ticketcode kan nooit als tag worden gekoppeld.
 
 ### Tags beheren
 
-**Toegang → Tags** toont alle tags, met filters op status, "niet gebruikt sinds" en "gekoppeld vóór". Per tag kun je
+**Toegang en scannen → Tags** toont alle tags, met filters op status, "niet gebruikt sinds" en "gekoppeld vóór". Per tag kun je
 hem **verplaatsen**, **intrekken** (werkt niet meer, blijft in de geschiedenis) of **verwijderen**. Verwijderen kan
 alleen bij een tag die nog nooit is gebruikt; een gebruikte tag kun je alleen intrekken. Op de pagina van een deelnemer
 zie je bij elke tag voor welk evenement hij is uitgegeven.
@@ -203,7 +203,7 @@ alle oude tags in of verwijder je ze, bijvoorbeeld na afloop van het seizoen.
 **Rechten:** `terminals:read`{: .recht } om ze te zien; `terminals:create`{: .recht } `terminals:update`{: .recht } `terminals:delete`{: .recht } om ze te beheren; `info_terminals:update`{: .recht } voor de soort *EHBO*. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Een **terminal** is een vast scanapparaat zonder eigen account: een Raspberry Pi met een scanner en een scherm bij de
-ingang, of een gedeelde Zebra-handscanner. Ga naar **Terminals → Terminals**.
+ingang, of een gedeelde Zebra-handscanner. Ga naar **Toegang en scannen → Terminals**.
 
 ![Terminals]({{ '/assets/images/terminals.png' | relative_url }})
 
@@ -378,7 +378,7 @@ van die tijd.
 ### Groepen
 
 Terminals die hetzelfde werk doen, zoals alle kassa's bij de bar of alle handscanners bij de ingang, stel je in één
-keer in met een **groep**. Op de pagina **Terminals → Terminals** staat de kaart **Groepen**: kies **Groep maken**, geef
+keer in met een **groep**. Op de pagina **Toegang en scannen → Terminals** staat de kaart **Groepen**: kies **Groep maken**, geef
 een naam en de instellingen, en kies welke terminals erin zitten.
 
 - De groep bepaalt de soort (ook per tijd), de checkpoints, de camera, de weergave, het koppelen van tags, het bericht
@@ -529,7 +529,7 @@ Een bon die niet binnen 10 minuten is opgehaald, mislukt: zo komt er nooit uren 
 
 ### Controlekamer
 
-Tijdens het event wil je in één oogopslag zien of alle terminals het doen. Ga naar **Terminals → Controlekamer**: alle
+Tijdens het event wil je in één oogopslag zien of alle terminals het doen. Ga naar **Toegang en scannen → Controlekamer**: alle
 terminals per ingang (checkpoint), met per terminal of hij online is, de accu, het netwerk (wifi, kabel of 4G) en hoeveel
 scans per minuut hij doet. Het streepjesgrafiekje toont de laatste 15 minuten. De pagina ververst elke 15 seconden vanzelf.
 
@@ -555,7 +555,7 @@ staan onderaan bij *Zonder ingang*. Met
 
 Met een **terminal-tag** wissel je een terminal ter plekke van checkpoint of van soort, zonder EventVOX te openen: scan
 de tag bij de terminal en hij wisselt. Handig als één apparaat afwisselend bij de ingang en bij de uitgang staat, of
-als een handscanner even kassa moet zijn. Ga naar **Terminals → Terminal-tags**.
+als een handscanner even kassa moet zijn. Ga naar **Toegang en scannen → Terminal-tags**.
 
 {: .rechten }
 **Rechten:** `terminals:read`{: .recht } of `checkpoints:read`{: .recht } om ze te zien; `checkpoints:update`{: .recht } voor een tag met alleen een checkpoint; `terminals:update`{: .recht } voor een tag met een soort (EHBO ook `info_terminals:update`{: .recht }). [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
@@ -576,7 +576,7 @@ tags die naar dat checkpoint wisselen.
 
 {: .tip }
 De kassapassen waarmee medewerkers inloggen bij een kassa, horen bij een persoon. Die staan bij
-**Terminals → Kassamedewerkers**.
+**Kassabeheer → Kassamedewerkers**.
 
 ### De EHBO-terminal
 

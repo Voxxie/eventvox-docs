@@ -116,7 +116,7 @@ Anoniem maken kan niet ongedaan worden gemaakt. Wil de persoon ook weten wat er 
 {: .rechten }
 **Rechten:** `orders:read`{: .recht } om ze te zien; `orders:update`{: .recht } om ze te wijzigen; `orders:refund`{: .recht } om terug te betalen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
-**Verkoop → Bestellingen** toont alle bestellingen: uit de webshop, van de [kassa](#kassa) en uitgegeven door de
+**Financiën → Bestellingen** toont alle bestellingen: uit de webshop, van de [kassa](#kassa) en uitgegeven door de
 organisatie. Filter op
 **status** (wacht op betaling, betaald, geannuleerd, verlopen), **betaalmethode**, **inhoud** (met tickets of met
 producten) en **herkomst**: via een bepaalde bron, via een bron, of **direct** (webshopbestellingen zonder bron; zie
@@ -210,7 +210,7 @@ geen creditfactuur is gemaakt (bijvoorbeeld van vóór deze functie); met die kn
 
 ### Overzicht van alle facturen
 
-Onder **Verkoop → Facturen** staan alle facturen en creditfacturen van je organisatie, de nieuwste bovenaan: die van
+Onder **Financiën → Facturen** staan alle facturen en creditfacturen van je organisatie, de nieuwste bovenaan: die van
 bestellingen én de [facturen aan sponsoren]({{ '/sponsoring-en-schermen/#facturen-aan-een-sponsor' | relative_url }}).
 Kies een **periode** (deze of vorige maand, dit of vorig kwartaal, dit of vorig jaar, of zelf kiezen) en eventueel alleen
 facturen of alleen creditfacturen. Met **Bron** kies je alleen bestellingen of alleen sponsoren, met **Betaling** de
@@ -228,7 +228,7 @@ bestellingen te zien (`orders:read`{: .recht }) genoeg.
 
 ### Betalingen
 
-Onder **Verkoop → Betalingen** staan alle betalingen die je organisatie ontving, de nieuwste bovenaan. Handig voor de
+Onder **Financiën → Betalingen** staan alle betalingen die je organisatie ontving, de nieuwste bovenaan. Handig voor de
 penningmeester: zo streep je de betalingen af tegen de uitbetalingen van Mollie of Rabo Smart Pay op je bankrekening.
 Per betaling zie je wanneer en hoe er betaald is (Mollie, Rabo Smart Pay, overboeking, bij afhalen, met de methode zoals
 iDEAL), het **kenmerk** van de provider (bij Mollie begint dat met *tr_*, bij Rabo is het het ordernummer van Rabo), de
@@ -404,7 +404,7 @@ Een kortingscode of automatische korting gaat eerst; daarna brengt de combinatie
 maar nooit duurder dan ze al waren. Korting per regel en op de hele verkoop komen er nog na. De korting wordt over de
 onderdelen verdeeld, dus de btw, de bon, retour en de factuur kloppen per regel.
 
-**Combinaties maken** doe je met het recht `pos:update`{: .recht } bij **Verkoop → Combinaties**. Geef een naam en een
+**Combinaties maken** doe je met het recht `pos:update`{: .recht } bij **Kassabeheer → Combinaties**. Geef een naam en een
 prijs, en kies de onderdelen: tickettypes en producten, elk met een aantal. EventVOX laat zien wat ze los kosten en
 hoeveel korting dat is. Zet een combinatie uit als hij (even) niet meer op de kassa mag.
 
@@ -594,7 +594,7 @@ dan staat er waarom:
 | De server kan geen afbeeldingen verwerken | Vraag de beheerder van EventVOX dit aan te zetten. |
 
 {: .tip }
-Met een **proefbon** (Terminals → Bonprinters) zie je hoe het logo en de tekst onderaan echt uit de printer komen.
+Met een **proefbon** (Toegang en scannen → Terminals, kaart Bonprinters) zie je hoe het logo en de tekst onderaan echt uit de printer komen.
 
 {: .info }
 Zonder bonprinter gaat de bon via het gewone printvenster van de browser; kies daar je printer. Wil je zonder
@@ -656,7 +656,8 @@ Bij een losse verkoop zijn er geen deelnemers, dus ook geen bandjes.
 {: #kassaverkopen }
 
 Met **Verkopen** rechtsboven op de kassa zie je alle verkopen aan de kassa van vandaag: de tijd, de klant, wat er
-verkocht is, de betaalwijze, de kassa (als die een naam heeft), wie de verkoop deed en het bedrag.
+verkocht is, de betaalwijze, de kassa (als die een naam heeft), wie de verkoop deed en het bedrag. Hetzelfde overzicht staat in het
+menu bij **Kassabeheer → Kassaverkopen**.
 
 Met het recht `pos:update`{: .recht } (Kassa wijzigen) kies je ook een andere dag en zie je bovenaan het
 **dagoverzicht**: de omzet, hoeveel er **contant in de la** moet zitten (zonder het wisselgeld), het aantal tickets en

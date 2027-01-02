@@ -75,7 +75,7 @@ Bij het kopen:
   De bestelling bewaart de gegevens zoals ze op dat moment zijn; wijzigt de koper ze later, dan blijft de bestelling
   ze houden. Wat verplicht is, stel je in bij **Gegevens van de koper** (zie hieronder).
 
-Je opent de webshop zoals bezoekers hem zien via **Verkoop → Bezoekersgedeelte**, of met de knop **Bezoekersgedeelte**
+Je opent de webshop zoals bezoekers hem zien via **Webshop → Bezoekersgedeelte**, of met de knop **Bezoekersgedeelte**
 bovenaan de webshopinstellingen. Die opent in een nieuw tabblad.
 
 Op het **overzicht** staat het blok **Mijn tickets**: de tickets voor evenementen die nu bezig zijn of nog komen, met
@@ -203,7 +203,7 @@ en links en afbeeldingen werken alleen met een adres dat met `https://` begint.
 {: .rechten }
 **Rechten:** `webshop:read`{: .recht } om de instellingen te zien (`payment_settings:read`{: .recht } voor alleen de betaalmethodes); `webshop:update`{: .recht } om ze te wijzigen; `payment_settings:update`{: .recht } voor de betaalmethodes en koppelingen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
-Ga naar **Verkoop → Webshop**. De instellingen staan in tabbladen:
+Ga naar **Webshop → Webshop**. De instellingen staan in tabbladen:
 
 - **Algemeen**: aan/uit, titel, welkomsttekst, mailbox en registreren;
 - **Betalen**: de betaalmethodes en de koppelingen met online betaalproviders;
@@ -255,7 +255,7 @@ bevestigingsmail. Ze tellen mee in het bedrag dat online betaald wordt.
 
 ### Btw
 
-Draagt je organisatie btw af, zet dan bij **Verkoop → Webshop**, tabblad **Bestellen**, **Btw gebruiken** aan. Het geldt
+Draagt je organisatie btw af, zet dan bij **Webshop → Webshop**, tabblad **Bestellen**, **Btw gebruiken** aan. Het geldt
 voor de webshop én de [kassa]({{ '/deelnemers-en-bestellingen/#kassa' | relative_url }}). Daarna vul je in:
 
 | Instelling | Uitleg |
@@ -283,7 +283,7 @@ De btw per tarief zie je:
 Bij een betaalde bestelling kun je een [factuur]({{ '/deelnemers-en-bestellingen/#factuur' | relative_url }}) als PDF
 downloaden, en de koper kan dat ook in de webshop, desgewenst op naam van een bedrijf. Wordt er daarna iets geannuleerd of
 terugbetaald, dan komt er vanzelf een creditfactuur. Alle facturen staan onder
-[Verkoop → Facturen]({{ '/deelnemers-en-bestellingen/#overzicht-van-alle-facturen' | relative_url }}), met een Excel voor
+[Financiën → Facturen]({{ '/deelnemers-en-bestellingen/#overzicht-van-alle-facturen' | relative_url }}), met een Excel voor
 je boekhouding.
 
 Zet je btw weer uit, dan verdwijnt de btw van nieuwe bestellingen en bonnen. Wat al verkocht is met een tarief, blijft in
@@ -429,7 +429,7 @@ recht krijgt een mail bij elke wijziging.
 **Rechten:** `discount_codes:read`{: .recht } om ze te zien; `discount_codes:create`{: .recht } `discount_codes:update`{: .recht } `discount_codes:delete`{: .recht } om ze te beheren. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Met een **kortingscode** geef je kopers in de webshop korting, bijvoorbeeld *VRIENDEN10* voor de vrienden van je
-vereniging of een vroegboekkorting voor één evenement. Ga naar **Verkoop → Kortingscodes**.
+vereniging of een vroegboekkorting voor één evenement. Ga naar **Webshop → Kortingscodes**.
 
 ![Kortingscodes]({{ '/assets/images/kortingscodes.png' | relative_url }})
 
@@ -586,7 +586,7 @@ Bij elke categorie zie je hoeveel producten erin zitten.
 Met **Barcode** geef je een product een barcode, zodat je het in de kassa kunt scannen (zie
 [Producten scannen]({{ '/deelnemers-en-bestellingen/#producten-scannen' | relative_url }})):
 
-1. Open het product bij **Verkoop → Producten** (of klik op **Nieuw product**).
+1. Open het product bij **Webshop → Producten** (of klik op **Nieuw product**).
 2. Klik in het veld **Barcode** en scan de barcode op het product. Typen mag ook.
 3. Klik op **Opslaan**.
 
@@ -599,7 +599,7 @@ overgenomen.
 
 ### Productuitgifte
 
-**Verkoop → Productuitgifte** toont de betaalde bestellingen met producten die nog opgehaald moeten worden, met het
+**Webshop → Productuitgifte** toont de betaalde bestellingen met producten die nog opgehaald moeten worden, met het
 bestelnummer. Zoek de koper op naam of e-mailadres en klik **Afgeven**. Je kiest dan per product hoeveel je nu afgeeft
 (standaard alles); de rest blijft openstaan voor later.
 

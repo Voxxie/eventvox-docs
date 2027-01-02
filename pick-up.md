@@ -41,7 +41,7 @@ is. Op de dag zelf rijden de ingeplande vrijwilligers de adressen langs op de ka
 2. Kies **Tijdvakken** en voeg een tijdvak toe met als soort **Pick-Up ronde**.
 3. Vul het **maximum aantal adressen** in. Leeg of 0 = het aanmeldformulier is dicht voor deze ronde.
 
-De rondes staan bij **Pick-Up** in het menu.
+De rondes staan bij **Logistiek → Pick-Up** in het menu.
 
 ![Pick-Up rondes]({{ '/assets/images/pickups.png' | relative_url }})
 

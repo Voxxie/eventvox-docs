@@ -283,7 +283,7 @@ Per bericht kies je:
 | Gastenlijst: je vrijkaart | Als je een gast met een e-mailadres op de [gastenlijst]({{ '/evenementen-en-tickets/#gastenlijst' | relative_url }}) zet (of op **Mailen** klikt): de tickets als PDF, met de datum, de begintijd, de locatie en het aantal personen. |
 | VOG aangevraagd | Jullie leggen vast dat een VOG voor iemand is **aangevraagd**: de vrijwilliger hoort dat er een mail van Justis komt om de aanvraag af te ronden. |
 | VOG's aan te vragen | Aan wie VOG's aanvraagt (het recht om VOG's aan te maken, of beheerder): voor welke vrijwilligers een VOG moet worden aangevraagd (nieuw, verlopen of verloopt binnen 2 maanden). Alleen als er iemand bij is gekomen, hooguit één keer per dag. |
-| Aanmelding als vrijwilliger goedgekeurd | Je keurt een aanmelding goed bij **Vrijwilligers → Aanmeldingen**: de nieuwe vrijwilliger krijgt een welkomstbericht met een link om de beschikbaarheid door te geven. Staat standaard aan. |
+| Aanmelding als vrijwilliger goedgekeurd | Je keurt een aanmelding goed bij **Vrijwilligers → Vrijwilligersaanmeldingen**: de nieuwe vrijwilliger krijgt een welkomstbericht met een link om de beschikbaarheid door te geven. Staat standaard aan. |
 | Uitnodiging | Iemand wordt uitgenodigd voor je organisatie. |
 
 Bovenaan kies je de **standaard mailbox**. Zonder eigen mailbox verstuurt EventVOX de mails, met de naam van je

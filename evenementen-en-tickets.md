@@ -296,7 +296,7 @@ tickets worden overgeslagen. Ook hier staat het nummer niet op het ticket.
 
 {: .info }
 De bonprinter hangt aan een [Raspberry Pi met EventVOX-Pi]({{ '/toegang-en-scannen/#raspberry-pi-met-eventvox-pi' | relative_url }}).
-Staat er geen bonprinter aan, dan zie je een melding. Een bonprinter zet je aan bij **Terminals → Bonprinters**.
+Staat er geen bonprinter aan, dan zie je een melding. Een bonprinter zet je aan bij **Toegang en scannen → Terminals, kaart Bonprinters**.
 
 Fysieke tickets zijn **meteen geldig** en scannen bij de ingang als elk ander ticket, ook offline. Ze tellen mee voor het
 maximum van het tickettype, zodat je niet meer verkoopt dan er plek is. Ze staan op naam van *Losse verkoop*.

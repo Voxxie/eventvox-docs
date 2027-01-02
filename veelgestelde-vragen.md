@@ -53,7 +53,7 @@ het oude dan zelf in:
 1. Open de pagina van de deelnemer.
 2. Klik bij het oude bandje op **Intrekken** en bevestig.
 
-Dat kan ook via **Toegang → Tags**: zoek het bandje en kies **Intrekken**.
+Dat kan ook via **Toegang en scannen → Tags**: zoek het bandje en kies **Intrekken**.
 
 ### Goed om te weten
 

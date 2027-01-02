@@ -19,7 +19,7 @@ Portofoons, hesjes, kassa's en scanners uitlenen: wie heeft wat, en wanneer moet
 
 Op een event gaat er veel materiaal van hand tot hand: portofoons voor de ploegleiders, hesjes voor de verkeersregelaars,
 een kassa voor de bar. Met **Materiaal** houd je bij wie wat heeft. Elk item heeft een eigen **code**, die je als
-sticker (QR-code) op het item plakt. Aan de balie scan je die code bij uitgeven en bij innemen. Ga naar **Materiaal**.
+sticker (QR-code) op het item plakt. Aan de balie scan je die code bij uitgeven en bij innemen. Ga naar **Logistiek → Materiaal**.
 
 Er zijn drie tabbladen:
 

@@ -20,7 +20,7 @@ Lijsten om per persoon af te vinken: "shirt gekregen", "sleutel terug", "medaill
 {: .rechten }
 **Rechten:** `checklists:create`{: .recht }; `checklists:update`{: .recht } om checklists te wijzigen, `checklists:delete`{: .recht } om ze te verwijderen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
-Ga naar **Vrijwilligers → Checklists** en klik op **Nieuwe checklist**. Geef een naam; de rest stel je op de checklist
+Ga naar **Checklists** en klik op **Nieuwe checklist**. Geef een naam; de rest stel je op de checklist
 zelf in.
 
 ![Checklists]({{ '/assets/images/checklists.png' | relative_url }})

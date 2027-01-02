@@ -90,7 +90,7 @@ kaart staat wat de sponsor nog moet betalen. In de lijst van **Sponsoren** zie j
 sponsor het openstaande bedrag, rood als er een factuur te laat is.
 
 {: .tip }
-Alle sponsorfacturen staan ook onder [Verkoop → Facturen]({{ '/deelnemers-en-bestellingen/#overzicht-van-alle-facturen' | relative_url }}).
+Alle sponsorfacturen staan ook onder [Financiën → Facturen]({{ '/deelnemers-en-bestellingen/#overzicht-van-alle-facturen' | relative_url }}).
 Kies daar **Bron: Sponsoren** en **Betaling: Te laat** voor een lijst van wie je nog moet herinneren.
 
 {: .info }
