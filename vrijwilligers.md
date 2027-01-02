@@ -122,12 +122,12 @@ logboek.
 **Rechten:** `employees:read`{: .recht } om ze te zien; `employees:create`{: .recht } en `roles:assign`{: .recht } om iemand aan te nemen. [Alle rechten]({{ '/organisatie/#rechten-per-menu-item' | relative_url }})
 
 Staat *Aanmelden als vrijwilliger* aan in de [webshop]({{ '/webshop/' | relative_url }}), dan kunnen bezoekers zich
-daar aanmelden, met een telefoonnummer en een bericht. Je vindt de aanmeldingen bij **Vrijwilligers → Aanmeldingen**.
+daar aanmelden, met een telefoonnummer en een bericht. Je vindt de aanmeldingen bij **Vrijwilligers → Vrijwilligersaanmeldingen**.
 Wie aanmeldingen mag beoordelen, krijgt bij een nieuwe aanmelding een pushmelding (als meldingen aanstaan); een tik
 op de melding opent de aanmeldingen. Uitzetten kan bij **Mijn profiel → Meldingen**.
 
 Gebruik je liever een ander woord dan "vrijwilliger" (bijvoorbeeld *donateur*)? Stel het in bij
-**Verkoop → Webshop**, tab **Extra**. De webshop en de mail bij goedkeuring gebruiken dan dat woord.
+**Webshop → Webshop**, tab **Extra**. De webshop en de mail bij goedkeuring gebruiken dan dat woord.
 
 Keur je een aanmelding goed, dan krijgt de nieuwe vrijwilliger meteen een welkomstbericht (mail en push) met een link
 om de beschikbaarheid door te geven. De tekst, en eventuele bijlagen zoals huisregels, pas je aan bij
